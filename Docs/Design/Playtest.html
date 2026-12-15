@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>远征 · 四个操作实验</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b1014;color:#eaf1f4;font:15px/1.55 "Microsoft YaHei",system-ui,sans-serif}main{width:min(1120px,95vw,144vh);margin:2vh auto 32px}header,nav,footer,.bar{display:flex;align-items:center;gap:8px}header{justify-content:space-between;border-top:2px solid #ef9a62;padding:12px 0}b,small{font:600 13px Consolas,monospace;letter-spacing:.08em;color:#f4aa6a}h1{font-size:21px;margin:0}nav button{flex:1;min-width:0}button{background:#151f26;color:#d9e6ec;cursor:pointer;border:1px solid #324451;padding:.65em .8em;font:inherit;border-radius:4px;touch-action:none;user-select:none}button:hover{border-color:#ef9a62}button.on,button[aria-selected=true]{color:#12171b;background:#ffac71;border-color:#ffac71}canvas{display:block;width:100%;margin-top:10px;background:#091219}footer{margin:12px 0;flex-wrap:wrap}p{margin:3px 0;color:#a8bdca}strong{font-size:clamp(15px,1.35vw,19px)}.bar{margin-left:auto}.bar button{min-width:58px}#act{min-width:126px}#again{color:#ffd1a0}.note{border-top:1px solid #293943;padding-top:10px;font-size:14px}a{color:#c8e9fb} [hidden]{display:none!important}@media(max-width:780px){main{width:96vw}nav{gap:4px}nav button{padding:.7em .2em;font-size:13px}header small{font-size:10px}.bar{margin:0;flex-wrap:wrap}button{font-size:14px}h1{font-size:17px}}
+</style></head>
+<body><main><header><h1>远征　/　玩法试验台</h1><small>INPUT STUDIES　·　2D 机制样机</small></header>
+<nav><button>01　冰原</button><button>02　天梯</button><button>03　轨道</button><button>04　地心</button></nav>
+<canvas width="1120" height="560" aria-label="四段交互演示，使用下方按钮或键盘操作"></canvas>
+<footer><div><strong id="goal"></strong><p id="help"></p></div><div class="bar">
+<button id="left">A　左</button><button id="right">D　右</button><button id="act"></button><button id="save" hidden>保存合影</button><button id="again">R　重试</button></div></footer>
+<p class="note" id="note"></p><p>按 1–4 切换实验，可按住屏幕按钮。原创示意画面，仅测试操作与取景。</p></main>
+<script>
+const $=s=>document.querySelector(s),C=$('canvas'),c=C.getContext('2d'),TAU=2*Math.PI;
+const gold='#ffaf69',teal='#73f3cd',white='#e7f6ff',red='#fc7859',ink='#081219';
+const cap=(n,a=0,b=1)=>Math.min(b,Math.max(a,n)), wave=Math.sin;
+function rect(x,y,w,h,k){c.fillStyle=k;c.fillRect(x,y,w,h)}
+function txt(t,x,y,size=18,k=white,align='left'){c.fillStyle=k;c.textAlign=align;c.font='600 '+size+'px Consolas, "Microsoft YaHei", sans-serif';c.fillText(t,x,y)}
+function line(x,y,u,v,k,w=2){c.beginPath();c.moveTo(x,y);c.lineTo(u,v);c.strokeStyle=k;c.lineWidth=w;c.stroke()}
+function oval(x,y,r,h,k,w=0,a=0){c.beginPath();c.ellipse(x,y,r,h,a,0,TAU);if(w){c.lineWidth=w;c.strokeStyle=k;c.stroke()}else{c.fillStyle=k;c.fill()}}
+function grad(y,h,...ks){let g=c.createLinearGradient(0,y,0,h);ks.forEach((k,i)=>g.addColorStop(i/(ks.length-1),k));return g}
+function glow(x,y,r,k){let g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,k);g.addColorStop(1,'transparent');rect(x-r,y-r,r*2,r*2,g)}
+function at(x,y,a,fn){c.save();c.translate(x,y);c.rotate(a);fn();c.restore()}
+let seed=841;const rand=()=>((seed=seed*16807%2147483647)/2147483647);
+let dots=Array.from({length:640},()=>[rand()*1120,rand()*560,rand()*1.5+.2]);
+function stars(){for(let [x,y,z] of dots)rect(x,y,z,z,'#d2ebfeaf')}
+function label(t,x,y,k=gold){let w=t.length*18+24;rect(x-w/2,y-21,w,31,'#09131ce8');txt(t,x,y,16,k,'center')}
+function bracket(x,y,w,h,k){
+ for(let a of [-1,1])for(let b of [-1,1]){
+ let i=x+a*w/2,j=y+b*h/2;line(i,j,i-18*a,j,k,3);line(i,j,i,j-18*b,k,3)}}
+const copy=[
+ ['车头别转，整辆车向右挪','按住空格切蟹行，同时按 D。提前松 D 让车滑入黄线。','蟹行','先只用方向键试一次。注意车头已经过去时，车尾还在哪里。'],
+ ['等身体变轻，再放手','按住空格抓扶手。浮起来后，绿区松手，A / D 微调落点。','抓紧','观察舱里悬起的零件。松手太早撞回地板，太晚会从巡检机身后掠过。'],
+ ['送回一张双星合影','按 D 推进，松手滑行，再按 A 反推。画框对齐后按住空格曝光。','曝光','近处舱框会滑动，远处两颗星的位置不变。快门按得太早会留下拖影。'],
+ ['让最后一场日落停住','按住空格加载推力，虚线进绿区就松手。看余推把实线送到零。','拉杆','刹车时代的时间压缩模拟。日落与转子的变化是游戏反馈，不代表真实工程参数。']
+];
+let m,s,keys={},last=0;
+function reset(i=m){
+ m=i;keys={};s={t:0,run:false,result:0,reason:'',x:0,v:0,a:0,p:0,q:0,release:-1,after:0};
+ [...document.querySelectorAll('nav button')].forEach((b,j)=>b.setAttribute('aria-selected',j===i));
+ let [g,h,a,n]=copy[i];$('#goal').textContent=g;$('#help').textContent=h;$('#act').textContent='空格　'+a;$('#note').textContent=n;
+ $('#left').hidden=$('#right').hidden=i===3;
+ paint()
+}
+function finish(ok,why){if(!s.result){s.result=ok?1:-1;s.reason=why;s.after=0}}
+function input(code,on){
+ if(on&&code==='KeyR'){reset();return}
+ if(on&&/^Digit[1-4]$/.test(code)){reset(+code[5]-1);return}
+ if(!['KeyA','KeyD','Space'].includes(code)||s.result||!!keys[code]===on)return;
+ keys[code]=on;
+ if(on&&(code==='Space'||m===0||m===2))s.run=true;
+ if(code==='Space'&&!on&&m===1&&s.run&&s.release<0)s.release=s.t;
+}
+function step(dt){
+ if(!s.run)return;
+ if(s.result){s.after+=dt;return}
+ s.t+=dt;let k=+!!keys.KeyD-+!!keys.KeyA,held=keys.Space;
+ if(m===0){
+  if(!held)s.a=cap(s.a+k*dt*.84,-.95,.95);
+  s.v+=((held?k*148:172*wave(s.a))-s.v)*(1-Math.exp(-dt*3.4));
+  s.x+=s.v*dt;
+  // Project each corner of the long chassis into the slot, including gate thickness.
+  let gy=gateY(),l=500,r=642;
+  for(let y=-88;y<=88;y+=2)for(let x of [-43,43]){
+    let xx=330+s.x+x*Math.cos(s.a)-y*wave(s.a),yy=344+y*Math.cos(s.a)+x*wave(s.a);
+    if(Math.abs(yy-gy)<26&&(xx<l||xx>r))finish(false, y>0?'车尾擦门，提前回正':'车身碰门，试试蟹行')
+  }
+  if(Math.abs(s.x)>470)finish(false,'驶出冰道');
+  if(gy>474)finish(true,'末轴通过　/　净空确认')
+ }else if(m===1){
+  if(s.release>=1.35&&!s.p)s.x=cap(s.x+k*95*dt,-68,68);
+  if(s.release>=0&&s.release<1.35&&s.t>s.release+.4)finish(false,'还在超重，没能离地');
+  if(s.release<0&&s.t>2.65)finish(false,'扶手抓得太久，错过窗口');
+  if(s.release>=0&&s.t>=s.release+1.1&&!s.result&&!s.p){
+    if(Math.abs((2.9-s.t)*168-s.x)<=44)s.p=1;
+    else finish(false,s.release<1.8?'出发太早，扑空了':'慢了一步，巡检机已越过')
+  }
+  if(s.p&&s.t>=s.release+2.08)finish(true,'巡检机归槽　/　舱内恢复')
+ }else if(m===2){
+  s.v=cap(s.v+200*k*dt,-180,180);s.x+=s.v*dt;
+  if(s.x<-100||s.x>610){s.x=cap(s.x,-100,610);s.v*=-.28}
+  if(held){
+   s.p+=dt;s.q+=Math.abs(s.v)*dt;if(Math.abs(s.x-300)>35)s.a=1;
+   if(s.p>=.8)finish(!s.a&&s.q<14,s.a?'舱框挡住了画面':s.q>=14?'曝光时还在漂，星光拖尾':'曝光完成　/　给家的一张照片')
+  }else{s.p=s.q=s.a=0}
+ }else{
+  // q is the actual load. Integral of its exponential tail equals 0.65*q.
+  let target=held?32:0,old=s.q;
+  s.q=target+(old-target)*Math.exp(-dt/.65);
+  s.p+=target*dt+.65*(old-s.q);s.a+=s.q*dt*.057;
+  if(s.p>105)finish(false,'余推超限　/　下一次早一点松手');
+  if(!held&&s.q<.7&&s.p>0)finish(s.p>=95,s.p>=95?'自转归零　/　余晖留在地平线':'推力不足　/　太阳还在落下')
+ }
+}
+function gateY(){return -40+126*s.t}
+function ice(){
+ let gy=gateY(),x=330+s.x;
+ rect(0,0,1120,560,grad(0,560,'#6b899a','#344c60','#253847'));
+ for(let i=0;i<2;i++){
+  let x=i?840:0;rect(x,0,280,560,'#1e3442');
+  for(let j=-1;j<9;j++){let y=j*92+gy%92;
+   rect(x+5,y,270,86,'#435c69');rect(x+14,y+4,249,8,'#879fac');
+   for(let a=0;a<15;a++)rect(x+17+a*16,y+20,7,49,'#253f50')
+  }
+ }
+ for(let i of [500,642]){line(i,0,i,510,'#f6cc73',3);line(i+(i===500?-8:8),0,i+(i===500?-8:8),510,'#ffc27475')}
+ for(let i=0;i<9;i++){let y=(i*76+gy+76)%608;rect(570,y,3,39,'#fffff880')}
+ for(let i of [500,642]){
+ let a=i===500?0:642,w=i===500?500:478;
+ rect(a,gy-25,w,50,'#0f212e');rect(a,gy-23,w,12,'#b0cadd');
+ for(let j=a+14;j<a+w-10;j+=31)line(j,gy+18,j+16,gy-6,gold,9);
+ rect(i===500?i-6:i,gy-27,7,54,teal);glow(i,gy,40,'#66ffd899')
+ }
+ for(let [a,b,z] of dots){let y=(b+gy*1.5+560)%560;line(a,y,a+z*2,y+z*4,'#edfcff75',1)}
+ at(x,344,s.a,()=>{
+  rect(-40,-83,80,172,'#081118');
+  for(let j of [-1,1])for(let y of [-65,-35,19,46,72]){
+    at(38*j,y,keys.Space?cap(s.v/250,-.62,.62):y<0?s.a*.46:0,()=>{
+     rect(-8,-12,16,24,'#07131b');for(let i=-10;i<=11;i+=5)rect(-8,i,16,2,'#617988')
+    })
+  }
+  rect(-33,-85,66,170,'#bd592b');rect(-30,-80,60,37,'#fa9a53');
+  rect(-26,-76,52,12,'#113248');rect(-3,-76,6,12,'#c47639');
+  rect(-29,-34,58,112,'#3b5361');
+  for(let i=-29;i<76;i+=12)rect(-27,i,54,4,'#86a2ae');
+  for(let j of [-1,1]){rect(j*23-6,-88,12,6,white);glow(j*23,-90,48,'#bcedff8f');rect(j*24-5,81,10,5,red)}
+ });
+ label(keys.Space?'全轮同向':'常规转向',x,461,keys.Space?teal:white);
+ label('偏移 '+Math.round(241-s.x)+' px',570,107);
+}
+function astronaut(x,y,a){
+ at(x,y,a,()=>{
+  for(let i of [-1,1]){line(i*7,15,i*14,43,'#e9dec8',12);line(i*12,-4,i*26,-19,gold,10);rect(i*14-6,39,13,8,ink)}
+  rect(-15,-15,30,36,'#d8ded3');rect(-10,-10,20,18,'#e07440');rect(-7,-6,14,6,ink);
+  oval(0,-26,17,16,white);oval(3,-27,14,11,'#112737');line(-6,-31,10,-33,'#98c6d1',3);
+ })
+}
+function drone(x,y,a){
+ at(x,y,a,()=>{
+  for(let i of [-1,1]){oval(i*29,0,17,17,'#071623');oval(i*29,0,14,14,'#819da9',4)}
+  rect(-24,-14,48,28,'#d9d9c7');rect(-15,-10,30,20,ink);rect(-10,-4,20,8,s.p?teal:red)
+ })
+}
+function lift(){
+ let t=s.t, r=s.release, flight=r>=0?cap((t-r)/1.1):0, fall=s.p?cap((t-r-1.1)/.98)**2:0;
+ rect(0,0,1120,560,grad(0,490,'#040c17','#16446b','#94ccdf'));stars();
+ let h=254+Math.min(142,t*34);
+ oval(480,h+880,1280,880,'#8dddff');oval(480,h+890,1280,880,'#416884');
+ for(let i=0;i<20;i++)oval(80*i,h+64+50*wave(i*57),90,8,'#bbe0e33b',0,.1);
+ for(let a of [20,1050]){
+  rect(a,0,54,560,'#112533');for(let j=0;j<9;j++)rect(a+5,(j*82+t*350)%738,44,12,'#557586')
+ }
+ for(let i of [145,920]){rect(i,0,29,560,'#091925');rect(i+6,0,4,560,'#6a8294')}
+ rect(0,462,1120,98,ink);rect(0,462,1120,6,'#607885');
+ for(let i=0;i<16;i++)rect(i*73,478,65,10,'#253b47');
+ for(let i=0;i<13;i++){let u=cap((t-1.04)/.6)*(1-fall);rect(220+i*52,451-u*(35+110*wave(i*64)**2),8,9,'#dbdeca')}
+ let aim=cap((r<0?t:r)-1,0,.5),x=254+flight*389+fall*93+s.x*(1-fall),y=414-aim*48-flight*185+fall*184;
+ if(r>=0&&r<1.35){x=254+flight*100;y=414-22*wave(flight*8)}
+ let dx=s.p?x+33:643+(2.9-t)*168,dy=s.p?y-20:186+23*wave(t*2);
+ rect(695,437,125,23,'#153243');rect(695,437,125,6,s.p?teal:gold);
+ line(196,456,196,356,gold,9);line(196,357,269,357,gold,9);
+ drone(dx,dy,-.18+t*.1);astronaut(x,y,flight*.59*(1-fall));
+ if(!s.p&&dx<1010)bracket(dx,dy,106,62,gold);
+ let rate=cap((r<0?t:r)/3);
+ rect(300,76,520,11,'#203c50');rect(300+520*1.54/3,76,520*.52/3,11,teal);rect(298+520*rate,69,5,25,white);
+ label(!s.run?'按住抓紧':r>=0?s.p?'归槽':'滑行':t<1.54?'等待失重':t<=2.06?'现在松手':'错过窗口',560,124)
+}
+function planetSurface(jupiter){
+ let b=document.createElement('canvas');b.width=b.height=680;
+ const g=b.getContext('2d');g.beginPath();g.arc(340,340,335,0,TAU);g.clip();
+ g.fillStyle=jupiter?'#b87b4d':'#195a89';g.fillRect(0,0,680,680);
+ if(jupiter){
+ for(let i=0;i<80;i++){
+  g.fillStyle=['#8c442e8c','#e5aa7899','#ffd5a4ac','#9c543abd','#fbe7c6a0'][Math.floor(rand()*5)];
+  g.beginPath();for(let x=0;x<700;x+=5)g.lineTo(x,i*9+wave(x*.021+i)*6+rand()*3);g.lineTo(700,i*9+15);g.lineTo(0,i*9+14);g.fill()
+ }
+ for(let j=0;j<5;j++){g.fillStyle=['#dcb585','#8b4827','#e49c6d','#af5834','#a14927'][j];g.beginPath();g.ellipse(454,425,82-j*12,47-j*7,-.09,0,TAU);g.fill()}
+ }else{
+ for(let j=0;j<175;j++){
+  let u=rand()*680,v=rand()*680,land=j<53;
+  for(let i=0;i<45;i++){
+   g.fillStyle=land?'#84936e4f':'#dbf6ff45';g.beginPath();
+   g.ellipse(u+wave(i*.13)*35+i*1.9,v+wave(i*.15+u)*9+rand()*12,rand()*32,rand()*(land?22:5),wave(u)*.48,0,TAU);g.fill()
+  }
+ }}
+ let l=g.createRadialGradient(520,120,8,383,241,385);
+ ['#fff5da67','#ffeed000','#081c3499','#020912fb'].forEach((k,i)=>l.addColorStop([0,.34,.68,1][i],k));
+ g.fillStyle=l;g.fillRect(0,0,680,680);return b
+}
+const earth=planetSurface(false),jove=planetSurface(true);
+function orbit(){
+ rect(0,0,1120,560,'#030a14');stars();
+ glow(663,339,300,'#2b668b77');glow(729,192,131,'#c6895137');
+ at(695,181,-.17,()=>c.drawImage(jove,-84,-84,168,168));
+ at(421,380,.24,()=>{oval(0,0,196,196,'#59aeed',4);c.drawImage(earth,-200,-200,400,400)});
+ let x=860-s.x,ok=Math.abs(s.x-300)<=35;
+ for(let j of [-1,1]){
+  let a=x+309*j;
+  rect(a-(j<0?1200:0),0,1200,560,'#101f2a');
+  for(let z=0;z<5;z++){
+    let k=a+j*(z*61+37);
+    line(k,0,k+j*66,560,'#273d4e',35);
+    for(let i=0;i<10;i++)line(k+j*i*6,i*56,k+j*(i*6+26),i*56,'#071723',6)
+  }
+  line(a,0,a,560,'#577687',10);
+  for(let i=0;i<8;i++)rect(a-4,i*76,8,31,i%3?white:gold);
+ }
+ if(s.result===1){bracket(560,282,542,390,white);txt('01　/　家',324,451,20);return}
+ bracket(560,279,532,378,ok?teal:white);
+ if(s.q>4){for(let i=0;i<180;i++){let [u,v]=dots[i];if(Math.abs(u-x)<290)line(u,v,u+cap(s.q/60)*15,v,'#b9e1ff6b')}}
+ label(!ok?(s.x<300?'向右平移　→':'←　向左平移'):Math.abs(s.v)>17?'反推制动':'按住曝光',560,88,ok?teal:gold);
+ rect(409,436,302,6,'#163849');rect(409,436,s.p/.8*302,6,white);
+ txt('V  '+s.v.toFixed(0),560,414,17,white,'center');
+}
+function core(){
+ let heat=s.q/32,progress=cap(s.p/100),idle=s.result===1;
+ rect(0,0,1120,560,grad(0,560,'#101923','#241717','#090f15'));
+ glow(311,274,300,'#ff773331');
+ for(let j=0;j<18;j++)at(306,277,TAU*j/18,()=>{rect(-20,130,40,180,'#1c2a35');rect(-12,155,6,170,'#344452')});
+ for(let n=0;n<3;n++){
+  let r=212-n*54;
+  oval(306,277,r,r,'#060d14',42);oval(306,277,r,r,'#415463',36);
+  oval(306,277,r+20,r+20,'#7e94a2',2);
+  for(let i=0;i<32;i++)at(306,277,TAU*i/32+(n%2?-1:1)*s.a*(n+1)*.42,()=>{
+    rect(-r*.083,r-17,r*.166,34,'#152331');rect(-r*.073,r-14,r*.13,19,'#354655');
+    rect(-r*.066,r+8,r*.126,4,idle?teal:progress>(2-n)/3?gold:'#697e87');
+    if(i%4===0)rect(-4,r-12,8,14,'#b0bfbe')
+  })
+ }
+ glow(306,277,158,idle?'#6af9efcc':'rgba(255,136,47,'+(heat*.8)+')');
+ oval(306,277,68,68,ink);oval(306,277,64,64,idle?teal:gold,3);
+ txt(Math.max(0,100-s.p).toFixed(1),306,280,31,white,'center');txt('剩余自转',306,306,14,gold,'center');
+ let y=124+progress*100+(s.result<0&&s.p<95?s.after*12:0);
+ c.save();c.beginPath();c.rect(600,88,455,218);c.clip();
+ rect(600,88,455,218,grad(88,268,'#25334d','#a25746','#ffbd68'));
+ glow(830,y,145,'#ffac5c');oval(830,y,50,50,'#fff2bd');
+ for(let i=0;i<460;i++){let t=wave(i*.033)*6+wave(i*.13)*2+wave(i*.67);rect(600+i,244+t,2,104,'#241e29')}
+ for(let i of [650,983]){rect(i,190,6,62,ink);rect(i-6,186,18,8,ink)}
+ for(let i=0;i<45;i++)rect(610+i*10,259+wave(i*76)*8,4,2,gold);
+ c.restore();bracket(828,197,456,218,'#ac8974');txt('地表观测　/　时间压缩',621,119,16);
+ txt('制动进度',600,355,20);txt(idle?'停转':heat>.1?'加载中':'待机',1055,355,19,idle?teal:gold,'right');
+ let projected=cap((s.p+.65*s.q)/115),ax=600+455*projected;
+ rect(600,377,455,27,'#31414a');rect(600,377,455*95/115,27,'#202c37');
+ rect(600+455*95/115,377,455*10/115,27,'#247760');
+ rect(600,387,455*cap(s.p/115),7,gold);
+ c.setLineDash([5,3]);line(ax,362,ax,424,white,3);c.setLineDash([]);
+ txt('实线　已施加',600,453,16,gold);txt('虚线　含余推',1055,453,16,white,'right');
+ if(!s.result&&projected*115>=95&&projected*115<=105)label('松手',842,455,teal);
+}
+$('#save').onclick=()=>{
+ if(m!==2||s.result!==1)return;
+ const photo=document.createElement('canvas');photo.width=512;photo.height=356;
+ photo.getContext('2d').drawImage(C,304,102,512,356,0,0,512,356);
+ const a=document.createElement('a');a.href=photo.toDataURL();a.download='Home.png';a.click()
+};
+function paint(){
+ $('#save').hidden=!(m===2&&s.result===1);
+ c.save();[ice,lift,orbit,core][m]();c.restore();
+ rect(0,0,1120,48,'#060f17ed');rect(0,505,1120,55,'#060f17f5');
+ txt(['01   /   蟹行穿闸','02   /   失重截停','03   /   双星合影','04   /   地球刹车'][m],25,32,21);
+ txt('2D  INPUT STUDY     '+(s.t).toFixed(2)+' s',1092,31,17,gold,'right');
+ let color=s.result>0?teal:s.result<0?red:white;
+ txt(s.result?s.reason:copy[m][0],24,540,22,color);
+ let a=[['KeyA','A'],['KeyD','D'],['Space','SPACE']];
+ for(let [i,[k,v]] of a.entries()){
+   let on=!!keys[k];$(['#left','#right','#act'][i]).classList.toggle('on',on);
+   if(i<2&&m===3)continue;
+   let x=902+i*52;rect(x,516,i===2?90:42,32,on?gold:'#273946');txt(v,x+(i===2?45:21),538,17,on?ink:white,'center')
+ }
+ if(s.result)txt('R  重试',855,539,17,color,'right')
+}
+function frame(now){
+ let dt=Math.min((now-last)/1000,.08);last=now;
+ while(dt>0){let n=Math.min(dt,1/120);step(n);dt-=n}
+ paint();requestAnimationFrame(frame)
+}
+document.querySelectorAll('nav button').forEach((b,i)=>b.onclick=()=>reset(i));
+$('#again').onclick=()=>reset();
+for(let [id,k] of [['left','KeyA'],['right','KeyD'],['act','Space']]){
+ let b=$('#'+id);b.onpointerdown=e=>{e.preventDefault();b.setPointerCapture(e.pointerId);input(k,true)};
+ b.onlostpointercapture=()=>input(k,false)
+}
+for(let evt of ['keydown','keyup'])window.addEventListener(evt,e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||e.repeat)return;
+ let k=({ArrowLeft:'KeyA',ArrowRight:'KeyD'})[e.code]||e.code;
+ if(['Space','KeyA','KeyD'].includes(k))e.preventDefault();
+ input(k,evt==='keydown')
+});
+window.onblur=()=>{for(let k of Object.keys(keys))input(k,false)};
+reset(cap((Number(location.hash.slice(1))||1)-1,0,3));requestAnimationFrame(frame);
+</script></body></html>

@@ -1,6 +1,8 @@
 # The Wandering Earth · 流浪地球：远征（暂名）
 
-**如果《流浪地球》做成 3A 游戏，会是什么样？** 三人使用 Agent、Unreal Engine 和 Blender 制作的非官方科幻游戏演示。以 72 小时为首轮计划，目标是录出 120 秒有实际操作的开场。当前为前期制作仓库，尚无可运行工程或成品资产。
+**如果《流浪地球》做成 3A 游戏，会是什么样？** 三人使用 Agent、Unreal Engine 和 Blender 制作的非官方科幻游戏演示。以 72 小时为首轮计划，目标是录出 120 秒有实际操作的开场。当前有四个独立的网页玩法小样，尚无可运行的 UE 工程。
+
+**[玩法试验台](Docs/Design/Playtest.html)**　拉取后双击 `Docs/Design/Playtest.html`，按 1–4 任选场景。用 A / D、空格操作，R 重试。详见 [玩法设计](Docs/Design/GDD.md)。
 
 [资产预览](preview/README.md) · [协作规则](AGENTS.md) · [分工与排期](Docs/Production/Plan.md) · [资产表](Docs/Assets/Register.csv) · [场景参考图](reference/README.md) · [分镜](Docs/Storyboards/Opening.md)
 
@@ -14,10 +16,10 @@
 
 | 章节 | 需要录到的瞬间 | 关卡任务 | 图板 |
 |---|---|---|---|
-| 01 冰原远征 | 雨刮扫开风雪，车队路线尽头出现天梯 | [驾驶](Docs/Levels/01-Ice.md) | [冰原](reference/01-Ice/README.md) |
-| 02 天梯危机 | 舱内发生危机，舷窗外蓝天变成星空 | [升空](Docs/Levels/02-Lift.md) | [天梯](reference/02-Lift/README.md) |
-| 03 地球之外 | 手松开扶栏，地球从舱壁背后显露 | [失重](Docs/Levels/03-Orbit.md) | [轨道](reference/03-Orbit/README.md) |
-| 04 行星之心 | 拉杆到底，机械从脚下向上逐层苏醒 | [启动](Docs/Levels/04-Core.md) | [地心](reference/04-Core/README.md) |
+| 01 冰原远征 | 全轮同向，车身横移穿过偏置窄闸 | [驾驶](Docs/Levels/01-Ice.md) | [冰原](reference/01-Ice/README.md) |
+| 02 天梯危机 | 借失重松手，横穿舷窗截停巡检机 | [升空](Docs/Levels/02-Lift.md) | [天梯](reference/02-Lift/README.md) |
+| 03 地球之外 | 反推停稳，拍下地球和木星的合影 | [失重](Docs/Levels/03-Orbit.md) | [轨道](reference/03-Orbit/README.md) |
+| 04 行星之心 | 提前松杆，余推让最后一场日落停住 | [启动](Docs/Levels/04-Core.md) | [地心](reference/04-Core/README.md) |
 
 ## 制作手册
 
