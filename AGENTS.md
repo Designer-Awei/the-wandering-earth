@@ -5,7 +5,7 @@
 ## 每次接手
 
 1. 先读 README、Docs/Production/Plan.md、对应关卡、Docs/Assets/Register.csv 和 reference 对应图板。确认岗位、资产 ID、依赖、镜头、验收条件。没有指定岗位时先从任务路径与已认领记录判断，有重叠才协调。
-2. 查看 `git status -sb`、`git branch --show-current`、`git lfs status`。保留其他人的未提交工作。更新前 fetch，干净的 main 只做快进。分支用 `game/ICE-01-drive`、`char/SH-01-body`、`env/COR-01-hall` 等。不同 Agent 在独立工作副本或 worktree 操作。
+2. 三岗和各自的 Agent 统一在 `main` 工作，直接推送，不另建开发分支或 PR。并行工作用独立克隆。先查看 `git status -sb` 和 `git lfs status`，保留他人改动。确认工作区干净且无遗漏的本地提交后，切到 `main`，执行 `git pull --ff-only origin main`。
 3. 以资产 ID 创建或认领 GitHub Issue，写明改动路径、占用的共享文件及预计交接点。创建前查同 ID。没有 Issue 权限时在团队共用任务列表认领并在交接记录中写明。一个二进制文件同一时间只有一个写入者。
 4. 优先做支持 P0 镜头的最小可测版本。先交灰盒和接口再精修。变更单位、骨架、插槽、输入、命名、引擎版本或公共材质前，记录兼容影响并与下游协调。
 
@@ -18,7 +18,7 @@
 | ENV 场景地编 | 创建并维护唯一 UE 工程、项目描述与基础配置，Blender 机械、载具、场景、组件与对应 Exports、Content/TWE/Environment、Maps/Levels、FX | 静态及可动件、枢轴、环境图层、灯光特效 |
 | PM 管理 | Docs、reference、根规则、公共清单、里程碑 | 协调归属、处理冲突、汇总证据与缺口 |
 
-ENV 创建并提交 Unreal/TWE.uproject，记录 UE 版本和插件。GAME 负责玩法设计和实现，拉取该工程后接入输入、测试场和玩法，不另建工程。共享文件由一人集成。ENV 交可旋转轮组和驾驶位，CHAR 交握持动作，GAME 写驾驶逻辑。不可同时改同一车辆蓝图、骨架、关卡或 .blend。遇到二进制冲突保留双方分支，由占用者在编辑器中重做整合。禁止强推、批量覆盖、擅自清理他人目录。
+ENV 创建并提交 Unreal/TWE.uproject，记录 UE 版本和插件。GAME 负责玩法设计和实现，拉取该工程后接入输入、测试场和玩法，不另建工程。共享文件由一人集成。ENV 交可旋转轮组和驾驶位，CHAR 交握持动作，GAME 写驾驶逻辑。不可同时改同一车辆蓝图、骨架、关卡或 .blend。遇到二进制冲突保留双方文件版本，由占用者在编辑器中重做整合。禁止强推、批量覆盖、擅自清理他人目录。
 
 ## 交付
 
@@ -27,5 +27,6 @@ ENV 创建并提交 Unreal/TWE.uproject，记录 UE 版本和插件。GAME 负�
 - 每次只提交本任务路径，先看 `git diff --cached --stat` 和 `git lfs status`。禁止提交密钥、绝对本机路径、缓存、未获再分发许可的原图、电影片段、商业素材包或未经整理的个人录屏原片。reference 仅用于研究，禁止把参考图导入游戏冒充自制资产。
 - 用编辑器移动 UE 资产并检查引用。不要在资源管理器里直接重命名 .uasset 或 .umap。大文件先查 LFS 属性，新增类型先约定。
 - 执行 `python Tools/check.py`，并按 Docs/Production/Review.md 做对应验证。没有运行的检查写“未测”和原因。区分设计、已制作、已导入、已联调、已验收。
-- 提交消息示例 `[ENV][ICE-02] 拆分轮组并标记驾驶位`。PR 按 .github 模板列出 ID、预览、测试和接手人。只更新自己负责的清单行，跨岗改动交 PM 汇总。合入后释放占用。
+- 提交消息示例 `[ENV][ICE-02] 拆分轮组并标记驾驶位`。只更新自己负责的清单行，跨岗改动交 PM 汇总。需交接时按 [交接模板](Docs/Production/Handoff.md) 写明资产 ID、预览、测试和接手人。
+- 确认当前分支为 `main`，提交后执行 `git push origin main`。若远端有新提交导致推送被拒，确认工作区干净且本地待推提交均属本次任务，再用 `git pull --rebase origin main` 同步。冲突时先协调，解决后复测再推送。核对远端包含本次提交后释放占用。
 - 不把聊天中的设想、镜头合成、临时手调数据写成电影官方设定或实机测试结果。新增设计标注来源、状态与验证方法。

@@ -1,8 +1,8 @@
 # 交接记录模板
 
-复制到 PR 或单独的 Docs/Production/Handoffs/资产ID-日期.md。
+需要跨岗交接时，复制到 Docs/Production/Handoffs/资产ID-日期.md，随资产直接推送到 main。
 
-- 岗位 / 资产 ID / 分支和提交 / 对应镜头
+- 岗位 / 资产 ID / main 提交记录 / 对应镜头
 - 当前状态与下一位接手人
 - 源文件、交换文件、引擎资产相对路径
 - Blender 与 UE 版本、导出参数、插件与来源许可

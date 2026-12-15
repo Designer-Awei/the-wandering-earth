@@ -8,6 +8,8 @@
 
 ## 从这里开工
 
+**三岗统一在 `main` 上协作，直接推送，不另建开发分支或 PR。** 开工前在干净的 `main` 上执行 `git pull --ff-only origin main`。完成检查并提交后执行 `git push origin main`。若队友先推送了更新，按 [协作规则](AGENTS.md) 同步后再推，禁止强推。
+
 1. 安装 Git LFS，执行 `git lfs install`、`git clone https://github.com/Designer-Awei/the-wandering-earth.git`，进入仓库后执行 `git lfs pull`。已有工作区先看 `git status -sb`。
 2. 告诉 Agent 你的岗位、场景与资产编号，先读 [AGENTS.md](AGENTS.md)。按照 [任务认领表](Docs/Production/Plan.md) 认领，首日先对齐尺度、骨架和可交互件。
 3. **ENV 地编负责人创建并提交唯一的 `Unreal/TWE.uproject`**，确认 UE 版本和插件。GAME 负责玩法设计，先定输入和状态，再接入地编提交的工程。CHAR 先做尺度样件和动作。具体工具版本见 [版本记录](Docs/Production/Versions.md)。
