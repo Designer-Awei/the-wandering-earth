@@ -1,0 +1,27 @@
+# The Wandering Earth · 流浪地球：远征（暂名）
+
+**如果《流浪地球》做成 3A 游戏，会是什么样？** 三人使用 Agent、Unreal Engine 和 Blender 制作的非官方科幻游戏演示。以 72 小时为首轮计划，目标是录出 120 秒有实际操作的开场。当前为前期制作仓库，尚无可运行工程或成品资产。
+
+[协作规则](AGENTS.md) · [分工与排期](Docs/Production/Plan.md) · [资产表](Docs/Assets/Register.csv) · [场景参考图](reference/README.md) · [分镜](Docs/Storyboards/Opening.md)
+
+## 从这里开工
+
+1. 安装 Git LFS，执行 `git lfs install`、`git clone https://github.com/Designer-Awei/the-wandering-earth.git`，进入仓库后执行 `git lfs pull`。已有工作区先看 `git status -sb`。
+2. 告诉 Agent 你的岗位、场景与资产编号，先读 [AGENTS.md](AGENTS.md)。按照 [任务认领表](Docs/Production/Plan.md) 认领，首日先对齐尺度、骨架和可交互件。
+3. 玩法负责人验证本机 UE 版本和插件后，在 `Unreal/` 根部创建唯一工程。其他两岗可以先用 Blender 做尺度样件和灰盒。具体工具版本见 [版本记录](Docs/Production/Versions.md)。
+4. 从根目录执行 `python Tools/check.py` 校验表格和文档。打开 [参考图目录](reference/README.md) 或双击 `reference/index.html` 对照工作。在线图由原站提供。
+
+| 章节 | 需要录到的瞬间 | 关卡任务 | 图板 |
+|---|---|---|---|
+| 01 冰原远征 | 雨刮扫开风雪，车队路线尽头出现天梯 | [驾驶](Docs/Levels/01-Ice.md) | [冰原](reference/01-Ice/README.md) |
+| 02 天梯危机 | 舱内发生危机，舷窗外蓝天变成星空 | [升空](Docs/Levels/02-Lift.md) | [天梯](reference/02-Lift/README.md) |
+| 03 地球之外 | 手松开扶栏，地球从舱壁背后显露 | [失重](Docs/Levels/03-Orbit.md) | [轨道](reference/03-Orbit/README.md) |
+| 04 行星之心 | 拉杆到底，机械从脚下向上逐层苏醒 | [启动](Docs/Levels/04-Core.md) | [地心](reference/04-Core/README.md) |
+
+## 制作手册
+
+- [GDD · 玩法和范围](Docs/Design/GDD.md) · [TDD · 系统与接口](Docs/Technical/TDD.md) · [美术指导](Docs/ArtDirection/Guide.md)
+- [Blender → UE 交付](Docs/Technical/Pipeline.md) · [资产编号和状态](Docs/Assets/README.md) · [联调与验收](Docs/Production/Review.md)
+- [UE 目录](Unreal/README.md) · [Blender 目录](Blender/README.md) · [交接模板](Docs/Production/Handoff.md)
+
+公开仓库仅收录可以公开的项目文件。电影、游戏、商标与参考图归各自权利方所有。未附第三方素材再分发授权。原创演绎、实机录制、引擎过场与离线 CG 需分别标注。

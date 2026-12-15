@@ -1,0 +1,35 @@
+# Unreal generated state
+/Unreal/Binaries/
+/Unreal/DerivedDataCache/
+/Unreal/Intermediate/
+/Unreal/Saved/
+/Unreal/Plugins/**/Intermediate/
+/Unreal/Plugins/**/Binaries/
+/Unreal/Content/Developers/
+/Unreal/Content/Collections/
+.vs/
+.idea/
+*.sln
+*.suo
+*.VC.db
+*.VC.opendb
+*.xcodeproj/
+*.xcworkspace/
+*.code-workspace
+__pycache__/
+*.pyc
+*.blend[0-9]*
+*.blend@
+*.autosave
+*.tmp
+Thumbs.db
+.DS_Store
+.env
+.env.*
+!.env.example
+# Public repo. Local screening copies, captures, licensed packs and builds.
+/reference/**/local/
+/LocalOnly/
+/Builds/
+/Captures/
+/Exports/_scratch/

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>远征 / 场景参考库</title>
+<style>
+*{box-sizing:border-box}body{background:#0e1215;color:#f1f3ef;margin:0;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1540px;margin:auto;padding:4vw}header{display:flex;align-items:end;justify-content:space-between;border-top:2px solid #ff9d53;padding:24px 0;gap:12px;flex-wrap:wrap}h1{font-size:clamp(26px,3vw,44px);letter-spacing:.05em;margin:6px 0 0}small,b{font:600 13px/1.6 Consolas,monospace;letter-spacing:.07em;color:#ffab69}nav{display:flex;flex-wrap:wrap;gap:6px}button,a{font:inherit;color:inherit}button{cursor:pointer;border:1px solid #45515b;background:#151d23;padding:7px 14px;border-radius:3px}button:hover,button[aria-pressed=true]{background:#ffad70;color:#111;border-color:#ffad70}section{margin-top:36px}h2{margin:0}p{color:#bcc6cd;margin:4px 0 15px}.grid{display:grid;gap:24px 16px;grid-template-columns:repeat(auto-fill,minmax(min(360px,100%),1fr))}article{border-top:1px solid #485058;padding-top:12px}article button{display:block;padding:0;border:0;width:100%;overflow:hidden;background:#06090a;margin:8px 0 12px}img{object-fit:contain;display:block;width:100%;aspect-ratio:2/1;background:#07090b;color:#dbd6cd}article img{transition:transform .25s}article button:hover img{transform:scale(1.035)}h3{margin:5px 0;font-size:18px}a{color:#b5c8d6;font-size:13px;text-underline-offset:4px}dialog{color:inherit;background:#12191e;border:1px solid #46515b;width:min(1240px,96vw);padding:16px}dialog::backdrop{background:#000d}dialog img{aspect-ratio:auto;height:62vh}footer{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:12px}footer a{margin-right:auto}i{font-style:normal;color:#a0afb8;font-size:13px}
+</style>
+<main><header><div><small>THE WANDERING EARTH　 /　 VISUAL RESEARCH</small><h1>远征　场景参考库</h1></div><nav></nav></header>
+<p id="count"></p><div id="wall"></div></main>
+<dialog><img alt=""><h3></h3><p></p><footer><a target="_blank" rel="noopener noreferrer">来源</a><button id="prev">← 上一张</button><button id="next">下一张 →</button><button id="close">关闭 Esc</button></footer></dialog>
+<script>
+const [scenes,refs]=/*DATA*/;
+const $=s=>document.querySelector(s),box=$("dialog");
+let shown=[],current=0;
+function el(tag,text,parent){const n=document.createElement(tag);n.textContent=text;parent.append(n);return n}
+function loadImage(img,r){
+ img.alt=r.name+" · 图片未加载时请查看来源";img.referrerPolicy="no-referrer";
+ img.onerror=()=>{img.onerror=null;img.src=r.url};img.src=r.local
+}
+function openAt(i){
+ current=(i+shown.length)%shown.length;const r=shown[current];loadImage($("dialog img"),r);
+ $("dialog h3").textContent=r.id+"　"+r.name+"　/　"+r.ids;
+ $("dialog p").textContent=r.note;$("dialog a").textContent=r.source+" ↗";$("dialog a").href=r.page;
+ if(!box.open)box.showModal()
+}
+function draw(key){
+ const wall=$("#wall");wall.replaceChildren();shown=refs.filter(r=>!key||r.scene===key);
+ $("#count").textContent=shown.length+" 张参考　/　点击图片放大，方向键切换。图片归原权利方，仅供研究。";
+ document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-pressed",String(b.value===key)));
+ for(const [id,[title,code,intro,shots]] of Object.entries(scenes)){
+ if(key&&id!==key)continue;
+ const section=el("section","",wall);el("small",code+"   /   "+shots,section);el("h2",title,section);el("p",intro,section);
+ const grid=el("div","",section);grid.className="grid";
+ shown.forEach((r,i)=>{if(r.scene!==id)return;
+ const card=el("article","",grid);el("b",r.id,card);el("i","　"+r.ids,card);
+ const btn=el("button","",card);btn.onclick=()=>openAt(i);loadImage(el("img","",btn),r);
+ el("h3",r.name,card);el("p",r.note,card);
+ const a=el("a",r.source+" ↗",card);a.href=r.page;a.target="_blank";a.rel="noopener noreferrer"
+ })}}
+for(const [id,[title]] of [["",["全部"]],...Object.entries(scenes)]){
+ const b=el("button",title,$("nav"));b.value=id;b.onclick=()=>draw(id)}
+$("#prev").onclick=()=>openAt(current-1);$("#next").onclick=()=>openAt(current+1);$("#close").onclick=()=>box.close();
+box.onkeydown=e=>{if(e.key==="ArrowLeft")openAt(current-1);if(e.key==="ArrowRight")openAt(current+1)};
+draw("")
+</script></html>

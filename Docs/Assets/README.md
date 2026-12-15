@@ -1,0 +1,9 @@
+# 资产清单使用说明
+
+打开 [Register.csv](Register.csv)。每行是一份可独立交接的工作，包含实体模型、动作、特效、音频、程序与录制任务。ID 前缀 SH、ICE、LFT、ORB、COR、END 对应共享、冰原、天梯、轨道、地心、片尾。空依赖写 - ，多项用空格分隔。镜头对照 [开场分镜](../Storyboards/Opening.md)。
+
+- 认领时保留岗位，状态改为制作中，交接记录填 Issue 或记录链接。依赖是最终联调条件，灰盒阶段可先使用同名占位件。
+- 状态依次为待认领 → 制作中 → 待联调 → 已联调 → 已验收。受阻改为阻塞并写原因。可延后项标记延期，保留原始编号。
+- 名称或范围变更保留 ID。拆分任务新增 ID 并同步依赖、镜头和参考图。执行根目录校验脚本。CSV 使用 UTF-8，不能以本机绝对路径作为交接记录。
+- ENV 的 Vehicles、Machinery、Environments、ModularKit 使用同名 Blender 和 Exports 子目录，UE 归 Environment。CHAR 使用 Characters、Animations，UE 归 Characters。FX、Materials、Audio、Cinematics、Gameplay 为引擎工作，分别使用 FX、Environment/Materials、Gameplay/Audio、Cinematics、Gameplay。工具放 Tools。地图按 Unreal 目录说明归属。
+- 清单数量与工时不同。优先共享轮组、同一角色骨架和地球视景层。场景岗负载偏高时先用组件复用和远景简化，暂缓 P1/P2。替身必须在记录中标出。
