@@ -6,6 +6,8 @@
 
 [资产预览](preview/README.md) · [协作规则](AGENTS.md) · [分工与排期](Docs/Production/Plan.md) · [资产表](Docs/Assets/Register.csv) · [场景参考图](reference/README.md) · [分镜](Docs/Storyboards/Opening.md)
 
+**连贯版搭建入口：** [五阶段玩法](Docs/Design/PlayDirection.md) · [灰盒地图与转场](Docs/Design/MapFlow.md) · [核心场景与资产](Docs/Assets/CoreSceneAssets.md)。这些是下一版设计；上面的网页仍是独立小样，片头另有分镜。
+
 ## 从这里开工
 
 **三岗统一在 `main` 上协作，直接推送，不另建开发分支或 PR。** 开工前在干净的 `main` 上执行 `git pull --ff-only origin main`。完成检查并提交后执行 `git push origin main`。若队友先推送了更新，按 [协作规则](AGENTS.md) 同步后再推，禁止强推。

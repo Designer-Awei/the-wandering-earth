@@ -2,6 +2,10 @@
 
 适用于本仓库所有人及 Agent。以中文更新文档，代码、目录与资产标识使用 ASCII。开始前再读工作路径内层的 AGENTS.md。
 
+## 连贯版入口
+
+- [五阶段玩法方向](Docs/Design/PlayDirection.md) · [灰盒地图、房间与转场](Docs/Design/MapFlow.md) · [核心场景与资产分工](Docs/Assets/CoreSceneAssets.md)。新连贯版按这三处交接；[四关独立小样](Docs/Design/GDD.md)与[独立片头](Docs/Storyboards/Opening.md)各自保留，不作为连贯版已完成的证明。
+
 ## 每次接手
 
 1. 先读 README、Docs/Production/Plan.md、对应关卡、Docs/Assets/Register.csv 和 reference 对应图板。确认岗位、资产 ID、依赖、镜头、验收条件。没有指定岗位时先从任务路径与已认领记录判断，有重叠才协调。
@@ -14,7 +18,7 @@
 | 岗位 | 主写范围 | 交给下一岗的内容 |
 |---|---|---|
 | GAME 玩法 | 玩法设计、Unreal 下 Source、输入配置、Content/TWE/Gameplay、Cinematics、Maps/Integration | 输入与状态、交互事件、测试场、集成和录制 |
-| CHAR 人物动作 | Blender/Characters、Animations 与对应 Exports、Content/TWE/Characters | 骨架、服装、接触点、四场景人物静态正视图、侧视图和动作演示 |
+| CHAR 人物动作 | Blender/Characters、Animations 与对应 Exports、Content/TWE/Characters；笨笨、门框机器人、敌人、外骨骼、武器道具及附着效果 | 骨架、服装、接触点、人物和机器人动作、道具挂点与随角色效果；静态图和动作演示 |
 | ENV 场景地编 | 创建并维护唯一 UE 工程、项目描述与基础配置，Blender 机械、载具、场景、组件与对应 Exports、Content/TWE/Environment、Maps/Levels、FX | 静态及可动件、枢轴、环境图层、灯光特效 |
 | PM 管理 | Docs、reference、根规则、公共清单、里程碑 | 协调归属、处理冲突、汇总证据与缺口 |
 
@@ -25,6 +29,7 @@ ENV 创建并提交 Unreal/TWE.uproject，记录 UE 版本和插件。GAME 负�
 - 每次推送新增或修改的资产，三岗都要在同一次推送中附上每项资产对应的 **5 秒 MP4**。统一放在根目录 `preview/<场景代号>/<岗位>/<资产ID>.mp4`，含共享件。更新时同步重录。纯文档和无资产变动的维护提交无需视频。
 - CHAR 在 ICE、LFT、ORB、COR 四个场景分别交付人物静态正视图、侧视图和对应动作视频。复用骨架也要分别展示各场景的服装和动作。见 [预览要求](preview/README.md)。
 - 每次只提交本任务路径，先看 `git diff --cached --stat` 和 `git lfs status`。禁止提交密钥、绝对本机路径、缓存、未获再分发许可的原图、电影片段、商业素材包或未经整理的个人录屏原片。reference 仅用于研究，禁止把参考图导入游戏冒充自制资产。
+- 借用 UE、Blender 或其他库资产，先核对来源、许可、修改／视频用途和公开源文件再分发是否允许，记录在交接中。只有视频使用许可的源文件不能入公开仓。见 [资产许可与归属](Docs/Assets/CoreSceneAssets.md)。
 - 用编辑器移动 UE 资产并检查引用。不要在资源管理器里直接重命名 .uasset 或 .umap。大文件先查 LFS 属性，新增类型先约定。
 - 执行 `python Tools/check.py`，并按 Docs/Production/Review.md 做对应验证。没有运行的检查写“未测”和原因。区分设计、已制作、已导入、已联调、已验收。
 - 提交消息示例 `[ENV][ICE-02] 拆分轮组并标记驾驶位`。只更新自己负责的清单行，跨岗改动交 PM 汇总。需交接时按 [交接模板](Docs/Production/Handoff.md) 写明资产 ID、预览、测试和接手人。
