@@ -1,6 +1,6 @@
 # The Wandering Earth · 流浪地球：远征（暂名）
 
-**如果《流浪地球》做成 3A 游戏，会是什么样？** 三人使用 Agent、Unreal Engine 和 Blender 制作的非官方科幻游戏演示。已有四个独立网页小样；下一轮试行一个主 Agent 带子代理做完整的冰原到轨道样板，不以录出片头作为可玩验收。
+**如果《流浪地球》做成 3A 游戏，会是什么样？** 三人使用 Agent、Unreal Engine 和 Blender 制作的非官方科幻游戏演示。已有四个独立网页小样；下一轮试行一个主 Agent 带子代理做从冰原到轨道、返地并亲手启动行星发动机的可玩样板，不以录出片头作为可玩验收。
 
 **[玩法试验台](Docs/Design/Playtest.html)**　拉取后双击 `Docs/Design/Playtest.html`，按 1–4 任选场景。用 A / D、空格操作，R 重试。详见 [玩法设计](Docs/Design/GDD.md)。
 
