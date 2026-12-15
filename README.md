@@ -6,7 +6,7 @@
 
 [资产预览](preview/README.md) · [协作规则](AGENTS.md) · [分工与排期](Docs/Production/Plan.md) · [资产表](Docs/Assets/Register.csv) · [场景参考图](reference/README.md) · [分镜](Docs/Storyboards/Opening.md)
 
-**本轮开工入口：** [主 Agent 自主迭代](Docs/Production/AgentPilot.md) · [试运行资产目录](Docs/Assets/PilotAssets.csv)。先看 B 站对标，再做灰盒、独立试玩、修复、回归，最后只交一个可运行版本。
+**本轮开工入口：** [3A 制作核心模板](Docs/Production/CorePrompt.md) · [主 Agent 自主迭代](Docs/Production/AgentPilot.md) · [试运行资产目录](Docs/Assets/PilotAssets.csv)。先看 B 站对标，再做灰盒、独立试玩、修复、回归，最后只交一个可运行版本。
 
 **连贯版搭建入口：** [五阶段玩法](Docs/Design/PlayDirection.md) · [灰盒地图与转场](Docs/Design/MapFlow.md) · [核心场景与资产](Docs/Assets/CoreSceneAssets.md)。这些是下一版设计；上面的网页仍是独立小样，片头另有分镜。
 

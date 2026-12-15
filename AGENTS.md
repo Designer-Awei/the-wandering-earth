@@ -4,7 +4,7 @@
 
 ## 当前试运行｜主 Agent 带队
 
-- 先读[自主迭代试运行](Docs/Production/AgentPilot.md)和[本轮资产目录](Docs/Assets/PilotAssets.csv)。主 Agent 统筹 B 站实机对标、子代理实现、独立试玩、修复与复测，最终只交一个可运行版本供人验收。GAME／CHAR／ENV 仍标资产和文件归属，不作为试运行的逐岗人工签收。
+- 先读[3A 制作核心模板](Docs/Production/CorePrompt.md)与[自主迭代试运行](Docs/Production/AgentPilot.md)和[本轮资产目录](Docs/Assets/PilotAssets.csv)。主 Agent 统筹 B 站实机对标、子代理实现、独立试玩、修复与复测，最终只交一个可运行版本供人验收。GAME／CHAR／ENV 仍标资产和文件归属，不作为试运行的逐岗人工签收。
 - 试运行先在独立工作区完成冰原到轨道的完整链。日常可逆决策由主 Agent 做；许可不清、覆盖别人改动或不可逆发布才暂停。试运行的内部候选不要求逐件视频，不得冒充公开交付。公开提交与旧样片仍遵守下方规则。
 
 ## 连贯版入口
