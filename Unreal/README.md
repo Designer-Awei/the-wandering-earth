@@ -1,6 +1,6 @@
 # UE 工程根目录
 
-预留唯一 TWE.uproject 的位置。尚未创建引擎工程，不能直接运行。GAME 先在空目录用选定版本生成工程，再将必要工程文件合入此处，保留已提交规则与子目录。蓝图工程可暂不使用 Source。提交前在另一台机器打开验证。
+预留唯一 TWE.uproject 的位置。尚未创建引擎工程，不能直接运行。**ENV 地编负责人**创建工程，保留已提交规则与子目录。ENV 提交工程和版本、插件清单，GAME 与 CHAR 拉取后在另一台机器打开验证。GAME 只在此工程内接入玩法，不创建第二个工程。
 
 - Content/TWE/Gameplay、Cinematics、Maps/Integration 由 GAME 负责。
 - Content/TWE/Characters 由 CHAR 负责。

@@ -2,14 +2,15 @@
 
 **如果《流浪地球》做成 3A 游戏，会是什么样？** 三人使用 Agent、Unreal Engine 和 Blender 制作的非官方科幻游戏演示。以 72 小时为首轮计划，目标是录出 120 秒有实际操作的开场。当前为前期制作仓库，尚无可运行工程或成品资产。
 
-[协作规则](AGENTS.md) · [分工与排期](Docs/Production/Plan.md) · [资产表](Docs/Assets/Register.csv) · [场景参考图](reference/README.md) · [分镜](Docs/Storyboards/Opening.md)
+[资产预览](preview/README.md) · [协作规则](AGENTS.md) · [分工与排期](Docs/Production/Plan.md) · [资产表](Docs/Assets/Register.csv) · [场景参考图](reference/README.md) · [分镜](Docs/Storyboards/Opening.md)
 
 ## 从这里开工
 
 1. 安装 Git LFS，执行 `git lfs install`、`git clone https://github.com/Designer-Awei/the-wandering-earth.git`，进入仓库后执行 `git lfs pull`。已有工作区先看 `git status -sb`。
 2. 告诉 Agent 你的岗位、场景与资产编号，先读 [AGENTS.md](AGENTS.md)。按照 [任务认领表](Docs/Production/Plan.md) 认领，首日先对齐尺度、骨架和可交互件。
-3. 玩法负责人验证本机 UE 版本和插件后，在 `Unreal/` 根部创建唯一工程。其他两岗可以先用 Blender 做尺度样件和灰盒。具体工具版本见 [版本记录](Docs/Production/Versions.md)。
+3. **ENV 地编负责人创建并提交唯一的 `Unreal/TWE.uproject`**，确认 UE 版本和插件。GAME 负责玩法设计，先定输入和状态，再接入地编提交的工程。CHAR 先做尺度样件和动作。具体工具版本见 [版本记录](Docs/Production/Versions.md)。
 4. 从根目录执行 `python Tools/check.py` 校验表格和文档。打开 [参考图目录](reference/README.md) 或双击 `reference/index.html` 对照工作。在线图由原站提供。
+5. 每次推送新增或更新的资产，同批提交对应的 **5 秒 MP4** 到根目录 [preview/](preview/README.md)。人物岗另交四场景各自的正视图、侧视图和动作演示。拉取后用 `python Tools/preview.py` 生成本地浏览页。
 
 | 章节 | 需要录到的瞬间 | 关卡任务 | 图板 |
 |---|---|---|---|

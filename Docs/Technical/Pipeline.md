@@ -11,6 +11,10 @@
 5. 首批握持点采用 Seat_Driver、Grip_L、Grip_R、Rail_01、Lever_01、Port_01。ENV 提供锚点位置与朝向，CHAR 对齐手掌和坐姿，GAME 在测试场切换输入。没有可用骨架时用位置标记先验收。
 6. 首次导入检查材质、碰撞、骨骼比例、动画首尾、左右手和引用。替换源件后再重导一次，确认蓝图、材质实例和插槽不丢失。按 [交接模板](../Production/Handoff.md) 留证。
 
+## 预览交付
+
+三岗推送时，按资产 ID 同批提交对应 5 秒 MP4，CHAR 另交四场景人物正视图、侧视图和动作。详见 [preview](../../preview/README.md)。Captures/ 留作原始录制，选好的预览放在仓库根目录 preview/ 并走 Git LFS。
+
 ## 命名与版本
 
 静态网格 SM_、骨骼网格 SK_、骨架 SKEL_、动画 AN_、动画蓝图 ABP_、材质 M_、实例 MI_、贴图 T_、通用蓝图 BP_、关卡 L_、序列 LS_。UE 资产不加 final、日期和人员名。版本保留在 Git。源件、交换件和引擎件通过 ID 相连，临时导出只放 Exports/_scratch/。

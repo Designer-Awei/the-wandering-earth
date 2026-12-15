@@ -4,7 +4,7 @@
 
 ## 工程边界
 
-- 项目根为 Unreal/，项目内统一 /Game/TWE。GAME 建 L_Integration 与 BP_DemoDirector，ENV 分别维护 L_ICE、L_LFT、L_ORB、L_COR。四张地图可单独 PIE，入口通过选关或关卡跳转加载。先验证一张空关和角色出生，再接内容。
+- ENV 负责创建并提交唯一工程 Unreal/TWE.uproject，维护项目描述、基础配置和插件。项目内统一 /Game/TWE。接入该工程后，GAME 建 L_Integration 与 BP_DemoDirector，ENV 分别维护 L_ICE、L_LFT、L_ORB、L_COR。四张地图可单独 PIE，入口通过选关或关卡跳转加载。先验证一张空关和角色出生，再接内容。
 - GAME 在 Gameplay 下维护输入、Pawn、相机、交互接口和测试替身。CHAR 发布 SK_、SKEL_、AN_ 及 ABP_，ENV 发布场景、SM_、材质、FX 及拆件。关卡只放 GAME 的稳定实例，避免地编复制业务逻辑。
 - 每关提供 Start、Objective、Reveal、Reset 四种定位点，前缀为关卡代号。以关卡局部原点计算运动，天空和地球可用独立视景层。相机在遮挡或相似轮廓处切换，远景层不参与碰撞。
 
