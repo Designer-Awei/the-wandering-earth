@@ -1,0 +1,9 @@
+* -text
+*.uasset binary
+*.umap binary
+*.fbx binary
+*.png binary
+*.jpg binary
+*.wav binary
+*.hdr binary
+*.npz binary

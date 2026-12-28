@@ -1,0 +1,52 @@
+[
+  {
+    "artist": "GiocoSound",
+    "number": 421132,
+    "title": "Footstep_Metal_3.wav",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/GiocoSound/sounds/421132/",
+    "sound": "https://cdn.freesound.org/previews/421/421132_5820033-hq.mp3",
+    "sha256": "21f5e088725e089319807a93814790f8ac9fdf7f5525a06bd2a4223ae722db0b",
+    "size": 10560
+  },
+  {
+    "artist": "GiocoSound",
+    "number": 421133,
+    "title": "Footstep_Metal_2.wav",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/GiocoSound/sounds/421133/",
+    "sound": "https://cdn.freesound.org/previews/421/421133_5820033-hq.mp3",
+    "sha256": "4512a404caa0d96ea766d14f2579a1dc54544de3abfb867903b4a9415ccd76a3",
+    "size": 10848
+  },
+  {
+    "artist": "GiocoSound",
+    "number": 421134,
+    "title": "Footstep_Metal_1.wav",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/GiocoSound/sounds/421134/",
+    "sound": "https://cdn.freesound.org/previews/421/421134_5820033-hq.mp3",
+    "sha256": "b01891cd3824790d352157bb86f08e4befb14946989443fcbd7d242c538b8006",
+    "size": 10848
+  },
+  {
+    "artist": "GiocoSound",
+    "number": 421136,
+    "title": "Footstep_Metal_5.wav",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/GiocoSound/sounds/421136/",
+    "sound": "https://cdn.freesound.org/previews/421/421136_5820033-hq.mp3",
+    "sha256": "9a91769fa617e30ed12398f8880561c9749e362ca482a9e2a3ffb9165a128bef",
+    "size": 11232
+  },
+  {
+    "artist": "GiocoSound",
+    "number": 421137,
+    "title": "Footstep_Metal_4.wav",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/GiocoSound/sounds/421137/",
+    "sound": "https://cdn.freesound.org/previews/421/421137_5820033-hq.mp3",
+    "sha256": "1c3625a08c3bd6867d34c2d523660c758d22bcb0a8f7851d68efd3b1ada8fdb9",
+    "size": 10656
+  }
+]

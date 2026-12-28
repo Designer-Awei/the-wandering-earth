@@ -1,0 +1,74 @@
+[
+  {
+    "name": "T_PH_Moraine_Color.jpg",
+    "source": "rock_face_03",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_face_03/rock_face_03_diff_2k.jpg",
+    "md5": "657add9e8a8dffaeed19bdfc58078b59"
+  },
+  {
+    "name": "T_PH_Grit_Color.jpg",
+    "source": "snow_floor",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/snow_floor/snow_floor_diff_2k.jpg",
+    "md5": "b8c3bb29d8b0e327550674d2e6b15a35"
+  },
+  {
+    "name": "T_PH_Grit_Grain.jpg",
+    "source": "snow_floor",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/snow_floor/snow_floor_nor_dx_2k.jpg",
+    "md5": "3a44c31eb432f82ca94a05f435348a35"
+  },
+  {
+    "name": "T_PH_Powder_Color.jpg",
+    "source": "snow_02",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/snow_02/snow_02_diff_2k.jpg",
+    "md5": "5541e5601951b071691238ddc70632c0"
+  },
+  {
+    "name": "T_PH_Powder_Grain.jpg",
+    "source": "snow_02",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/snow_02/snow_02_nor_dx_2k.jpg",
+    "md5": "71ee69f028c6522f7f3e8f8d1e7a4c4d"
+  },
+  {
+    "name": "T_PH_Powder_Mask.jpg",
+    "source": "snow_02",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/snow_02/snow_02_arm_2k.jpg",
+    "md5": "888201f385b78e06ddd205a352c8ce7d"
+  },
+  {
+    "name": "T_PH_Stain_Color.jpg",
+    "source": "rusty_painted_metal",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rusty_painted_metal/rusty_painted_metal_diff_2k.jpg",
+    "md5": "dd4f975d539100c4d31fa91d41e1ea71"
+  },
+  {
+    "name": "T_PH_Patina_Color.jpg",
+    "source": "metal_plate_02",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/metal_plate_02/metal_plate_02_diff_2k.jpg",
+    "md5": "519b43cf88b4b6ea74bd259e976f2170"
+  },
+  {
+    "name": "T_PH_Patina_Grain.jpg",
+    "source": "metal_plate_02",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/metal_plate_02/metal_plate_02_nor_dx_2k.jpg",
+    "md5": "246271985ad08dcf2a54fbdce24af517"
+  },
+  {
+    "name": "T_PH_Patina_Mask.jpg",
+    "source": "metal_plate_02",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/metal_plate_02/metal_plate_02_arm_2k.jpg",
+    "md5": "4034385b453f33877eb7619bb834a8ea"
+  },
+  {
+    "name": "T_PH_Snowfield.hdr",
+    "source": "snow_field",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/snow_field_4k.hdr",
+    "md5": "8fd5865462ac03f77c199483dfcd374e"
+  },
+  {
+    "name": "T_PH_Dusk.hdr",
+    "source": "evening_road_01_puresky",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/evening_road_01_puresky_8k.hdr",
+    "md5": "4a8ecf869c4e20269b20dd0c74020317"
+  }
+]

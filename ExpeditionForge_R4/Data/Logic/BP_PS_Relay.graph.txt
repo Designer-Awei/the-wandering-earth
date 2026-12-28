@@ -1,0 +1,11 @@
+(event `self.ReceiveBeginPlay`
+  (set `self.Position` (`self.K2_GetActorLocation`))
+  (`SceneComponent.SetHiddenInGame` (`self.Locator`) (not false) false)
+  (`SceneComponent.SetHiddenInGame` (`self.Vehicle`) (not (and (not (`self.IsVacuum`)) (== (`self.Chapter`) 0))) false)
+  (`self.SetActorEnableCollision` (and (not (`self.IsVacuum`)) (== (`self.Chapter`) 0)))
+  (`MeshComponent.SetVectorParameterValueOnMaterials` (`self.Locator`) "FluxTint" (`KismetMathLibrary.MakeVector` 0.015 0.818 1.0))
+  (`MeshComponent.SetScalarParameterValueOnMaterials` (`self.Locator`) "Power" 3.0)
+  (`MeshComponent.SetVectorParameterValueOnMaterials` (`self.Vehicle`) "FluxTint" (`KismetMathLibrary.MakeVector` 0.015 0.818 1.0))
+  (`MeshComponent.SetScalarParameterValueOnMaterials` (`self.Vehicle`) "Power" 3.0))
+
+(fn `UserConstructionScript`)

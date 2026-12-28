@@ -1,0 +1,298 @@
+{
+  "vc0": {
+    "path": "Strings/Cello Section/susvib/susvib_D2_v1_1.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "8076f809d4f6a8057f3835e12d22751a25e39252",
+    "size": 2550956,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/8076f809d4f6a8057f3835e12d22751a25e39252"
+  },
+  "vc1": {
+    "path": "Strings/Cello Section/susvib/susvib_A2_v3_1.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "ad696c6ad3cbacb37b6d9cf4f26da4a54521e7ce",
+    "size": 3082676,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/ad696c6ad3cbacb37b6d9cf4f26da4a54521e7ce"
+  },
+  "vc2": {
+    "path": "Strings/Cello Section/susvib/susvib_G1_v1_1.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "42a2731d11a4749c3026f0618e21a8c9370c2024",
+    "size": 2161700,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/42a2731d11a4749c3026f0618e21a8c9370c2024"
+  },
+  "vc3": {
+    "path": "Strings/Cello Section/susvib/susvib_E1_v3_1.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "666f0d1ba1a76133c12c9859222c1c7094b613cf",
+    "size": 3080426,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/666f0d1ba1a76133c12c9859222c1c7094b613cf"
+  },
+  "vc4": {
+    "path": "Strings/Cello Section/susvib/susvib_D2_v3_1.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "fdb46242bb68876ad275b9b8ed10c4b8508b9292",
+    "size": 3291368,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/fdb46242bb68876ad275b9b8ed10c4b8508b9292"
+  },
+  "cb0": {
+    "path": "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_G0_v1_rr1.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "1a0f1864681c12fbc9a0dd8ca118754e95bb20c6",
+    "size": 1881520,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/1a0f1864681c12fbc9a0dd8ca118754e95bb20c6"
+  },
+  "cb1": {
+    "path": "Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_D1_v3_rr1.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "249f36163d2073c10a9085072324ac90c427641d",
+    "size": 3209708,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/249f36163d2073c10a9085072324ac90c427641d"
+  },
+  "vla0": {
+    "path": "Strings/Viola Section/susvib/ViolaEns_susvib_D3_v2_1.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "2f6d74aa54f4f23889de311ff85d9f704fb600b9",
+    "size": 3596756,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/2f6d74aa54f4f23889de311ff85d9f704fb600b9"
+  },
+  "vla1": {
+    "path": "Strings/Viola Section/susvib/ViolaEns_susvib_G2_v2_1.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "e8b4cc651229723bc4dcb781d715d6b995b5589d",
+    "size": 3637364,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/e8b4cc651229723bc4dcb781d715d6b995b5589d"
+  },
+  "vn0": {
+    "path": "Strings/Violin Section/susVib/VlnEns_susVib_D3_v1.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "e47f9a53d487475fb049039ca7846e11c1ff830a",
+    "size": 2061808,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/e47f9a53d487475fb049039ca7846e11c1ff830a"
+  },
+  "vn1": {
+    "path": "Strings/Violin Section/susVib/VlnEns_susVib_A3_v2.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "401653718e521b65712da594a53d22184f4a207a",
+    "size": 1671704,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/401653718e521b65712da594a53d22184f4a207a"
+  },
+  "vn2": {
+    "path": "Strings/Violin Section/susVib/VlnEns_susVib_E4_v2.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "2c33cc296b9b3654fd08fc9e9887042eabee738d",
+    "size": 1702620,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/2c33cc296b9b3654fd08fc9e9887042eabee738d"
+  },
+  "vn3": {
+    "path": "Strings/Violin Section/susVib/VlnEns_susVib_G4_v1.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "81d3994ebbf467cbbc88bb2d2ad0dd94d96e7e04",
+    "size": 2330236,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/81d3994ebbf467cbbc88bb2d2ad0dd94d96e7e04"
+  },
+  "horn0": {
+    "path": "Brass/F Horn/sus/MOHorn_sus_D2_v2_1.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "665f09cf0fe70efdcec1d93b064d5a5a32d6ebe0",
+    "size": 2583372,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/665f09cf0fe70efdcec1d93b064d5a5a32d6ebe0"
+  },
+  "horn1": {
+    "path": "Brass/F Horn/sus/MOHorn_sus_A2_v2_1.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "5ea35c7b0bf50d85195ba726380e611817f4ba9a",
+    "size": 2542000,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/5ea35c7b0bf50d85195ba726380e611817f4ba9a"
+  },
+  "horn2": {
+    "path": "Brass/F Horn/sus/MOHorn_sus_G1_v2_1.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "e09ff9550c6ed4b660baeaba5497040ca7add35e",
+    "size": 1300556,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/e09ff9550c6ed4b660baeaba5497040ca7add35e"
+  },
+  "horn3": {
+    "path": "Brass/F Horn/sus/MOHorn_sus_C3_v2_1.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "9f89dc248404a1a1e0240035ac5fa55c89e9c9cd",
+    "size": 2240888,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/9f89dc248404a1a1e0240035ac5fa55c89e9c9cd"
+  },
+  "tuba0": {
+    "path": "Brass/Tuba/sus/Tuba3_sus_D#1_v2_rr1_Mid.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "05b0d63ed94c2e597e954e94560b9ee8e7734769",
+    "size": 1125736,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/05b0d63ed94c2e597e954e94560b9ee8e7734769"
+  },
+  "tuba1": {
+    "path": "Brass/Tuba/sus/Tuba3_sus_A#0_v2_rr1_Mid.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "3a917152f57e9348c9dbbfaa3e072647bd76c5f7",
+    "size": 1313980,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/3a917152f57e9348c9dbbfaa3e072647bd76c5f7"
+  },
+  "spic0": {
+    "path": "Strings/Cello Section/spic/spic_D2_v2_RR1.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "feaa6ecee38e4b5dd478aaf88c2cb1264cc45c4c",
+    "size": 896108,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/feaa6ecee38e4b5dd478aaf88c2cb1264cc45c4c"
+  },
+  "spic1": {
+    "path": "Strings/Cello Section/spic/spic_D2_v2_RR2.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "7566f8e267570edcdcf2e1b8069b4e30baaef610",
+    "size": 783068,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/7566f8e267570edcdcf2e1b8069b4e30baaef610"
+  },
+  "spic2": {
+    "path": "Strings/Cello Section/spic/spic_G1_v2_RR1.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "373cf1dd9138334460fe9c108e31a3a257d22497",
+    "size": 856028,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/373cf1dd9138334460fe9c108e31a3a257d22497"
+  },
+  "spic3": {
+    "path": "Strings/Cello Section/spic/spic_A2_v2_RR1.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "6023bf05728d62289c152b3deb52f0e194dbf146",
+    "size": 893588,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/6023bf05728d62289c152b3deb52f0e194dbf146"
+  },
+  "vst0": {
+    "path": "Strings/Violin Section/Spic/VlnEns_Spic_A3_v2_rr1.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "fb4ac5e085c3d9e4a0623247a74004cbd8881f9b",
+    "size": 213126,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/fb4ac5e085c3d9e4a0623247a74004cbd8881f9b"
+  },
+  "vst1": {
+    "path": "Strings/Violin Section/Spic/VlnEns_Spic_D3_v2_rr1.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "4894f893f93143180d5234212d0440110dac0b8f",
+    "size": 311850,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/4894f893f93143180d5234212d0440110dac0b8f"
+  },
+  "pno0": {
+    "path": "Keys/Upright Nr1/UR1_G3_pp_RR1.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "33c8b7e4ecd74b38ce5d31b4ce610a01ff6dde9f",
+    "size": 1805230,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/33c8b7e4ecd74b38ce5d31b4ce610a01ff6dde9f"
+  },
+  "pno1": {
+    "path": "Keys/Upright Nr1/UR1_C4_pp_RR1.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "a5a8d82859df78cfd1c4ffdedd1b9b8ac209d6d4",
+    "size": 1948154,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/a5a8d82859df78cfd1c4ffdedd1b9b8ac209d6d4"
+  },
+  "pno2": {
+    "path": "Keys/Upright Nr1/UR1_G4_pp_RR1.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "d4f2fb2465ddb686035519575bdd29e684ae40f6",
+    "size": 1840722,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/d4f2fb2465ddb686035519575bdd29e684ae40f6"
+  },
+  "pno3": {
+    "path": "Keys/Upright Nr1/UR1_C3_pp_RR1.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "b9b046afcfb96255f219242cf1eaaa96c6c18435",
+    "size": 1252962,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/b9b046afcfb96255f219242cf1eaaa96c6c18435"
+  },
+  "hrp0": {
+    "path": "Strings/Harp/KSHarp_D4_mf.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "342eec5072e2c0a7fb7cb03b6f5b46d84ed6ac69",
+    "size": 1921690,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/342eec5072e2c0a7fb7cb03b6f5b46d84ed6ac69"
+  },
+  "hrp1": {
+    "path": "Strings/Harp/KSHarp_B3_mf.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "8d06cd55bc871d19f25a2bb1b56c7a567aabbc6b",
+    "size": 1981130,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/8d06cd55bc871d19f25a2bb1b56c7a567aabbc6b"
+  },
+  "bdr0": {
+    "path": "VSCO 1 Percussion/drums/bass/bdrum_f_1.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "73c4f779f59b275b34888b0025bb0b88b3363959",
+    "size": 2275664,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/73c4f779f59b275b34888b0025bb0b88b3363959"
+  },
+  "bdr1": {
+    "path": "VSCO 1 Percussion/drums/bass/bdrum_mp_1.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "1d690132e16409909bd14ea4ac7406a66da5eb4f",
+    "size": 1711570,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/1d690132e16409909bd14ea4ac7406a66da5eb4f"
+  },
+  "bdr2": {
+    "path": "VSCO 1 Percussion/drums/bass/bdrum_muted_mf_1.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "9af68d83e0d8e6ecd83f5d6db0c6b62e521c6991",
+    "size": 768484,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/9af68d83e0d8e6ecd83f5d6db0c6b62e521c6991"
+  },
+  "bdr3": {
+    "path": "VSCO 1 Percussion/drums/bass/bdrum_roll_quieter.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "07d1cd4cb768227c0bf416726703e6fd55736442",
+    "size": 7221628,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/07d1cd4cb768227c0bf416726703e6fd55736442"
+  },
+  "gl0": {
+    "path": "Percussion/Glock/glock_medium_G4.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "a7d9ca6c68e4c56327d83f0653ee3e16e4810265",
+    "size": 1271310,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/a7d9ca6c68e4c56327d83f0653ee3e16e4810265"
+  },
+  "gl1": {
+    "path": "Percussion/Glock/glock_medium_C5.wav",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "db079c70946137f543820b6a6ac023d0afaac47c",
+    "size": 1271310,
+    "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/db079c70946137f543820b6a6ac023d0afaac47c"
+  }
+}
