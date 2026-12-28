@@ -1,0 +1,141 @@
+{
+ "code": "COR-04",
+ "source": "Blender/Machinery/COR/COR_04_Governor.blend",
+ "meshes": {
+  "Plinth": {
+   "name": "SM_COR_04_Plinth",
+   "slots": [
+    "Lead",
+    "Graphite",
+    "Steel",
+    "Orange",
+    "Nickel",
+    "Rescue",
+    "Rubber",
+    "Jet",
+    "Alloy",
+    "Ochre",
+    "Warm",
+    "Green",
+    "White",
+    "Honey",
+    "Seal",
+    "Horizon",
+    "BrakePlates",
+    "Tar",
+    "TrimBand",
+    "Brick",
+    "Paint"
+   ],
+   "collision": "complex",
+   "sockets": {
+    "LeverPivot": [
+     -0.074,
+     0.226,
+     1.037
+    ]
+   },
+   "file": "Exports/Machinery/COR/SM_COR_04_Plinth.fbx"
+  },
+  "Handle": {
+   "name": "SM_COR_04_Handle",
+   "slots": [
+    "Steel",
+    "Nickel",
+    "Jet",
+    "Rescue",
+    "Ochre",
+    "Tar",
+    "Cherry",
+    "Warm"
+   ],
+   "collision": "none",
+   "sockets": {
+    "Lever_01": [
+     0,
+     0,
+     0.334
+    ]
+   },
+   "file": "Exports/Machinery/COR/SM_COR_04_Handle.fbx"
+  },
+  "Release": {
+   "name": "SM_COR_04_Release",
+   "slots": [
+    "Cherry",
+    "Marker"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Machinery/COR/SM_COR_04_Release.fbx"
+  }
+ },
+ "instances": [
+  {
+   "key": "Plinth",
+   "label": "Plinth",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Handle",
+   "label": "Handle",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.07400000095367432,
+    0.22599999606609344,
+    1.0369999408721924
+   ],
+   "q": [
+    0.9876883029937744,
+    0.0,
+    0.15643446147441864,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Release",
+   "label": "Release",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.32899999618530273,
+    -0.02500000037252903,
+    1.065999984741211
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ ]
+}

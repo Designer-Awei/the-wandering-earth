@@ -1,0 +1,148 @@
+{
+ "code": "ORB-08",
+ "source": "Blender/Machinery/ORB/ORB_08_Tether.blend",
+ "meshes": {
+  "Reel": {
+   "name": "SM_ORB_08_Reel",
+   "slots": [
+    "Heatpipe",
+    "Binder",
+    "Baffle",
+    "FrostWhite",
+    "Invar",
+    "Tungsten",
+    "Copper",
+    "Flax"
+   ],
+   "collision": "none",
+   "sockets": {
+    "Clip": [
+     1.188,
+     1.826,
+     1.761
+    ],
+    "PayOut": [
+     5.312,
+     2.878,
+     0.518
+    ]
+   },
+   "file": "Exports/Machinery/ORB/SM_ORB_08_Reel.fbx"
+  },
+  "Lanyard": {
+   "name": "SM_ORB_08_Lanyard",
+   "slots": [
+    "Binder",
+    "Baffle",
+    "Heatpipe",
+    "FrostWhite",
+    "Invar",
+    "Tungsten"
+   ],
+   "collision": "none",
+   "sockets": {
+    "Latch": [
+     1.188,
+     -1.826,
+     1.761
+    ],
+    "LooseEnd": [
+     2.286,
+     -1.431,
+     1.277
+    ]
+   },
+   "file": "Exports/Machinery/ORB/SM_ORB_08_Lanyard.fbx"
+  },
+  "Meter": {
+   "name": "SM_ORB_08_Meter",
+   "slots": [
+    "Tungsten",
+    "Binder",
+    "Invar",
+    "Baffle",
+    "Panel",
+    "Heatpipe",
+    "Green",
+    "FrostWhite"
+   ],
+   "collision": "none",
+   "sockets": {
+    "SafetyEye": [
+     0,
+     0,
+     0
+    ]
+   },
+   "file": "Exports/Machinery/ORB/SM_ORB_08_Meter.fbx"
+  }
+ },
+ "instances": [
+  {
+   "key": "Reel",
+   "label": "Reel",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Lanyard",
+   "label": "Lanyard",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Meter",
+   "label": "Meter",
+   "parent": null,
+   "movable": true,
+   "p": [
+    2.2860000133514404,
+    -1.430999994277954,
+    1.2769999504089355
+   ],
+   "q": [
+    0.7799520492553711,
+    0.3492993414402008,
+    -0.14497916400432587,
+    0.49864399433135986
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ ]
+}

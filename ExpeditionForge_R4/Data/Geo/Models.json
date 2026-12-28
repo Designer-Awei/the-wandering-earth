@@ -1,0 +1,3283 @@
+{
+  "SM_PS_Lux": {
+    "file": "SM_PS_Lux.fbx",
+    "sha256": "a7656f435627433d06342096d6ad5c286a433263f616ac8e7789cd888d0a6835",
+    "bounds_cm": [
+      [
+        -15.354679107666016,
+        -6.216999530792236,
+        -12.280852317810059
+      ],
+      [
+        47.95549774169922,
+        5.084500312805176,
+        31.597999572753906
+      ]
+    ],
+    "triangles": 201894,
+    "slots": [
+      "PS_Flux",
+      "PS_Meter",
+      "PS_Scrim",
+      "PS_Ink",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_Ion": {
+    "file": "SM_PS_Ion.fbx",
+    "sha256": "fb96d0632978561239bb790116369aef8b314459d9fb5f426ac4bfe6d711077b",
+    "bounds_cm": [
+      [
+        -5.3470001220703125,
+        -4.149500370025635,
+        -10.938499450683594
+      ],
+      [
+        23.89299774169922,
+        4.149500370025635,
+        18.150829315185547
+      ]
+    ],
+    "triangles": 44928,
+    "slots": [
+      "PS_Meter",
+      "PS_Ink",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_Cell": {
+    "file": "SM_PS_Cell.fbx",
+    "sha256": "46b22f9de0cce595285433d6b528a74116c12b988cda1bbbb97b2ad54e6ea858",
+    "bounds_cm": [
+      [
+        -2.197000026702881,
+        -2.197000026702881,
+        -9.225546836853027
+      ],
+      [
+        2.197000026702881,
+        2.197000026702881,
+        9.225546836853027
+      ]
+    ],
+    "triangles": 18808,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_Wave": {
+    "file": "SM_PS_Wave.fbx",
+    "sha256": "c5a8691db511aaa0ee50545a69242279304581d9e01839e0e54f4924f8b19133",
+    "bounds_cm": [
+      [
+        -0.04600001871585846,
+        -0.5,
+        -0.5
+      ],
+      [
+        0.04600001871585846,
+        0.5,
+        0.5
+      ]
+    ],
+    "triangles": 224,
+    "slots": [
+      "PS_Flux"
+    ]
+  },
+  "SM_PS_Filament": {
+    "file": "SM_PS_Filament.fbx",
+    "sha256": "3e5fdd08c0bc665a099b1ea3a7a2ec558be2459732e351eb11b415db00bd924f",
+    "bounds_cm": [
+      [
+        0.0,
+        -0.5,
+        -0.5
+      ],
+      [
+        1.0,
+        0.5,
+        0.5
+      ]
+    ],
+    "triangles": 28,
+    "slots": [
+      "PS_Flux"
+    ]
+  },
+  "SM_PS_Gate": {
+    "file": "SM_PS_Gate.fbx",
+    "sha256": "2a102ccdc986e325110cc80b6a96291e11bc49c8f3892823b1a7c83fba58f5b0",
+    "bounds_cm": [
+      [
+        -11.199999809265137,
+        -47.44000244140625,
+        -49.72499465942383
+      ],
+      [
+        18.5,
+        47.44000244140625,
+        41.70000076293945
+      ]
+    ],
+    "triangles": 23008,
+    "slots": [
+      "PS_Alloy",
+      "PS_Flux"
+    ]
+  },
+  "SM_PS_Deck": {
+    "file": "SM_PS_Deck.fbx",
+    "sha256": "9de85c45921067df08cfba064e8ac873082ed22c17afa33415d8805f85b96f34",
+    "bounds_cm": [
+      [
+        -200.0,
+        -200.0,
+        -10.350000381469727
+      ],
+      [
+        200.0,
+        200.0,
+        0.5059999823570251
+      ]
+    ],
+    "triangles": 8640,
+    "slots": [
+      "PS_Alloy"
+    ]
+  },
+  "SM_PS_LineJump": {
+    "file": "SM_PS_LineJump.fbx",
+    "sha256": "ab1e66650692133d57974051172f092cb54c1afa63ed6c7c662b9b7815605c67",
+    "bounds_cm": [
+      [
+        -199.9499969482422,
+        -199.3000030517578,
+        0.04999994859099388
+      ],
+      [
+        199.9499969482422,
+        199.3000030517578,
+        2.004999876022339
+      ]
+    ],
+    "triangles": 1224,
+    "slots": [
+      "PS_Alloy"
+    ]
+  },
+  "SM_PS_LineLow": {
+    "file": "SM_PS_LineLow.fbx",
+    "sha256": "40d78b7934d2adc957cee49ca0c21aba6a698bb7bb924836416abbc84c44b0dd",
+    "bounds_cm": [
+      [
+        -199.9499969482422,
+        -199.3000030517578,
+        0.04999994859099388
+      ],
+      [
+        199.9499969482422,
+        199.3000030517578,
+        2.004999876022339
+      ]
+    ],
+    "triangles": 1224,
+    "slots": [
+      "PS_Alloy"
+    ]
+  },
+  "SM_PS_LineRun": {
+    "file": "SM_PS_LineRun.fbx",
+    "sha256": "d03caf712cdc4a0e78999cd934dc39e47a9eef8a04d3eae68e730b82e5609e37",
+    "bounds_cm": [
+      [
+        -199.9499969482422,
+        -199.3000030517578,
+        0.04999994859099388
+      ],
+      [
+        199.9499969482422,
+        199.3000030517578,
+        2.004999876022339
+      ]
+    ],
+    "triangles": 1224,
+    "slots": [
+      "PS_Alloy"
+    ]
+  },
+  "SM_PS_TileJump": {
+    "file": "SM_PS_TileJump.fbx",
+    "sha256": "9d906eed512a5539f0d06e95fddf14ca2c042b0b318762b3e6ede9a25de638ad",
+    "bounds_cm": [
+      [
+        -52.0,
+        -104.0,
+        0.3149999976158142
+      ],
+      [
+        52.0,
+        104.0,
+        0.8870000243186951
+      ]
+    ],
+    "triangles": 110,
+    "slots": [
+      "PS_Alloy",
+      "PS_Stencil"
+    ]
+  },
+  "SM_PS_TileLow": {
+    "file": "SM_PS_TileLow.fbx",
+    "sha256": "458ac38493d0af1ca010680d53099132032c18c01534dea12bd0cabb20e37050",
+    "bounds_cm": [
+      [
+        -52.0,
+        -104.0,
+        0.3149999976158142
+      ],
+      [
+        52.0,
+        104.0,
+        0.8870000243186951
+      ]
+    ],
+    "triangles": 110,
+    "slots": [
+      "PS_Alloy",
+      "PS_Stencil"
+    ]
+  },
+  "SM_PS_TileRun": {
+    "file": "SM_PS_TileRun.fbx",
+    "sha256": "fbfa573de0435d22496605026090a337513666811f14c97a994e30a20cd4143d",
+    "bounds_cm": [
+      [
+        -52.0,
+        -104.0,
+        0.3149999976158142
+      ],
+      [
+        52.0,
+        104.0,
+        0.8870000243186951
+      ]
+    ],
+    "triangles": 110,
+    "slots": [
+      "PS_Alloy",
+      "PS_Stencil"
+    ]
+  },
+  "SM_PS_TileBase": {
+    "file": "SM_PS_TileBase.fbx",
+    "sha256": "f2d14da56b11b87b9305b7e7eb9b3c24b7f8c2487160f6115a18190ee2c81825",
+    "bounds_cm": [
+      [
+        -52.0,
+        -104.0,
+        0.3149999976158142
+      ],
+      [
+        52.0,
+        104.0,
+        0.8870000243186951
+      ]
+    ],
+    "triangles": 110,
+    "slots": [
+      "PS_Alloy",
+      "PS_Stencil"
+    ]
+  },
+  "SM_PS_Hurdle": {
+    "file": "SM_PS_Hurdle.fbx",
+    "sha256": "4216831b1fe4a997952e269e17c90715c83ad80c191c8ea9146dc9da2ea4b98a",
+    "bounds_cm": [
+      [
+        -35.375,
+        -206.0,
+        0.0
+      ],
+      [
+        35.375,
+        206.0,
+        52.0
+      ]
+    ],
+    "triangles": 8758,
+    "slots": [
+      "PS_Alloy",
+      "PS_Stencil"
+    ]
+  },
+  "SM_PS_Tunnel": {
+    "file": "SM_PS_Tunnel.fbx",
+    "sha256": "e36bd720227f026b195525d32beae831a430f7a83972b29af64dbed061fea82c",
+    "bounds_cm": [
+      [
+        -134.95001220703125,
+        -211.5,
+        0.0
+      ],
+      [
+        134.95001220703125,
+        211.5,
+        213.69500732421875
+      ]
+    ],
+    "triangles": 11150,
+    "slots": [
+      "PS_Alloy",
+      "PS_Stencil"
+    ]
+  },
+  "SM_PS_Bulkhead": {
+    "file": "SM_PS_Bulkhead.fbx",
+    "sha256": "aeb0cab9ead9463a0af29d12e4ba1016a74b508965bc0efbf3b2e75b1c424f25",
+    "bounds_cm": [
+      [
+        -215.1774139404297,
+        -200.0,
+        -9.999999046325684
+      ],
+      [
+        17.0,
+        200.0,
+        739.9999389648438
+      ]
+    ],
+    "triangles": 9692,
+    "slots": [
+      "PS_Alloy"
+    ]
+  },
+  "SM_PS_Truss": {
+    "file": "SM_PS_Truss.fbx",
+    "sha256": "1df0487cac865cbbf57e79831ed8506cddb30a0c77948d946246ec45ff5c0ede",
+    "bounds_cm": [
+      [
+        -200.0,
+        -200.0,
+        627.9299926757812
+      ],
+      [
+        200.0,
+        200.0,
+        741.9999389648438
+      ]
+    ],
+    "triangles": 7208,
+    "slots": [
+      "PS_Alloy"
+    ]
+  },
+  "SM_PS_Aperture": {
+    "file": "SM_PS_Aperture.fbx",
+    "sha256": "4e0f8232b513b4996694f84b7a76ca519ae86243a09cca84e3638495b41dd44d",
+    "bounds_cm": [
+      [
+        -127.58000183105469,
+        -312.5,
+        -1.5
+      ],
+      [
+        -14.63940143585205,
+        312.5,
+        601.0
+      ]
+    ],
+    "triangles": 40488,
+    "slots": [
+      "PS_Alloy",
+      "PS_Stencil"
+    ]
+  },
+  "SM_PS_Rib": {
+    "file": "SM_PS_Rib.fbx",
+    "sha256": "281be4139eb272807df0f8f0534e5a5ed6ff6a37706b7ddd8d66cfc05e28b436",
+    "bounds_cm": [
+      [
+        -45.999996185302734,
+        -200.0,
+        525.0
+      ],
+      [
+        45.999996185302734,
+        200.0,
+        631.5
+      ]
+    ],
+    "triangles": 2464,
+    "slots": [
+      "PS_Alloy"
+    ]
+  },
+  "SM_PS_Frame": {
+    "file": "SM_PS_Frame.fbx",
+    "sha256": "64844d2261e13dd86f30a1faf74642ee88554937382892b0eeae46f0fbf1ebcb",
+    "bounds_cm": [
+      [
+        -66.5071792602539,
+        -172.450439453125,
+        0.0
+      ],
+      [
+        66.50715637207031,
+        58.499996185302734,
+        595.1355590820312
+      ]
+    ],
+    "triangles": 1944,
+    "slots": [
+      "PS_Alloy"
+    ]
+  },
+  "SM_PS_Dock": {
+    "file": "SM_PS_Dock.fbx",
+    "sha256": "4a2424c3970cb89d3ffac4d5c93d7edeb6378277c8dfb4da80f65efccba5a306",
+    "bounds_cm": [
+      [
+        -72.68499755859375,
+        -272.5,
+        0.0
+      ],
+      [
+        62.0,
+        272.5,
+        120.8699951171875
+      ]
+    ],
+    "triangles": 6974,
+    "slots": [
+      "PS_Alloy",
+      "PS_Stencil"
+    ]
+  },
+  "SM_PS_SignBay": {
+    "file": "SM_PS_SignBay.fbx",
+    "sha256": "1335b3498b7c10dce20e39bb096b48cf50ad9c8c9ea3548ed872ef51c23115fe",
+    "bounds_cm": [
+      [
+        -7.59499979019165,
+        -127.0,
+        -42.999996185302734
+      ],
+      [
+        3.0,
+        127.0,
+        42.999996185302734
+      ]
+    ],
+    "triangles": 874,
+    "slots": [
+      "PS_Alloy",
+      "PS_Stencil"
+    ]
+  },
+  "SM_PS_SignEntry": {
+    "file": "SM_PS_SignEntry.fbx",
+    "sha256": "294c48ae39f2dccb885df69ed3af11126abd1cf9f2d87f79fd1aef2ab90b536a",
+    "bounds_cm": [
+      [
+        -7.59499979019165,
+        -127.0,
+        -57.0
+      ],
+      [
+        3.0,
+        127.0,
+        57.0
+      ]
+    ],
+    "triangles": 874,
+    "slots": [
+      "PS_Alloy",
+      "PS_Stencil"
+    ]
+  },
+  "SM_PS_SignWest": {
+    "file": "SM_PS_SignWest.fbx",
+    "sha256": "4e26610195ff5621fc584f735b8d50beeba51346f7966df1d209de8acb043dcf",
+    "bounds_cm": [
+      [
+        -7.59499979019165,
+        -127.0,
+        -42.999996185302734
+      ],
+      [
+        3.0,
+        127.0,
+        42.999996185302734
+      ]
+    ],
+    "triangles": 874,
+    "slots": [
+      "PS_Alloy",
+      "PS_Stencil"
+    ]
+  },
+  "SM_PS_SignEast": {
+    "file": "SM_PS_SignEast.fbx",
+    "sha256": "ced4e61788692b9e2afd11763b0890d084e708fcf42e4e9660157374816112ca",
+    "bounds_cm": [
+      [
+        -7.59499979019165,
+        -127.0,
+        -42.999996185302734
+      ],
+      [
+        3.0,
+        127.0,
+        42.999996185302734
+      ]
+    ],
+    "triangles": 874,
+    "slots": [
+      "PS_Alloy",
+      "PS_Stencil"
+    ]
+  },
+  "SM_PS_SignVolt": {
+    "file": "SM_PS_SignVolt.fbx",
+    "sha256": "52a9a397c1ff9752da1ca39d7081bfaa772e801b3e6cc04b686b1992c06dcb41",
+    "bounds_cm": [
+      [
+        -7.59499979019165,
+        -127.0,
+        -42.999996185302734
+      ],
+      [
+        3.0,
+        127.0,
+        42.999996185302734
+      ]
+    ],
+    "triangles": 874,
+    "slots": [
+      "PS_Alloy",
+      "PS_Stencil"
+    ]
+  },
+  "SM_PS_SignNA": {
+    "file": "SM_PS_SignNA.fbx",
+    "sha256": "ba40a1feebc3ad16c50adf67822e5113a4d19d1937e71cca81648ceaf9c45230",
+    "bounds_cm": [
+      [
+        -7.59499979019165,
+        -127.0,
+        -42.999996185302734
+      ],
+      [
+        3.0,
+        127.0,
+        42.999996185302734
+      ]
+    ],
+    "triangles": 874,
+    "slots": [
+      "PS_Alloy",
+      "PS_Stencil"
+    ]
+  },
+  "SM_PS_SignSIDE": {
+    "file": "SM_PS_SignSIDE.fbx",
+    "sha256": "599f23f62ee6bfe0d1b8e801f5369df496a767017300324343f9fe08615c7211",
+    "bounds_cm": [
+      [
+        -7.59499979019165,
+        -127.0,
+        -42.999996185302734
+      ],
+      [
+        3.0,
+        127.0,
+        42.999996185302734
+      ]
+    ],
+    "triangles": 874,
+    "slots": [
+      "PS_Alloy",
+      "PS_Stencil"
+    ]
+  },
+  "SM_PS_SignExit": {
+    "file": "SM_PS_SignExit.fbx",
+    "sha256": "69e3c3921c27faeee4a83e305a71eb1df30a5cf00e9f76a006c2edbcdb533c44",
+    "bounds_cm": [
+      [
+        -7.59499979019165,
+        -127.0,
+        -42.999996185302734
+      ],
+      [
+        3.0,
+        127.0,
+        42.999996185302734
+      ]
+    ],
+    "triangles": 874,
+    "slots": [
+      "PS_Alloy",
+      "PS_Stencil"
+    ]
+  },
+  "SM_PS_SignUnit": {
+    "file": "SM_PS_SignUnit.fbx",
+    "sha256": "748acfacd5564fbc130e8a73132f1100492dc78b1ff17590a7f950230333b973",
+    "bounds_cm": [
+      [
+        -7.59499979019165,
+        -127.0,
+        -42.999996185302734
+      ],
+      [
+        3.0,
+        127.0,
+        42.999996185302734
+      ]
+    ],
+    "triangles": 874,
+    "slots": [
+      "PS_Alloy",
+      "PS_Stencil"
+    ]
+  },
+  "SM_PS_SignDock": {
+    "file": "SM_PS_SignDock.fbx",
+    "sha256": "045382e15fc44d22fd52b9ffad196c9f840d01993869e9974c689534f01ec767",
+    "bounds_cm": [
+      [
+        -7.59499979019165,
+        -127.0,
+        -42.999996185302734
+      ],
+      [
+        3.0,
+        127.0,
+        42.999996185302734
+      ]
+    ],
+    "triangles": 874,
+    "slots": [
+      "PS_Alloy",
+      "PS_Stencil"
+    ]
+  },
+  "SM_PS_SignWall": {
+    "file": "SM_PS_SignWall.fbx",
+    "sha256": "4a2e6d1fb29c70f7af25c4b89efbb829b2f3b84953bdb92fb7c848e8520f19ca",
+    "bounds_cm": [
+      [
+        -7.59499979019165,
+        -127.0,
+        -57.0
+      ],
+      [
+        3.0,
+        127.0,
+        57.0
+      ]
+    ],
+    "triangles": 874,
+    "slots": [
+      "PS_Alloy",
+      "PS_Stencil"
+    ]
+  },
+  "SM_PS_SignRun": {
+    "file": "SM_PS_SignRun.fbx",
+    "sha256": "cdc7602a7123a5e20c844ca20107396eee6169fee73cf9719c63179ed40be813",
+    "bounds_cm": [
+      [
+        -7.59499979019165,
+        -127.0,
+        -42.999996185302734
+      ],
+      [
+        3.0,
+        127.0,
+        42.999996185302734
+      ]
+    ],
+    "triangles": 874,
+    "slots": [
+      "PS_Alloy",
+      "PS_Stencil"
+    ]
+  },
+  "SM_PS_Jet": {
+    "file": "SM_PS_Jet.fbx",
+    "sha256": "438dc6925363f5edd8cae510a49266c9b2c8f536f6dfa4674374d1d55069a41e",
+    "bounds_cm": [
+      [
+        -39.92149353027344,
+        -19.302499771118164,
+        -26.02970314025879
+      ],
+      [
+        -16.931886672973633,
+        19.33492660522461,
+        23.182432174682617
+      ]
+    ],
+    "triangles": 163010,
+    "slots": [
+      "PS_Canvas",
+      "PS_Tape",
+      "PS_Dark",
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_Crown": {
+    "file": "SM_PS_Crown.fbx",
+    "sha256": "04e669a37443b5187197e1873860f55ec3ca0bc616912f8e48e5574a43536429",
+    "bounds_cm": [
+      [
+        -15.700827598571777,
+        -15.647588729858398,
+        -8.949999809265137
+      ],
+      [
+        17.269973754882812,
+        15.647588729858398,
+        20.928342819213867
+      ]
+    ],
+    "triangles": 174432,
+    "slots": [
+      "PS_Lens",
+      "PS_Canvas",
+      "PS_Tape",
+      "PS_Dark",
+      "PS_Gold",
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_Yoke": {
+    "file": "SM_PS_Yoke.fbx",
+    "sha256": "a9c1a1cb8c2c17cf0d957125c34de9654b473f696a69e0d86c84668b45d88af8",
+    "bounds_cm": [
+      [
+        -22.14299964904785,
+        -19.530548095703125,
+        -26.15534019470215
+      ],
+      [
+        22.23200035095215,
+        19.589298248291016,
+        24.65006446838379
+      ]
+    ],
+    "triangles": 164670,
+    "slots": [
+      "PS_Canvas",
+      "PS_Tape",
+      "PS_Dark",
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_Drone": {
+    "file": "SM_PS_Drone.fbx",
+    "sha256": "17dbd53fb91ad87242207ab0aac29c78bef4ce41b11c7c1f293f4b03bfbb9b5f",
+    "bounds_cm": [
+      [
+        -34.5,
+        -47.66360092163086,
+        -32.25
+      ],
+      [
+        28.099998474121094,
+        47.66360092163086,
+        32.25
+      ]
+    ],
+    "triangles": 17932,
+    "slots": [
+      "PS_Alloy",
+      "PS_Flux",
+      "PS_Stencil"
+    ]
+  },
+  "SM_PS_Clock": {
+    "file": "SM_PS_Clock.fbx",
+    "sha256": "1858295aef1f9ef2d991b7197c836754d624825c6f9041e8ecd9c150c9989849",
+    "bounds_cm": [
+      [
+        -101.0,
+        -75.67605590820312,
+        0.3299998939037323
+      ],
+      [
+        101.0,
+        75.67605590820312,
+        163.94500732421875
+      ]
+    ],
+    "triangles": 21928,
+    "slots": [
+      "PS_Alloy",
+      "PS_Flux",
+      "PS_Stencil"
+    ]
+  },
+  "SM_PS_Portal": {
+    "file": "SM_PS_Portal.fbx",
+    "sha256": "dc8c492bbde0f7e13adb3f673d5be232987dc0655c24052d0d568c0656cf4250",
+    "bounds_cm": [
+      [
+        -40.5,
+        -147.5,
+        -86.5
+      ],
+      [
+        72.99999237060547,
+        147.5,
+        86.5
+      ]
+    ],
+    "triangles": 12016,
+    "slots": [
+      "PS_Alloy",
+      "PS_Flux"
+    ]
+  },
+  "SM_PS_Earth": {
+    "file": "SM_PS_Earth.fbx",
+    "sha256": "90f45a5c6511d097fdb8f01145110ad6e785723deec20461692c10f2a06883d0",
+    "bounds_cm": [
+      [
+        -100.0,
+        -100.0,
+        -100.0
+      ],
+      [
+        100.0,
+        100.0,
+        100.0
+      ]
+    ],
+    "triangles": 112224,
+    "slots": [
+      "PS_Globe"
+    ]
+  },
+  "SM_PS_Stars": {
+    "file": "SM_PS_Stars.fbx",
+    "sha256": "372696e69c905522541aef924eb7ab1864bcac59dad9af9c8b9d72e40a6ff136",
+    "bounds_cm": [
+      [
+        -99.9215087890625,
+        -99.91368103027344,
+        -99.98770904541016
+      ],
+      [
+        99.96231842041016,
+        99.99818420410156,
+        99.98365020751953
+      ]
+    ],
+    "triangles": 8760,
+    "slots": [
+      "PS_Eventide"
+    ]
+  },
+  "SM_PS_Hub": {
+    "file": "SM_PS_Hub.fbx",
+    "sha256": "a4f4b2c81f7bb542d09af1c033ab2693b062695f76f6f694d5f923b40eb53d31",
+    "bounds_cm": [
+      [
+        -318.5,
+        -211.29998779296875,
+        -200.57330322265625
+      ],
+      [
+        318.5,
+        208.0,
+        211.29998779296875
+      ]
+    ],
+    "triangles": 67636,
+    "slots": [
+      "PS_Alloy"
+    ]
+  },
+  "SM_PS_Wing": {
+    "file": "SM_PS_Wing.fbx",
+    "sha256": "02797dcddf3ae96a65e178876c7ce81d8560bedb21fa5a5f4c5cc84cd35011ae",
+    "bounds_cm": [
+      [
+        -317.9999694824219,
+        -500.5,
+        -14.0
+      ],
+      [
+        317.9999694824219,
+        500.5,
+        14.0
+      ]
+    ],
+    "triangles": 19272,
+    "slots": [
+      "PS_Alloy"
+    ]
+  },
+  "SM_PS_Span": {
+    "file": "SM_PS_Span.fbx",
+    "sha256": "b62fbad761abec963c1ff0ff22754eb341757ca8b92d2cd56b15be9f5425e5a3",
+    "bounds_cm": [
+      [
+        -307.0,
+        -59.999996185302734,
+        -52.20000076293945
+      ],
+      [
+        307.0,
+        59.999996185302734,
+        52.20000076293945
+      ]
+    ],
+    "triangles": 4672,
+    "slots": [
+      "PS_Alloy"
+    ]
+  },
+  "SM_PS_Pier": {
+    "file": "SM_PS_Pier.fbx",
+    "sha256": "2a3c05af449fa33c2e870d0b7b6cb5c32865666d832c5659471fd2434babe823",
+    "bounds_cm": [
+      [
+        -129.5,
+        -129.5,
+        -129.5
+      ],
+      [
+        129.5,
+        129.5,
+        129.5
+      ]
+    ],
+    "triangles": 15908,
+    "slots": [
+      "PS_Alloy"
+    ]
+  },
+  "SM_PS_Locker": {
+    "file": "SM_PS_Locker.fbx",
+    "sha256": "e939e0738e6eec4f83bbf47eb9283c750632803e2ab8038dea3bdb5994190ac2",
+    "bounds_cm": [
+      [
+        -110.82999420166016,
+        -124.18672180175781,
+        0.5
+      ],
+      [
+        110.82999420166016,
+        124.17312622070312,
+        150.1699981689453
+      ]
+    ],
+    "triangles": 12104,
+    "slots": [
+      "PS_Alloy",
+      "PS_Stencil"
+    ]
+  },
+  "SM_PS_Rail": {
+    "file": "SM_PS_Rail.fbx",
+    "sha256": "63785fb2f438778113e891fcc7270677f80db2b42e5c3587c9984015c39c8798",
+    "bounds_cm": [
+      [
+        -200.0,
+        -118.49999237060547,
+        0.05000000819563866
+      ],
+      [
+        200.0,
+        118.49999237060547,
+        2.9099996089935303
+      ]
+    ],
+    "triangles": 6660,
+    "slots": [
+      "PS_Alloy"
+    ]
+  },
+  "SM_PS_Conduit": {
+    "file": "SM_PS_Conduit.fbx",
+    "sha256": "c435db94e565b80bf27d234f86b36e73e9b990a3e30e1be047606232002f9f91",
+    "bounds_cm": [
+      [
+        -200.0,
+        -31.5,
+        -61.0
+      ],
+      [
+        200.0,
+        42.0,
+        61.0
+      ]
+    ],
+    "triangles": 4040,
+    "slots": [
+      "PS_Alloy"
+    ]
+  },
+  "SM_PS_CallBaseCamp": {
+    "file": "SM_PS_CallBaseCamp.fbx",
+    "sha256": "59c13b31433761ee9f446b548800fe892ba5e40d0e3ab786d887619208410112",
+    "bounds_cm": [
+      [
+        -10.319999694824219,
+        -128.5,
+        -64.5
+      ],
+      [
+        11.499999046325684,
+        128.5,
+        83.0
+      ]
+    ],
+    "triangles": 1090,
+    "slots": [
+      "PS_Alloy",
+      "PS_Stencil"
+    ]
+  },
+  "SM_PS_CallLab": {
+    "file": "SM_PS_CallLab.fbx",
+    "sha256": "52719c00f160328ab39eef1ae59d4953a1f21f3598345a928f7db7952424d1c8",
+    "bounds_cm": [
+      [
+        -10.319999694824219,
+        -128.5,
+        -64.5
+      ],
+      [
+        11.499999046325684,
+        128.5,
+        83.0
+      ]
+    ],
+    "triangles": 1090,
+    "slots": [
+      "PS_Alloy",
+      "PS_Stencil"
+    ]
+  },
+  "SM_PS_CallNorth": {
+    "file": "SM_PS_CallNorth.fbx",
+    "sha256": "8366e6118e0c1bee45859a11ab1edfd0f106477096a28b4d465be4f4c3dd56eb",
+    "bounds_cm": [
+      [
+        -10.319999694824219,
+        -128.5,
+        -64.5
+      ],
+      [
+        11.499999046325684,
+        128.5,
+        83.0
+      ]
+    ],
+    "triangles": 1090,
+    "slots": [
+      "PS_Alloy",
+      "PS_Stencil"
+    ]
+  },
+  "SM_PS_CallDark": {
+    "file": "SM_PS_CallDark.fbx",
+    "sha256": "0162851a05868374ee65e47e7764273e54175ca7374d5906f356d8c852140216",
+    "bounds_cm": [
+      [
+        -10.319999694824219,
+        -128.5,
+        -64.5
+      ],
+      [
+        11.499999046325684,
+        128.5,
+        83.0
+      ]
+    ],
+    "triangles": 1090,
+    "slots": [
+      "PS_Alloy",
+      "PS_Stencil"
+    ]
+  },
+  "SM_PS_CallBright": {
+    "file": "SM_PS_CallBright.fbx",
+    "sha256": "93c5f85cd285a54d0f5a92ba8aba1ab0e68688ef0874f3670fc43cd93415a453",
+    "bounds_cm": [
+      [
+        -10.319999694824219,
+        -128.5,
+        -64.5
+      ],
+      [
+        11.499999046325684,
+        128.5,
+        83.0
+      ]
+    ],
+    "triangles": 1090,
+    "slots": [
+      "PS_Alloy",
+      "PS_Stencil"
+    ]
+  },
+  "SM_PS_CutVisor": {
+    "file": "SM_PS_CutVisor.fbx",
+    "sha256": "815060394e3a87a7a118575f80070d0addd3578f0a43b58b2f2e2c2bd892282a",
+    "bounds_cm": [
+      [
+        -16.549999237060547,
+        -17.439998626708984,
+        -8.949999809265137
+      ],
+      [
+        19.9950008392334,
+        17.439998626708984,
+        20.928342819213867
+      ]
+    ],
+    "triangles": 200670,
+    "slots": [
+      "PS_Flux",
+      "PS_Lens",
+      "PS_Canvas",
+      "PS_Tape",
+      "PS_Dark",
+      "PS_Gold",
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_CutBib": {
+    "file": "SM_PS_CutBib.fbx",
+    "sha256": "74932f90fa14bb78c7490a1bd423c77b1b43e4c8bb1b7e46ec42fb52423b415c",
+    "bounds_cm": [
+      [
+        -23.01999855041504,
+        -23.635169982910156,
+        -26.15534019470215
+      ],
+      [
+        24.114999771118164,
+        20.770000457763672,
+        43.06500244140625
+      ]
+    ],
+    "triangles": 185292,
+    "slots": [
+      "PS_Flux",
+      "PS_Canvas",
+      "PS_Tape",
+      "PS_Dark",
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_CutPack": {
+    "file": "SM_PS_CutPack.fbx",
+    "sha256": "63a6b07eaa68d181fc6f828e0225deeae847f9c37bbd760ed73a34a9462c3649",
+    "bounds_cm": [
+      [
+        -44.91886901855469,
+        -22.59487533569336,
+        -26.02970314025879
+      ],
+      [
+        -16.931886672973633,
+        22.59418296813965,
+        28.42259979248047
+      ]
+    ],
+    "triangles": 172444,
+    "slots": [
+      "PS_Flux",
+      "PS_Canvas",
+      "PS_Tape",
+      "PS_Dark",
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_K9Hull": {
+    "file": "SM_PS_K9Hull.fbx",
+    "sha256": "4d49632145dc9403a7e9ea1a045cb309ccbdc93e91232db0651d6b78e16f540d",
+    "bounds_cm": [
+      [
+        -45.80567932128906,
+        -25.56999969482422,
+        -12.543998718261719
+      ],
+      [
+        42.83827590942383,
+        25.56999969482422,
+        40.549400329589844
+      ]
+    ],
+    "triangles": 98080,
+    "slots": [
+      "PS_Flux",
+      "PS_Lens",
+      "PS_Canvas",
+      "PS_Tape",
+      "PS_Dark",
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_K9Spar": {
+    "file": "SM_PS_K9Spar.fbx",
+    "sha256": "3fd47f2bbbbdba43c0879d0d4002b19e7dbeb0d38e9d6f534ecdceb6de87c34a",
+    "bounds_cm": [
+      [
+        -8.619000434875488,
+        -8.904999732971191,
+        -0.8329999446868896
+      ],
+      [
+        14.42874813079834,
+        8.904999732971191,
+        20.280000686645508
+      ]
+    ],
+    "triangles": 10564,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_K9Scope": {
+    "file": "SM_PS_K9Scope.fbx",
+    "sha256": "e89edc898507740064e7bd565b3367a2ffdca58f7ae629fe042ae998ed8642c0",
+    "bounds_cm": [
+      [
+        -5.820000171661377,
+        -17.458730697631836,
+        -8.469999313354492
+      ],
+      [
+        22.899999618530273,
+        20.968000411987305,
+        24.143211364746094
+      ]
+    ],
+    "triangles": 48700,
+    "slots": [
+      "PS_Flux",
+      "PS_Lens",
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_K9UpperL": {
+    "file": "SM_PS_K9UpperL.fbx",
+    "sha256": "3e41e39eec518c68e4ef14450a4f7ef1da2d6bfb6c3ad220d4b35dadeb4953ca",
+    "bounds_cm": [
+      [
+        -8.510000228881836,
+        -8.37765121459961,
+        -32.569000244140625
+      ],
+      [
+        8.510000228881836,
+        4.470000267028809,
+        8.510000228881836
+      ]
+    ],
+    "triangles": 15312,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_K9UpperR": {
+    "file": "SM_PS_K9UpperR.fbx",
+    "sha256": "b9530401cd2da64b1de3c1fc5fe0a1612d4afaea7012d4e1b8b95891565eafa8",
+    "bounds_cm": [
+      [
+        -8.510000228881836,
+        -4.470000267028809,
+        -32.569000244140625
+      ],
+      [
+        8.510000228881836,
+        8.37765121459961,
+        8.510000228881836
+      ]
+    ],
+    "triangles": 15312,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_K9ShinL": {
+    "file": "SM_PS_K9ShinL.fbx",
+    "sha256": "c515b32ac8c52025c8d53d35614cdf8206c65630c7fae56d8b3617359ee3486d",
+    "bounds_cm": [
+      [
+        -5.1959228515625,
+        -6.043724536895752,
+        -31.150001525878906
+      ],
+      [
+        5.119999885559082,
+        6.114999771118164,
+        5.091952323913574
+      ]
+    ],
+    "triangles": 8640,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_K9ShinR": {
+    "file": "SM_PS_K9ShinR.fbx",
+    "sha256": "770df5fd6654bae82fbde506855750820df72f5ee416e9958f69e2c93a985050",
+    "bounds_cm": [
+      [
+        -5.1959228515625,
+        -6.114999771118164,
+        -31.150001525878906
+      ],
+      [
+        5.119999885559082,
+        6.043724536895752,
+        5.091952323913574
+      ]
+    ],
+    "triangles": 8640,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_K9Foot": {
+    "file": "SM_PS_K9Foot.fbx",
+    "sha256": "67fc91e5c44c4df86391f3bbf3328a401bcbb4fc10677ec556ea95eb948673ad",
+    "bounds_cm": [
+      [
+        -7.275000095367432,
+        -5.602399826049805,
+        -6.0
+      ],
+      [
+        10.066446304321289,
+        5.602399826049805,
+        3.8499999046325684
+      ]
+    ],
+    "triangles": 3004,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_GateTread": {
+    "file": "SM_PS_GateTread.fbx",
+    "sha256": "c46dbc44f9b1cb2f5f199a04c3cd90045a7083165a71378272a7c093f5f5f495",
+    "bounds_cm": [
+      [
+        -63.69999694824219,
+        -27.654024124145508,
+        -1.7881393432617188e-07
+      ],
+      [
+        63.69999694824219,
+        27.654024124145508,
+        62.279998779296875
+      ]
+    ],
+    "triangles": 92652,
+    "slots": [
+      "PS_Flux",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_GatePostL": {
+    "file": "SM_PS_GatePostL.fbx",
+    "sha256": "aaa770c6d232956b8ef7dbe541f378be9d8361f64391376986e9d7661fbf3a4a",
+    "bounds_cm": [
+      [
+        -45.22990417480469,
+        -27.380573272705078,
+        10.090003967285156
+      ],
+      [
+        45.22990417480469,
+        48.76499938964844,
+        229.83499145507812
+      ]
+    ],
+    "triangles": 48274,
+    "slots": [
+      "PS_Flux",
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_GatePostR": {
+    "file": "SM_PS_GatePostR.fbx",
+    "sha256": "6fd4806530fdd06fd5ed50ce738edfce763e79c76ddb4e3231b303bd37a5d5e9",
+    "bounds_cm": [
+      [
+        -45.22990417480469,
+        -48.76499938964844,
+        10.090003967285156
+      ],
+      [
+        45.22990417480469,
+        27.380573272705078,
+        229.83499145507812
+      ]
+    ],
+    "triangles": 48274,
+    "slots": [
+      "PS_Flux",
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_GateCrown": {
+    "file": "SM_PS_GateCrown.fbx",
+    "sha256": "a00e67ff6c139926d06fce087ca81e38a2e47e4805286c3f0bfc5cdf56b3ccf8",
+    "bounds_cm": [
+      [
+        -25.23999786376953,
+        -185.29000854492188,
+        199.86000061035156
+      ],
+      [
+        62.400001525878906,
+        185.29000854492188,
+        271.4900207519531
+      ]
+    ],
+    "triangles": 71774,
+    "slots": [
+      "PS_Flux",
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_GateReader": {
+    "file": "SM_PS_GateReader.fbx",
+    "sha256": "5c318794afcf0db52c434fdfa4d0a511d44a2551f3b41f978ba4e4114da8e228",
+    "bounds_cm": [
+      [
+        -15.079998970031738,
+        -36.484771728515625,
+        -14.549999237060547
+      ],
+      [
+        23.863359451293945,
+        36.484771728515625,
+        17.725000381469727
+      ]
+    ],
+    "triangles": 28264,
+    "slots": [
+      "PS_Flux",
+      "PS_Lens",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_GateLeafIL": {
+    "file": "SM_PS_GateLeafIL.fbx",
+    "sha256": "b61b199f1f9e1e02f78deeb696824d22140885c3817463d987811512620314a2",
+    "bounds_cm": [
+      [
+        -11.274096488952637,
+        -32.131187438964844,
+        -100.30000305175781
+      ],
+      [
+        11.274096488952637,
+        32.131187438964844,
+        109.13999938964844
+      ]
+    ],
+    "triangles": 37768,
+    "slots": [
+      "PS_Flux",
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_GateLeafIR": {
+    "file": "SM_PS_GateLeafIR.fbx",
+    "sha256": "ddc043538838d53a78cc4647caff7fce45f7c39fc2efbe6743ea7f52b1292a27",
+    "bounds_cm": [
+      [
+        -11.274096488952637,
+        -32.131187438964844,
+        -100.30000305175781
+      ],
+      [
+        11.274096488952637,
+        32.131187438964844,
+        109.13999938964844
+      ]
+    ],
+    "triangles": 37768,
+    "slots": [
+      "PS_Flux",
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_GateLeafOL": {
+    "file": "SM_PS_GateLeafOL.fbx",
+    "sha256": "5a15dd55d03dd02835274efe462666d70ca063d9fac90d4896498cbe9565520b",
+    "bounds_cm": [
+      [
+        -10.828359603881836,
+        -32.131187438964844,
+        -100.30000305175781
+      ],
+      [
+        10.828359603881836,
+        32.131187438964844,
+        109.13999938964844
+      ]
+    ],
+    "triangles": 36698,
+    "slots": [
+      "PS_Flux",
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_GateLeafOR": {
+    "file": "SM_PS_GateLeafOR.fbx",
+    "sha256": "53a9392e1045a2c6d91e968966868d5702cd6a2cb667e540d0a644ff9a579913",
+    "bounds_cm": [
+      [
+        -10.828359603881836,
+        -32.131187438964844,
+        -100.30000305175781
+      ],
+      [
+        10.828359603881836,
+        32.131187438964844,
+        109.13999938964844
+      ]
+    ],
+    "triangles": 36698,
+    "slots": [
+      "PS_Flux",
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_NavMount": {
+    "file": "SM_PS_NavMount.fbx",
+    "sha256": "78c6d265525c696bc072879bdc48fa32fa6e297ecee4af37204797863d0d22cd",
+    "bounds_cm": [
+      [
+        -18.85849952697754,
+        -28.709999084472656,
+        -15.684999465942383
+      ],
+      [
+        18.85849952697754,
+        28.709999084472656,
+        0.49500009417533875
+      ]
+    ],
+    "triangles": 11700,
+    "slots": [
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_NavCradle": {
+    "file": "SM_PS_NavCradle.fbx",
+    "sha256": "895e0e7a70e9bb736ffe303852032a2d5a2933fa600c31df0b72ccafb85b0f43",
+    "bounds_cm": [
+      [
+        -13.319998741149902,
+        -41.703147888183594,
+        -47.369998931884766
+      ],
+      [
+        13.319998741149902,
+        41.703147888183594,
+        1.804999828338623
+      ]
+    ],
+    "triangles": 31306,
+    "slots": [
+      "PS_Flux",
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_NavTorus": {
+    "file": "SM_PS_NavTorus.fbx",
+    "sha256": "0c02b4f8ce24b662a477e4f394ceae427e2b12dc046b52bf4b9d71cd34d6b3c8",
+    "bounds_cm": [
+      [
+        -9.4350004196167,
+        -27.470001220703125,
+        -30.611011505126953
+      ],
+      [
+        12.789999008178711,
+        27.470001220703125,
+        25.546524047851562
+      ]
+    ],
+    "triangles": 42032,
+    "slots": [
+      "PS_Flux",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_NavInstrument": {
+    "file": "SM_PS_NavInstrument.fbx",
+    "sha256": "b108aa81418a3901246c41166fc08d459ab36d37f2b7a62a0338de54f489d8e9",
+    "bounds_cm": [
+      [
+        -20.23699951171875,
+        -19.510000228881836,
+        -19.510000228881836
+      ],
+      [
+        20.155000686645508,
+        19.510000228881836,
+        19.510000228881836
+      ]
+    ],
+    "triangles": 52120,
+    "slots": [
+      "PS_Flux",
+      "PS_Lens",
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_K9AxleL": {
+    "file": "SM_PS_K9AxleL.fbx",
+    "sha256": "0edc686ac65b0954e513deda3a77f773e2cc0e09c2b208fe983b99dbbc5f556e",
+    "bounds_cm": [
+      [
+        -7.199999809265137,
+        -17.841039657592773,
+        -4.159999847412109
+      ],
+      [
+        7.199999809265137,
+        0.18499994277954102,
+        15.561999320983887
+      ]
+    ],
+    "triangles": 3340,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_K9AxleR": {
+    "file": "SM_PS_K9AxleR.fbx",
+    "sha256": "8e2ecf585689db2af890fb7593ba85e5ae23fc67404fb13d387b49dc7ad2e2c0",
+    "bounds_cm": [
+      [
+        -7.199999809265137,
+        -0.18499994277954102,
+        -4.159999847412109
+      ],
+      [
+        7.199999809265137,
+        17.841039657592773,
+        15.561999320983887
+      ]
+    ],
+    "triangles": 3340,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_K9OmniA": {
+    "file": "SM_PS_K9OmniA.fbx",
+    "sha256": "d545e5f2016920263a1a60ed69ab3dfbb46bbb90e0441020a620e3d9d3eacbdb",
+    "bounds_cm": [
+      [
+        -10.790141105651855,
+        -6.599999904632568,
+        -10.799999237060547
+      ],
+      [
+        10.790141105651855,
+        6.599999904632568,
+        10.799999237060547
+      ]
+    ],
+    "triangles": 41948,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_K9OmniB": {
+    "file": "SM_PS_K9OmniB.fbx",
+    "sha256": "3ff51eacf8502a11addf328f88457ffed93012ec88d17960e8d6f2d74728459b",
+    "bounds_cm": [
+      [
+        -10.790141105651855,
+        -6.599999904632568,
+        -10.799999237060547
+      ],
+      [
+        10.790141105651855,
+        6.599999904632568,
+        10.799999237060547
+      ]
+    ],
+    "triangles": 41948,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_GateLiftL": {
+    "file": "SM_PS_GateLiftL.fbx",
+    "sha256": "50c1b2a114ad05868e5b73e39609ceba72129c711683ad6cee3680d79e3de5b7",
+    "bounds_cm": [
+      [
+        -36.8515625,
+        -27.049997329711914,
+        118.23999786376953
+      ],
+      [
+        28.341999053955078,
+        17.80500030517578,
+        226.35018920898438
+      ]
+    ],
+    "triangles": 19168,
+    "slots": [
+      "PS_Flux",
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_GateLiftR": {
+    "file": "SM_PS_GateLiftR.fbx",
+    "sha256": "934bb52f31c286261fc1ec25f0db1b4e86a407039e813593e27e01a9ecbde322",
+    "bounds_cm": [
+      [
+        -36.8515625,
+        -17.80500030517578,
+        118.23999786376953
+      ],
+      [
+        28.341999053955078,
+        27.049997329711914,
+        226.35018920898438
+      ]
+    ],
+    "triangles": 19168,
+    "slots": [
+      "PS_Flux",
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_GateLeverL": {
+    "file": "SM_PS_GateLeverL.fbx",
+    "sha256": "6531d96a040b989b6ccd42a169a70be9e1d8051539b266b55979843577d24516",
+    "bounds_cm": [
+      [
+        -18.332576751708984,
+        -22.458450317382812,
+        -77.62999725341797
+      ],
+      [
+        18.332576751708984,
+        20.22527313232422,
+        16.3799991607666
+      ]
+    ],
+    "triangles": 17346,
+    "slots": [
+      "PS_Flux",
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_GateLeverR": {
+    "file": "SM_PS_GateLeverR.fbx",
+    "sha256": "cb1ef8c14e19e42fe9bd42e5b841b4764a726a52f7f630656e9e4eacb5caff3b",
+    "bounds_cm": [
+      [
+        -18.332576751708984,
+        -20.22527313232422,
+        -77.62999725341797
+      ],
+      [
+        18.332576751708984,
+        22.458450317382812,
+        16.3799991607666
+      ]
+    ],
+    "triangles": 17346,
+    "slots": [
+      "PS_Flux",
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_GateCalfL": {
+    "file": "SM_PS_GateCalfL.fbx",
+    "sha256": "7a3002492abe5c4908275744d2c3ca1a908732bdd654d6ff64d25c63b90e0dc1",
+    "bounds_cm": [
+      [
+        -18.683107376098633,
+        -21.13442611694336,
+        -77.62999725341797
+      ],
+      [
+        18.332576751708984,
+        20.22527313232422,
+        14.270000457763672
+      ]
+    ],
+    "triangles": 17256,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_GateCalfR": {
+    "file": "SM_PS_GateCalfR.fbx",
+    "sha256": "584058392cff336051a6784f7aa90c494c1063855ab2d600a7284a5ba4a225f8",
+    "bounds_cm": [
+      [
+        -18.668136596679688,
+        -20.22527313232422,
+        -77.62999725341797
+      ],
+      [
+        18.332576751708984,
+        21.13442611694336,
+        14.270000457763672
+      ]
+    ],
+    "triangles": 17256,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_GateSoleL": {
+    "file": "SM_PS_GateSoleL.fbx",
+    "sha256": "adc30d9f4a27da811b178733962ae68e26e9e5ea6d6e1300fe2943ebac6a0a71",
+    "bounds_cm": [
+      [
+        -46.304996490478516,
+        -21.380001068115234,
+        -18.0
+      ],
+      [
+        46.304996490478516,
+        18.869998931884766,
+        10.90999984741211
+      ]
+    ],
+    "triangles": 14520,
+    "slots": [
+      "PS_Flux",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_GateSoleR": {
+    "file": "SM_PS_GateSoleR.fbx",
+    "sha256": "f907fd28227d1a8151019568e3daeb65b07633a6134ffa7cb8c898e3a5d88c74",
+    "bounds_cm": [
+      [
+        -46.304996490478516,
+        -18.869998931884766,
+        -18.0
+      ],
+      [
+        46.304996490478516,
+        21.380001068115234,
+        10.90999984741211
+      ]
+    ],
+    "triangles": 14520,
+    "slots": [
+      "PS_Flux",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefDFrame": {
+    "file": "SM_PS_RefDFrame.fbx",
+    "sha256": "248ad3b62be679a9cc292bd55420fc84e3ed27c68030db4be0f5aef2ce68e106",
+    "bounds_cm": [
+      [
+        -35.68000030517578,
+        -25.630001068115234,
+        -8.6850004196167
+      ],
+      [
+        35.68000030517578,
+        25.630001068115234,
+        13.950000762939453
+      ]
+    ],
+    "triangles": 36906,
+    "slots": [
+      "PS_Flux",
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefDDeck": {
+    "file": "SM_PS_RefDDeck.fbx",
+    "sha256": "7f2207a9b832b692597e78a25465113e0b98fd32d2a25dca7b7881d700e9fdd8",
+    "bounds_cm": [
+      [
+        -38.227996826171875,
+        -30.4999942779541,
+        -9.149999618530273
+      ],
+      [
+        27.531999588012695,
+        30.4999942779541,
+        4.45847749710083
+      ]
+    ],
+    "triangles": 35208,
+    "slots": [
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefDForkL": {
+    "file": "SM_PS_RefDForkL.fbx",
+    "sha256": "295d648bd0e52d05e415f4a41f8a957c29ee77987e318b16cc4470a6c221c8f0",
+    "bounds_cm": [
+      [
+        -5.607000350952148,
+        -9.88499927520752,
+        -15.1899995803833
+      ],
+      [
+        5.607000350952148,
+        5.400000095367432,
+        4.595000267028809
+      ]
+    ],
+    "triangles": 16800,
+    "slots": [
+      "PS_Flux",
+      "PS_Lens",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefDForkR": {
+    "file": "SM_PS_RefDForkR.fbx",
+    "sha256": "9fc31ad143bce26fb94e9ed763fb69d2304ef4aad94c2a8723a3f3ba667e7989",
+    "bounds_cm": [
+      [
+        -5.607000350952148,
+        -5.400000095367432,
+        -15.1899995803833
+      ],
+      [
+        5.607000350952148,
+        9.88499927520752,
+        4.595000267028809
+      ]
+    ],
+    "triangles": 16800,
+    "slots": [
+      "PS_Flux",
+      "PS_Lens",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefDLimbL": {
+    "file": "SM_PS_RefDLimbL.fbx",
+    "sha256": "aac64ffdb8540ba21666fb5a2054a78769c4480e05f58a9d1853a5e4a1eda066",
+    "bounds_cm": [
+      [
+        -8.189000129699707,
+        -17.687955856323242,
+        -26.595500946044922
+      ],
+      [
+        8.189000129699707,
+        -4.179999351501465,
+        7.975499153137207
+      ]
+    ],
+    "triangles": 13584,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefDLimbR": {
+    "file": "SM_PS_RefDLimbR.fbx",
+    "sha256": "6859bb6f91038c48fd80aea1a9d858933decb2686535f3bba6c9efda20030f4a",
+    "bounds_cm": [
+      [
+        -8.189000129699707,
+        4.179999351501465,
+        -26.595500946044922
+      ],
+      [
+        8.189000129699707,
+        17.687955856323242,
+        7.975499153137207
+      ]
+    ],
+    "triangles": 13584,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefDRollerA": {
+    "file": "SM_PS_RefDRollerA.fbx",
+    "sha256": "8f9ce54b3b1d2589fdf3c06ccce60f2d6911b7b2cec93e27ff035308005cb099",
+    "bounds_cm": [
+      [
+        -10.790141105651855,
+        -6.599999904632568,
+        -10.799999237060547
+      ],
+      [
+        10.790141105651855,
+        6.599999904632568,
+        10.799999237060547
+      ]
+    ],
+    "triangles": 54572,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefDRollerB": {
+    "file": "SM_PS_RefDRollerB.fbx",
+    "sha256": "13274178d127c37618e3f97c0b3f7d5d0c33eccf867e7b18e90ab6fdadbb093f",
+    "bounds_cm": [
+      [
+        -10.790141105651855,
+        -6.599999904632568,
+        -10.799999237060547
+      ],
+      [
+        10.790141105651855,
+        6.599999904632568,
+        10.799999237060547
+      ]
+    ],
+    "triangles": 54572,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefDRotary": {
+    "file": "SM_PS_RefDRotary.fbx",
+    "sha256": "93faca91d314fde5bba3e4f0886177713d86d2a31b112b86f1d7d70f9880ec19",
+    "bounds_cm": [
+      [
+        -5.413000106811523,
+        -20.115999221801758,
+        -8.141498565673828
+      ],
+      [
+        6.8425750732421875,
+        20.115999221801758,
+        7.865999698638916
+      ]
+    ],
+    "triangles": 29020,
+    "slots": [
+      "PS_Flux",
+      "PS_Lens",
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefDEyes": {
+    "file": "SM_PS_RefDEyes.fbx",
+    "sha256": "3b69bdbf5b9a3198bf7f3432a466e99c6d839f0c6bd33416b63ead64dee6cc0c",
+    "bounds_cm": [
+      [
+        -0.024000000208616257,
+        -7.287499904632568,
+        -2.2744998931884766
+      ],
+      [
+        0.024000000208616257,
+        7.287499904632568,
+        2.2744998931884766
+      ]
+    ],
+    "triangles": 7832,
+    "slots": [
+      "PS_Flux"
+    ]
+  },
+  "SM_PS_RefDHalo": {
+    "file": "SM_PS_RefDHalo.fbx",
+    "sha256": "966e96aad2bd6dd40e5497f6c871815e3948a9652de71ba06a4928e42d0a4f01",
+    "bounds_cm": [
+      [
+        -0.020999999716877937,
+        -1.7959998846054077,
+        -0.7860000133514404
+      ],
+      [
+        0.020999999716877937,
+        1.7959998846054077,
+        0.7860000133514404
+      ]
+    ],
+    "triangles": 444,
+    "slots": [
+      "PS_Flux"
+    ]
+  },
+  "SM_PS_RefDSocket": {
+    "file": "SM_PS_RefDSocket.fbx",
+    "sha256": "8a66b42129b884e08a70d0de5c38c4e7e3952887508122f5adc325fc0b530f18",
+    "bounds_cm": [
+      [
+        -5.354999542236328,
+        -27.145000457763672,
+        -14.603999137878418
+      ],
+      [
+        5.017030239105225,
+        27.145000457763672,
+        4.6650004386901855
+      ]
+    ],
+    "triangles": 21432,
+    "slots": [
+      "PS_Lens",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefDBoomL": {
+    "file": "SM_PS_RefDBoomL.fbx",
+    "sha256": "f9847420a2431c5d923c660eaf9a0861ec84bb16b86e4e40c842ff4b16ab9bf0",
+    "bounds_cm": [
+      [
+        -4.046498775482178,
+        -3.505000114440918,
+        -4.074000358581543
+      ],
+      [
+        37.04650115966797,
+        5.470000267028809,
+        4.187642574310303
+      ]
+    ],
+    "triangles": 19564,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefDCouplerL": {
+    "file": "SM_PS_RefDCouplerL.fbx",
+    "sha256": "eaff44f6d7eb787496f4a59b9f54afb383b9951a0559cddc3d2da061b997a675",
+    "bounds_cm": [
+      [
+        -3.68649959564209,
+        -2.9529225826263428,
+        -4.084000110626221
+      ],
+      [
+        24.2864990234375,
+        5.470000267028809,
+        3.7139999866485596
+      ]
+    ],
+    "triangles": 16640,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefDReachL": {
+    "file": "SM_PS_RefDReachL.fbx",
+    "sha256": "772b3667b1df2d8661be2e5e8d5976dc6135c943c68348e87e3fa84aaaf77b58",
+    "bounds_cm": [
+      [
+        -2.4712600708007812,
+        -2.7180001735687256,
+        -6.331259727478027
+      ],
+      [
+        21.871259689331055,
+        5.470000267028809,
+        2.4712600708007812
+      ]
+    ],
+    "triangles": 11716,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefDPincerL": {
+    "file": "SM_PS_RefDPincerL.fbx",
+    "sha256": "656ad3696d1e34983db2fb5a6e80e5c5e16e7e953efe194d796e6b0e20feb7c7",
+    "bounds_cm": [
+      [
+        -2.879999876022339,
+        -4.088367462158203,
+        -3.4100000858306885
+      ],
+      [
+        7.159999847412109,
+        4.088367462158203,
+        3.4100000858306885
+      ]
+    ],
+    "triangles": 8776,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefDJawDown": {
+    "file": "SM_PS_RefDJawDown.fbx",
+    "sha256": "9537fe75fd4c2fa311268101f962ddcecf0a94e34178711548c831e83b1a03f2",
+    "bounds_cm": [
+      [
+        -1.13100004196167,
+        -3.2699997425079346,
+        -1.8939998149871826
+      ],
+      [
+        12.295499801635742,
+        3.2699997425079346,
+        1.13100004196167
+      ]
+    ],
+    "triangles": 3244,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefDBoomR": {
+    "file": "SM_PS_RefDBoomR.fbx",
+    "sha256": "fd00cc07a16e0c70989cff042437fee6c92a6cd8b958cab28138ef17ae67c994",
+    "bounds_cm": [
+      [
+        -4.046498775482178,
+        -5.470000267028809,
+        -4.074000358581543
+      ],
+      [
+        37.04650115966797,
+        3.505000114440918,
+        4.187642574310303
+      ]
+    ],
+    "triangles": 19564,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefDCouplerR": {
+    "file": "SM_PS_RefDCouplerR.fbx",
+    "sha256": "59084812e33653578f123ff02c58af5112349484768989dfc7a8c07f005ded58",
+    "bounds_cm": [
+      [
+        -3.68649959564209,
+        -5.470000267028809,
+        -4.084000110626221
+      ],
+      [
+        24.2864990234375,
+        2.9529225826263428,
+        3.7139999866485596
+      ]
+    ],
+    "triangles": 16640,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefDReachR": {
+    "file": "SM_PS_RefDReachR.fbx",
+    "sha256": "ccc0dfc863447611ac49de8115d064e4ee60de1362cfa43e8e971296ee9e8b11",
+    "bounds_cm": [
+      [
+        -2.4712600708007812,
+        -5.470000267028809,
+        -6.331259727478027
+      ],
+      [
+        21.871259689331055,
+        2.7180001735687256,
+        2.4712600708007812
+      ]
+    ],
+    "triangles": 11716,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefDPincerR": {
+    "file": "SM_PS_RefDPincerR.fbx",
+    "sha256": "7629e39d9df083be861a7f00905a3594f035b80d0770d40a53d00f53e9b1bdee",
+    "bounds_cm": [
+      [
+        -2.879999876022339,
+        -4.088367462158203,
+        -3.4100000858306885
+      ],
+      [
+        7.159999847412109,
+        4.088367462158203,
+        3.4100000858306885
+      ]
+    ],
+    "triangles": 8776,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefDJawUp": {
+    "file": "SM_PS_RefDJawUp.fbx",
+    "sha256": "d3a45557e54262a325efb1bac5a3840fc23f859be640b20be97c577a2483754c",
+    "bounds_cm": [
+      [
+        -1.13100004196167,
+        -3.2699997425079346,
+        -1.13100004196167
+      ],
+      [
+        12.295499801635742,
+        3.2699997425079346,
+        1.8939998149871826
+      ]
+    ],
+    "triangles": 3244,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefFTruss": {
+    "file": "SM_PS_RefFTruss.fbx",
+    "sha256": "2fa54c239c4026166dcb3391269e6df3a47e50b7766190676d8ebdf4a68dc74e",
+    "bounds_cm": [
+      [
+        -13.283409118652344,
+        -75.55500030517578,
+        -16.75340461730957
+      ],
+      [
+        13.283409118652344,
+        75.55500030517578,
+        11.50999927520752
+      ]
+    ],
+    "triangles": 107042,
+    "slots": [
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefFScan": {
+    "file": "SM_PS_RefFScan.fbx",
+    "sha256": "f536d51b6e3f312de025b0ea516c6648ac1f7ddb6a01713a6110175db24f8928",
+    "bounds_cm": [
+      [
+        -4.146999835968018,
+        -21.54650115966797,
+        -10.0600004196167
+      ],
+      [
+        18.935625076293945,
+        21.54650115966797,
+        14.52199935913086
+      ]
+    ],
+    "triangles": 18332,
+    "slots": [
+      "PS_Flux",
+      "PS_Lens",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefFHeel": {
+    "file": "SM_PS_RefFHeel.fbx",
+    "sha256": "48dca49de21b756ea3d79fc6bebfc9e3f4f9bcafc46c74c029e33e5105f4efa2",
+    "bounds_cm": [
+      [
+        -12.890000343322754,
+        -6.791500091552734,
+        -6.123000144958496
+      ],
+      [
+        21.083999633789062,
+        6.791500091552734,
+        10.215999603271484
+      ]
+    ],
+    "triangles": 2912,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefFSled": {
+    "file": "SM_PS_RefFSled.fbx",
+    "sha256": "a3b050f09d19674091f1955b0ff7c55fd1651f5e435c40ea8811f20405b2ace5",
+    "bounds_cm": [
+      [
+        -21.51599884033203,
+        -7.179567813873291,
+        0.0
+      ],
+      [
+        21.51599884033203,
+        7.179567813873291,
+        4.3993072509765625
+      ]
+    ],
+    "triangles": 8432,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefFRailL": {
+    "file": "SM_PS_RefFRailL.fbx",
+    "sha256": "1c97d64f07603d2d8afe8990a02261676e92fb4ae40b38bc403b01f4dec70413",
+    "bounds_cm": [
+      [
+        -10.765999794006348,
+        -4.959500312805176,
+        -53.847999572753906
+      ],
+      [
+        10.765999794006348,
+        5.870999813079834,
+        8.908000946044922
+      ]
+    ],
+    "triangles": 35578,
+    "slots": [
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefFRailR": {
+    "file": "SM_PS_RefFRailR.fbx",
+    "sha256": "f3ae161b854ad24c26258a664c0d48cdaf987c36f8934af4782b7680adaf4f76",
+    "bounds_cm": [
+      [
+        -10.765999794006348,
+        -5.870999813079834,
+        -53.847999572753906
+      ],
+      [
+        10.765999794006348,
+        4.959500312805176,
+        8.908000946044922
+      ]
+    ],
+    "triangles": 35578,
+    "slots": [
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefFLinkL": {
+    "file": "SM_PS_RefFLinkL.fbx",
+    "sha256": "d2db1dd0c45f2ed8cf14f827f88724890040fb04cd37e42190888723ab8e92a2",
+    "bounds_cm": [
+      [
+        -8.960000038146973,
+        -5.582062721252441,
+        -40.85599899291992
+      ],
+      [
+        8.960000038146973,
+        7.235000133514404,
+        7.856000900268555
+      ]
+    ],
+    "triangles": 28160,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefFLinkR": {
+    "file": "SM_PS_RefFLinkR.fbx",
+    "sha256": "a44657eb5d7785ca462cd04c0930a507ed7abe7d163e7d262d26d66272ed80f1",
+    "bounds_cm": [
+      [
+        -8.960000038146973,
+        -7.235000133514404,
+        -40.85599899291992
+      ],
+      [
+        8.960000038146973,
+        5.582062721252441,
+        7.856000900268555
+      ]
+    ],
+    "triangles": 28160,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefFShinL": {
+    "file": "SM_PS_RefFShinL.fbx",
+    "sha256": "eb493a9c04e61d06051088b0f4e390d2825e97c619e9f022960f4ac1e8398117",
+    "bounds_cm": [
+      [
+        -17.027332305908203,
+        -8.101142883300781,
+        -149.71701049804688
+      ],
+      [
+        8.744999885559082,
+        8.101142883300781,
+        7.093732833862305
+      ]
+    ],
+    "triangles": 52522,
+    "slots": [
+      "PS_Flux",
+      "PS_Lens",
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefFShinR": {
+    "file": "SM_PS_RefFShinR.fbx",
+    "sha256": "95c95e951fe25e56a94cb707b9a96935309acd3310ea61810e641fc26f7acbe6",
+    "bounds_cm": [
+      [
+        -17.027332305908203,
+        -8.101142883300781,
+        -149.71701049804688
+      ],
+      [
+        8.744999885559082,
+        8.101142883300781,
+        7.093732833862305
+      ]
+    ],
+    "triangles": 52522,
+    "slots": [
+      "PS_Flux",
+      "PS_Lens",
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefMBody": {
+    "file": "SM_PS_RefMBody.fbx",
+    "sha256": "75d0000f17f1b5f68a502a1351eee16b5f5f0e944a97f5eea223b63db7b06b76",
+    "bounds_cm": [
+      [
+        -18.827499389648438,
+        -19.5821533203125,
+        -27.158000946044922
+      ],
+      [
+        17.769060134887695,
+        18.786104202270508,
+        34.061561584472656
+      ]
+    ],
+    "triangles": 81406,
+    "slots": [
+      "PS_Lens",
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefMDepth": {
+    "file": "SM_PS_RefMDepth.fbx",
+    "sha256": "9a37a46a68a1c509c0805adcbe982e95f493f458c18fd40ee7eeab53d7ab541d",
+    "bounds_cm": [
+      [
+        -9.404999732971191,
+        -5.672802448272705,
+        -13.817499160766602
+      ],
+      [
+        10.777999877929688,
+        5.672802448272705,
+        3.9260003566741943
+      ]
+    ],
+    "triangles": 7000,
+    "slots": [
+      "PS_Lens",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefMAux": {
+    "file": "SM_PS_RefMAux.fbx",
+    "sha256": "48fc4c510f6c3de03bd02c11205676774fe34a92da9585e3b2e7e91403f0dad7",
+    "bounds_cm": [
+      [
+        -5.933500289916992,
+        -7.621500492095947,
+        -5.954019546508789
+      ],
+      [
+        7.3349995613098145,
+        7.621500492095947,
+        2.06850004196167
+      ]
+    ],
+    "triangles": 3344,
+    "slots": [
+      "PS_Flux",
+      "PS_Lens",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefMMask": {
+    "file": "SM_PS_RefMMask.fbx",
+    "sha256": "c264d22d09535d622c3cb44e52bb68f6eccce2928dba009137bd7070eea731e4",
+    "bounds_cm": [
+      [
+        8.491499900817871,
+        -17.7810001373291,
+        -18.113000869750977
+      ],
+      [
+        24.890525817871094,
+        22.193500518798828,
+        33.32899856567383
+      ]
+    ],
+    "triangles": 57722,
+    "slots": [
+      "PS_Flux",
+      "PS_Lens",
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefMFocus": {
+    "file": "SM_PS_RefMFocus.fbx",
+    "sha256": "6e3c551a697e483e45f5455e4eaec2b8e16380561c1a09fc899bd3054501cf46",
+    "bounds_cm": [
+      [
+        -0.8400001525878906,
+        -5.761000156402588,
+        -5.761000156402588
+      ],
+      [
+        4.029575347900391,
+        5.761000156402588,
+        5.761000156402588
+      ]
+    ],
+    "triangles": 30320,
+    "slots": [
+      "PS_Flux",
+      "PS_Lens",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefMTrolley": {
+    "file": "SM_PS_RefMTrolley.fbx",
+    "sha256": "a89983289bcb233072c637fa75b9eb671fc864f15fd46b524e5c4c91b337d2b3",
+    "bounds_cm": [
+      [
+        -17.5060977935791,
+        -20.043498992919922,
+        -12.98550033569336
+      ],
+      [
+        17.5060977935791,
+        20.043498992919922,
+        0.4114999771118164
+      ]
+    ],
+    "triangles": 17600,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefMBridge": {
+    "file": "SM_PS_RefMBridge.fbx",
+    "sha256": "4bc2e117d9b1b75d8de9e26b41290a2bbdb4a1ee2cada88da938d33ccf3db26c",
+    "bounds_cm": [
+      [
+        -11.354498863220215,
+        -47.790000915527344,
+        -10.393999099731445
+      ],
+      [
+        11.354498863220215,
+        10.270000457763672,
+        7.30649995803833
+      ]
+    ],
+    "triangles": 32152,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefMRiser": {
+    "file": "SM_PS_RefMRiser.fbx",
+    "sha256": "ced998f15a6242817dc7a2a058c1e1b6d7abdf1af14931b5a29ef5f32c22f8c5",
+    "bounds_cm": [
+      [
+        -8.542146682739258,
+        -10.048999786376953,
+        -39.41600036621094
+      ],
+      [
+        8.542146682739258,
+        7.769499778747559,
+        0.3185000419616699
+      ]
+    ],
+    "triangles": 10234,
+    "slots": [
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefMWrist": {
+    "file": "SM_PS_RefMWrist.fbx",
+    "sha256": "ced5363720debacb166ba484786a5067618e07b581d66ec9d58466d31cf06254",
+    "bounds_cm": [
+      [
+        -9.290637969970703,
+        -8.718000411987305,
+        -10.232507705688477
+      ],
+      [
+        9.290637969970703,
+        19.946500778198242,
+        7.611499786376953
+      ]
+    ],
+    "triangles": 10408,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefAGuardL": {
+    "file": "SM_PS_RefAGuardL.fbx",
+    "sha256": "aae2e9f3181fb2588911e1b259de4dbac0020715d0d07a29fd0dae7f9d5a56c8",
+    "bounds_cm": [
+      [
+        -27.31049919128418,
+        -32.80550003051758,
+        0.315000057220459
+      ],
+      [
+        27.31049919128418,
+        33.09579849243164,
+        130.4039764404297
+      ]
+    ],
+    "triangles": 13012,
+    "slots": [
+      "PS_Flux",
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefAGuardR": {
+    "file": "SM_PS_RefAGuardR.fbx",
+    "sha256": "bf983ae5282f703d6d1e42a57a7bcc3546f7d06b8958cfdc49103ce19912953b",
+    "bounds_cm": [
+      [
+        -27.31049919128418,
+        -33.09579849243164,
+        0.315000057220459
+      ],
+      [
+        27.31049919128418,
+        32.80550003051758,
+        130.4039764404297
+      ]
+    ],
+    "triangles": 13012,
+    "slots": [
+      "PS_Flux",
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefADrop": {
+    "file": "SM_PS_RefADrop.fbx",
+    "sha256": "c4e90e54574f137de04db58cb0d0b2338bc8b3a130877b5459a30234d711dc21",
+    "bounds_cm": [
+      [
+        -9.082002639770508,
+        -47.57149887084961,
+        -13.058999061584473
+      ],
+      [
+        9.082002639770508,
+        47.57149887084961,
+        13.058999061584473
+      ]
+    ],
+    "triangles": 6444,
+    "slots": [
+      "PS_Flux",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RefASeat": {
+    "file": "SM_PS_RefASeat.fbx",
+    "sha256": "9cd1868dbfb59c66a2a062eed609e5372c1f1ae90b388599991bbc5b7a0737b2",
+    "bounds_cm": [
+      [
+        -42.32350158691406,
+        -42.73650360107422,
+        0.08750009536743164
+      ],
+      [
+        43.819000244140625,
+        42.73650360107422,
+        158.2104949951172
+      ]
+    ],
+    "triangles": 59850,
+    "slots": [
+      "PS_Flux",
+      "PS_Lens",
+      "PS_Patch",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RVNeedle": {
+    "file": "SM_PS_RVNeedle.fbx",
+    "sha256": "64ca784dd87f5c97a8c0cc7b13ab74803f0a594acaae3ff456b50454dffdbc0c",
+    "bounds_cm": [
+      [
+        -158.427001953125,
+        -206.61935424804688,
+        -32.5
+      ],
+      [
+        165.27072143554688,
+        206.61935424804688,
+        59.893798828125
+      ]
+    ],
+    "triangles": 19604,
+    "slots": [
+      "PS_Flux",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RVPiercer": {
+    "file": "SM_PS_RVPiercer.fbx",
+    "sha256": "1ab84ce085a032213a8af941c7fc26eacf6b0b7500d29c9ae5391b17fd8f0b25",
+    "bounds_cm": [
+      [
+        -292.71099853515625,
+        -214.77651977539062,
+        -107.50052642822266
+      ],
+      [
+        242.89999389648438,
+        214.77651977539062,
+        108.77801513671875
+      ]
+    ],
+    "triangles": 47048,
+    "slots": [
+      "PS_Flux",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RVHook": {
+    "file": "SM_PS_RVHook.fbx",
+    "sha256": "ee4cff1592d00356d869c449f6d764454ffeafd94450136975df1e05624f38de",
+    "bounds_cm": [
+      [
+        -223.42648315429688,
+        -277.4305114746094,
+        -49.40021514892578
+      ],
+      [
+        219.0,
+        277.4305419921875,
+        102.28632354736328
+      ]
+    ],
+    "triangles": 21132,
+    "slots": [
+      "PS_Flux",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RVPilotWing": {
+    "file": "SM_PS_RVPilotWing.fbx",
+    "sha256": "bf43459122f1ef8439925fe6571292a9979bf103b6c190b9e107beabef9b2d37",
+    "bounds_cm": [
+      [
+        -250.42648315429688,
+        -215.37628173828125,
+        -93.37628173828125
+      ],
+      [
+        272.8049621582031,
+        215.37628173828125,
+        113.81303405761719
+      ]
+    ],
+    "triangles": 35836,
+    "slots": [
+      "PS_Flux",
+      "PS_Stencil",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RVFlagBridge": {
+    "file": "SM_PS_RVFlagBridge.fbx",
+    "sha256": "103a80fb9d5f032c3c8669680b29b819dd70b99dabc08725fa58aed1722ff55c",
+    "bounds_cm": [
+      [
+        -2749.0,
+        -2241.520751953125,
+        -1089.0225830078125
+      ],
+      [
+        6106.5,
+        2241.681640625,
+        1405.5250244140625
+      ]
+    ],
+    "triangles": 31584,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RVHeart": {
+    "file": "SM_PS_RVHeart.fbx",
+    "sha256": "79764f2479c4ae489ad94f7d74084a33dd0049f926e9e28b6b0926e74b4900c2",
+    "bounds_cm": [
+      [
+        -300.3480224609375,
+        -513.2159423828125,
+        -513.6021728515625
+      ],
+      [
+        319.987060546875,
+        513.2159423828125,
+        513.6021728515625
+      ]
+    ],
+    "triangles": 9692,
+    "slots": [
+      "PS_Flux",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RVCoil": {
+    "file": "SM_PS_RVCoil.fbx",
+    "sha256": "827e2998a3a5c80fa50e97eedeec6ab9f3d74970c2f047ff0002621e7364a4d7",
+    "bounds_cm": [
+      [
+        -194.05201721191406,
+        -331.5840148925781,
+        -331.8334655761719
+      ],
+      [
+        206.69398498535156,
+        331.5840148925781,
+        331.8334655761719
+      ]
+    ],
+    "triangles": 8044,
+    "slots": [
+      "PS_Flux",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RVSpear": {
+    "file": "SM_PS_RVSpear.fbx",
+    "sha256": "dc7f876b1f827aec6ad362959932693f5479126b83a77100ba6d9a7e85df1a3c",
+    "bounds_cm": [
+      [
+        -1912.842041015625,
+        -1465.9495849609375,
+        -480.500732421875
+      ],
+      [
+        1924.4998779296875,
+        1465.9495849609375,
+        972.4999389648438
+      ]
+    ],
+    "triangles": 16484,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RVGalley": {
+    "file": "SM_PS_RVGalley.fbx",
+    "sha256": "38f7e3990ababd356459594903150f6aae3e73375f552c29ee7e87d263263d8b",
+    "bounds_cm": [
+      [
+        -1912.842041015625,
+        -945.0,
+        -412.5002746582031
+      ],
+      [
+        1924.4998779296875,
+        945.0,
+        972.4999389648438
+      ]
+    ],
+    "triangles": 16236,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RVFlagPort": {
+    "file": "SM_PS_RVFlagPort.fbx",
+    "sha256": "bf56e5de312b7f7d793c23f2f456fe451eabd000527bf279dbb635caab7465c4",
+    "bounds_cm": [
+      [
+        -3351.34619140625,
+        -4145.11328125,
+        -1275.997314453125
+      ],
+      [
+        6106.5,
+        -633.7022094726562,
+        1729.9998779296875
+      ]
+    ],
+    "triangles": 30418,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RVFlagStar": {
+    "file": "SM_PS_RVFlagStar.fbx",
+    "sha256": "d11a4eabae25defd89b84ac815f2b0d637f130640164fcd16ad2d91fb8dc29f3",
+    "bounds_cm": [
+      [
+        -3351.34619140625,
+        633.728759765625,
+        -1276.06005859375
+      ],
+      [
+        6106.5,
+        4145.11328125,
+        1729.9998779296875
+      ]
+    ],
+    "triangles": 30418,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RVFlagCrown": {
+    "file": "SM_PS_RVFlagCrown.fbx",
+    "sha256": "58f7c9f51fbbc3ccdb49d2832333ef119f30372f290a9b63ccb77888f238a4ab",
+    "bounds_cm": [
+      [
+        -2722.499755859375,
+        -2468.670166015625,
+        114.69415283203125
+      ],
+      [
+        5852.0,
+        2468.670166015625,
+        2962.840087890625
+      ]
+    ],
+    "triangles": 11180,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RVFlagBase": {
+    "file": "SM_PS_RVFlagBase.fbx",
+    "sha256": "26eaf70c04996084d1cec30283b922abb2907f801de29336b11f248ed8c03401",
+    "bounds_cm": [
+      [
+        -2722.499755859375,
+        -2241.681640625,
+        -1960.797119140625
+      ],
+      [
+        4932.0,
+        2241.520751953125,
+        -362.44305419921875
+      ]
+    ],
+    "triangles": 2876,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RVHusk": {
+    "file": "SM_PS_RVHusk.fbx",
+    "sha256": "9c2ef91333cf07d9b5e7476d8307409774ae473a9fa81727f78e431a4aecabfa",
+    "bounds_cm": [
+      [
+        -53.123348236083984,
+        -114.48442840576172,
+        -106.99664306640625
+      ],
+      [
+        54.40470504760742,
+        115.48564147949219,
+        119.17874908447266
+      ]
+    ],
+    "triangles": 936,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RVCinders": {
+    "file": "SM_PS_RVCinders.fbx",
+    "sha256": "2a55d1a13b363e599a13ee3dc86b574b2eb5ca4ab22de968d48c3cc6d5c9d384",
+    "bounds_cm": [
+      [
+        -62.27963638305664,
+        -116.71871185302734,
+        -129.32247924804688
+      ],
+      [
+        63.933128356933594,
+        114.18341064453125,
+        107.2948226928711
+      ]
+    ],
+    "triangles": 1764,
+    "slots": [
+      "PS_Flux",
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RVCutter": {
+    "file": "SM_PS_RVCutter.fbx",
+    "sha256": "23b3d71fbeb510295730c5b76e165eef43fd4e86bba1866b177b68663130b5a1",
+    "bounds_cm": [
+      [
+        -1912.842041015625,
+        -574.9196166992188,
+        -412.5002746582031
+      ],
+      [
+        1924.4998779296875,
+        574.9196166992188,
+        465.0082092285156
+      ]
+    ],
+    "triangles": 8036,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RVDrivePort": {
+    "file": "SM_PS_RVDrivePort.fbx",
+    "sha256": "c364c4e3bdccac287651c5068ef3179d8eff93c2f5dd3b7888173887a3357ee2",
+    "bounds_cm": [
+      [
+        -1858.98583984375,
+        -945.0,
+        -298.5007019042969
+      ],
+      [
+        201.0,
+        -277.85986328125,
+        702.0795288085938
+      ]
+    ],
+    "triangles": 3732,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RVDriveStar": {
+    "file": "SM_PS_RVDriveStar.fbx",
+    "sha256": "8b9c496ff337c0af35719c4cc71fb0f821536fc2c10c3eb23887981eedb2c5e1",
+    "bounds_cm": [
+      [
+        -1858.98583984375,
+        277.85986328125,
+        -298.5011291503906
+      ],
+      [
+        201.0,
+        945.0,
+        702.0794677734375
+      ]
+    ],
+    "triangles": 3732,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RVConning": {
+    "file": "SM_PS_RVConning.fbx",
+    "sha256": "97c8360178087de99ebf170acd700b82a850a296c3aeec37e7ad700192d0a47a",
+    "bounds_cm": [
+      [
+        -922.0,
+        -295.5,
+        231.99095153808594
+      ],
+      [
+        -136.0,
+        295.5,
+        972.4999389648438
+      ]
+    ],
+    "triangles": 736,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RVBurntPod": {
+    "file": "SM_PS_RVBurntPod.fbx",
+    "sha256": "aa12625110560e8f6dd74b95e4d8c73d4e68b3fdc26b06e6bae493126474fa4d",
+    "bounds_cm": [
+      [
+        -52.499996185302734,
+        -21.448413848876953,
+        -21.908754348754883
+      ],
+      [
+        43.5,
+        21.448413848876953,
+        21.908754348754883
+      ]
+    ],
+    "triangles": 3208,
+    "slots": [
+      "PS_Enamel"
+    ]
+  },
+  "SM_PS_RVFoil": {
+    "file": "SM_PS_RVFoil.fbx",
+    "sha256": "bb740c31074f0ea6f630ddacd1d5d33098ec60fca7c82d1b4e5f421d05368b43",
+    "bounds_cm": [
+      [
+        -59.341209411621094,
+        -23.29813003540039,
+        -19.449644088745117
+      ],
+      [
+        48.76124572753906,
+        28.843530654907227,
+        5.820000171661377
+      ]
+    ],
+    "triangles": 680,
+    "slots": [
+      "PS_Enamel"
+    ]
+  }
+}

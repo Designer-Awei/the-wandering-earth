@@ -1,0 +1,4949 @@
+{
+ "code": "COR-01",
+ "source": "Blender/Environments/COR/COR_01_Shaft.blend",
+ "meshes": {
+  "Caisson": {
+   "name": "SM_COR_01_Caisson",
+   "slots": [
+    "ColdIron",
+    "Magnet",
+    "DarkOil"
+   ],
+   "collision": "complex",
+   "sockets": {},
+   "file": "Exports/Environments/COR/SM_COR_01_Caisson.fbx"
+  },
+  "PortRings": {
+   "name": "SM_COR_01_PortRings",
+   "slots": [
+    "Ceram",
+    "Etched",
+    "RailGrey",
+    "Satin",
+    "Petrol",
+    "Titan",
+    "ColdIron",
+    "DarkOil",
+    "Soot",
+    "Ceramic",
+    "Gunmetal",
+    "Forging",
+    "Magnet",
+    "Worklight"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/COR/SM_COR_01_PortRings.fbx"
+  },
+  "Inlay": {
+   "name": "SM_COR_01_Inlay",
+   "slots": [
+    "Ceram",
+    "Etched",
+    "Soot",
+    "RailGrey",
+    "ColdIron",
+    "Forging",
+    "Titan",
+    "Ceramic",
+    "Gunmetal",
+    "BeltSteel",
+    "Yard",
+    "Recess"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/COR/SM_COR_01_Inlay.fbx"
+  },
+  "Shoulder": {
+   "name": "SM_COR_01_Shoulder",
+   "slots": [
+    "ColdIron",
+    "Forging",
+    "Etched",
+    "Titan",
+    "Gunmetal",
+    "Yard",
+    "RailGrey",
+    "BeltSteel",
+    "Petrol",
+    "Satin"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/COR/SM_COR_01_Shoulder.fbx"
+  },
+  "Chase": {
+   "name": "SM_COR_01_Chase",
+   "slots": [
+    "Ceram",
+    "Etched",
+    "ColdIron",
+    "Slate",
+    "Gunmetal"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/COR/SM_COR_01_Chase.fbx"
+  },
+  "VentBay": {
+   "name": "SM_COR_01_VentBay",
+   "slots": [
+    "BeltSteel",
+    "ColdIron",
+    "Titan",
+    "Gunmetal",
+    "Busbar",
+    "RailGrey",
+    "Recess",
+    "Forging",
+    "DarkOil",
+    "Etched",
+    "Satin",
+    "Iron",
+    "Smoke",
+    "Worklight"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/COR/SM_COR_01_VentBay.fbx"
+  },
+  "VerticalSupply": {
+   "name": "SM_COR_01_VerticalSupply",
+   "slots": [
+    "Forging",
+    "Yard",
+    "Gunmetal",
+    "DarkOil",
+    "Titan"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/COR/SM_COR_01_VerticalSupply.fbx"
+  },
+  "Galleries": {
+   "name": "SM_COR_01_Galleries",
+   "slots": [
+    "Slate",
+    "ColdIron",
+    "Gunmetal",
+    "RailGrey",
+    "Iron",
+    "Titan",
+    "Recess",
+    "Smoke",
+    "Lumen"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/COR/SM_COR_01_Galleries.fbx"
+  },
+  "Tread": {
+   "name": "SM_COR_01_Tread",
+   "slots": [
+    "ColdIron"
+   ],
+   "collision": "box",
+   "sockets": {
+    "East": [
+     2.125,
+     0.0,
+     0.0
+    ],
+    "West": [
+     -2.125,
+     0.0,
+     0.0
+    ]
+   },
+   "file": "Exports/Environments/COR/SM_COR_01_Tread.fbx"
+  },
+  "BridgeRail": {
+   "name": "SM_COR_01_BridgeRail",
+   "slots": [
+    "Gunmetal",
+    "Forging",
+    "Signal",
+    "ColdIron",
+    "Yard",
+    "Titan",
+    "Cerium",
+    "Iron",
+    "RailGrey",
+    "Lumen"
+   ],
+   "collision": "complex",
+   "sockets": {},
+   "file": "Exports/Environments/COR/SM_COR_01_BridgeRail.fbx"
+  },
+  "BridgeTruss": {
+   "name": "SM_COR_01_BridgeTruss",
+   "slots": [
+    "Etched",
+    "Titan",
+    "Gunmetal",
+    "Forging",
+    "ColdIron",
+    "Busbar",
+    "Magnet",
+    "RailGrey",
+    "DarkOil",
+    "Signal",
+    "Ceram",
+    "Yard",
+    "Iron"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/COR/SM_COR_01_BridgeTruss.fbx"
+  },
+  "Trestle": {
+   "name": "SM_COR_01_Trestle",
+   "slots": [
+    "Gunmetal",
+    "Forging",
+    "ColdIron",
+    "Titan",
+    "BeltSteel"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/COR/SM_COR_01_Trestle.fbx"
+  },
+  "StopLine": {
+   "name": "SM_COR_01_StopLine",
+   "slots": [
+    "BeltSteel",
+    "Etched",
+    "ColdIron",
+    "Worklight",
+    "Titan",
+    "Stencil"
+   ],
+   "collision": "complex",
+   "sockets": {},
+   "file": "Exports/Environments/COR/SM_COR_01_StopLine.fbx"
+  },
+  "Laminate": {
+   "name": "SM_COR_01_Laminate",
+   "slots": [
+    "SightGlass"
+   ],
+   "collision": "box",
+   "sockets": {},
+   "file": "Exports/Environments/COR/SM_COR_01_Laminate.fbx"
+  },
+  "Belvedere": {
+   "name": "SM_COR_01_Belvedere",
+   "slots": [
+    "Etched",
+    "Gunmetal",
+    "Titan",
+    "Iron",
+    "Ceram",
+    "Cerium",
+    "DarkOil",
+    "Signal",
+    "ColdIron",
+    "Yard",
+    "ForgeRail",
+    "Satin",
+    "TungstenBay",
+    "AisleBay",
+    "Forging",
+    "Rubber"
+   ],
+   "collision": "complex",
+   "sockets": {},
+   "file": "Exports/Environments/COR/SM_COR_01_Belvedere.fbx"
+  }
+ },
+ "instances": [
+  {
+   "key": "Caisson",
+   "label": "Caisson",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "PortRings",
+   "label": "PortRings",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Tread",
+   "label": "Tread_00",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -13.375,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeRail",
+   "label": "BridgeRail_00",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -13.375,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeTruss",
+   "label": "BridgeTruss_00",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -13.375,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Tread",
+   "label": "Tread_01",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -17.625,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeRail",
+   "label": "BridgeRail_01",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -17.625,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeTruss",
+   "label": "BridgeTruss_01",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -17.625,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Tread",
+   "label": "Tread_02",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -21.875,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeRail",
+   "label": "BridgeRail_02",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -21.875,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeTruss",
+   "label": "BridgeTruss_02",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -21.875,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Tread",
+   "label": "Tread_03",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -26.125,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeRail",
+   "label": "BridgeRail_03",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -26.125,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeTruss",
+   "label": "BridgeTruss_03",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -26.125,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Tread",
+   "label": "Tread_04",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -30.375,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeTruss",
+   "label": "BridgeTruss_04",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -30.375,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Tread",
+   "label": "Tread_05",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -34.625,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeRail",
+   "label": "BridgeRail_05",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -34.625,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeTruss",
+   "label": "BridgeTruss_05",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -34.625,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Tread",
+   "label": "Tread_06",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -38.875,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeRail",
+   "label": "BridgeRail_06",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -38.875,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeTruss",
+   "label": "BridgeTruss_06",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -38.875,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Tread",
+   "label": "Tread_07",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -43.125,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeRail",
+   "label": "BridgeRail_07",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -43.125,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeTruss",
+   "label": "BridgeTruss_07",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -43.125,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Trestle",
+   "label": "Crossover_07",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -43.125,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Tread",
+   "label": "Tread_08",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -47.375,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeRail",
+   "label": "BridgeRail_08",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -47.375,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeTruss",
+   "label": "BridgeTruss_08",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -47.375,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Tread",
+   "label": "Tread_09",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -51.625,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeRail",
+   "label": "BridgeRail_09",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -51.625,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeTruss",
+   "label": "BridgeTruss_09",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -51.625,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Trestle",
+   "label": "Crossover_09",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -51.625,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Tread",
+   "label": "Tread_10",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -55.875,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeRail",
+   "label": "BridgeRail_10",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -55.875,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeTruss",
+   "label": "BridgeTruss_10",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -55.875,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Tread",
+   "label": "Tread_11",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -60.125,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeRail",
+   "label": "BridgeRail_11",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -60.125,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeTruss",
+   "label": "BridgeTruss_11",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -60.125,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Trestle",
+   "label": "Crossover_11",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -60.125,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Tread",
+   "label": "Tread_12",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -64.375,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeRail",
+   "label": "BridgeRail_12",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -64.375,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeTruss",
+   "label": "BridgeTruss_12",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -64.375,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Tread",
+   "label": "Tread_13",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -68.625,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeRail",
+   "label": "BridgeRail_13",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -68.625,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeTruss",
+   "label": "BridgeTruss_13",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -68.625,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Trestle",
+   "label": "Crossover_13",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -68.625,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Tread",
+   "label": "Tread_14",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -72.875,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeRail",
+   "label": "BridgeRail_14",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -72.875,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeTruss",
+   "label": "BridgeTruss_14",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -72.875,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Tread",
+   "label": "Tread_15",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -77.125,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeRail",
+   "label": "BridgeRail_15",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -77.125,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeTruss",
+   "label": "BridgeTruss_15",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -77.125,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Trestle",
+   "label": "Crossover_15",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -77.125,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Tread",
+   "label": "Tread_16",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -81.375,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeRail",
+   "label": "BridgeRail_16",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -81.375,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "BridgeTruss",
+   "label": "BridgeTruss_16",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -81.375,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "StopLine",
+   "label": "StopLine",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Belvedere",
+   "label": "Bay_North",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -30.375,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Laminate",
+   "label": "Glass_North",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -30.375,
+    4.585000038146973,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Belvedere",
+   "label": "Bay_South",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -30.375,
+    0.0,
+    3.4100000858306885
+   ],
+   "q": [
+    4.371138828673793e-08,
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Laminate",
+   "label": "Glass_South",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -30.375,
+    -4.585000038146973,
+    3.4100000858306885
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_00",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_00",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_00",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_00",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VerticalSupply",
+   "label": "Access_00",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_01",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9951847195625305,
+    0.0,
+    0.0,
+    0.09801719337701797
+   ],
+   "s": [
+    0.9999999403953552,
+    0.9999999403953552,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_01",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9951847195625305,
+    0.0,
+    0.0,
+    0.09801719337701797
+   ],
+   "s": [
+    0.9999999403953552,
+    0.9999999403953552,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_01",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9951847195625305,
+    0.0,
+    0.0,
+    0.09801719337701797
+   ],
+   "s": [
+    0.9999999403953552,
+    0.9999999403953552,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_01",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9951847195625305,
+    0.0,
+    0.0,
+    0.09801719337701797
+   ],
+   "s": [
+    0.9999999403953552,
+    0.9999999403953552,
+    1.0
+   ]
+  },
+  {
+   "key": "Chase",
+   "label": "Chase_01",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9951847195625305,
+    0.0,
+    0.0,
+    0.09801719337701797
+   ],
+   "s": [
+    0.9999999403953552,
+    0.9999999403953552,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_02",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9807853102684021,
+    0.0,
+    0.0,
+    0.19509027898311615
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_02",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9807853102684021,
+    0.0,
+    0.0,
+    0.19509027898311615
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_02",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9807853102684021,
+    0.0,
+    0.0,
+    0.19509027898311615
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_02",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9807853102684021,
+    0.0,
+    0.0,
+    0.19509027898311615
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_03",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9569402933120728,
+    0.0,
+    0.0,
+    0.2902847230434418
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_03",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9569402933120728,
+    0.0,
+    0.0,
+    0.2902847230434418
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_03",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9569402933120728,
+    0.0,
+    0.0,
+    0.2902847230434418
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_03",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9569402933120728,
+    0.0,
+    0.0,
+    0.2902847230434418
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Chase",
+   "label": "Chase_03",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9569402933120728,
+    0.0,
+    0.0,
+    0.2902847230434418
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_04",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9238795042037964,
+    0.0,
+    0.0,
+    0.3826834559440613
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_04",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9238795042037964,
+    0.0,
+    0.0,
+    0.3826834559440613
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_04",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9238795042037964,
+    0.0,
+    0.0,
+    0.3826834559440613
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_04",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9238795042037964,
+    0.0,
+    0.0,
+    0.3826834559440613
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VerticalSupply",
+   "label": "Access_04",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9238795042037964,
+    0.0,
+    0.0,
+    0.3826834559440613
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_05",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8819212317466736,
+    0.0,
+    0.0,
+    0.471396803855896
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_05",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8819212317466736,
+    0.0,
+    0.0,
+    0.471396803855896
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_05",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8819212317466736,
+    0.0,
+    0.0,
+    0.471396803855896
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_05",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8819212317466736,
+    0.0,
+    0.0,
+    0.471396803855896
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Chase",
+   "label": "Chase_05",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8819212317466736,
+    0.0,
+    0.0,
+    0.471396803855896
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_06",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8314696550369263,
+    0.0,
+    0.0,
+    0.5555701851844788
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_06",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8314696550369263,
+    0.0,
+    0.0,
+    0.5555701851844788
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_06",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8314696550369263,
+    0.0,
+    0.0,
+    0.5555701851844788
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_06",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8314696550369263,
+    0.0,
+    0.0,
+    0.5555701851844788
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_07",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7730104923248291,
+    0.0,
+    0.0,
+    0.6343932151794434
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_07",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7730104923248291,
+    0.0,
+    0.0,
+    0.6343932151794434
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_07",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7730104923248291,
+    0.0,
+    0.0,
+    0.6343932151794434
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_07",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7730104923248291,
+    0.0,
+    0.0,
+    0.6343932151794434
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Chase",
+   "label": "Chase_07",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7730104923248291,
+    0.0,
+    0.0,
+    0.6343932151794434
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_08",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_08",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_08",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_08",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VerticalSupply",
+   "label": "Access_08",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_09",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.6343933343887329,
+    0.0,
+    0.0,
+    0.7730104327201843
+   ],
+   "s": [
+    0.9999999403953552,
+    0.9999999403953552,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_09",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.6343933343887329,
+    0.0,
+    0.0,
+    0.7730104327201843
+   ],
+   "s": [
+    0.9999999403953552,
+    0.9999999403953552,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_09",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.6343933343887329,
+    0.0,
+    0.0,
+    0.7730104327201843
+   ],
+   "s": [
+    0.9999999403953552,
+    0.9999999403953552,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_09",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.6343933343887329,
+    0.0,
+    0.0,
+    0.7730104327201843
+   ],
+   "s": [
+    0.9999999403953552,
+    0.9999999403953552,
+    1.0
+   ]
+  },
+  {
+   "key": "Chase",
+   "label": "Chase_09",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.6343933343887329,
+    0.0,
+    0.0,
+    0.7730104327201843
+   ],
+   "s": [
+    0.9999999403953552,
+    0.9999999403953552,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_10",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.5555701851844788,
+    0.0,
+    0.0,
+    0.8314696550369263
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_10",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.5555701851844788,
+    0.0,
+    0.0,
+    0.8314696550369263
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_10",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.5555701851844788,
+    0.0,
+    0.0,
+    0.8314696550369263
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_10",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.5555701851844788,
+    0.0,
+    0.0,
+    0.8314696550369263
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_11",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.47139689326286316,
+    0.0,
+    0.0,
+    0.8819211721420288
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_11",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.47139689326286316,
+    0.0,
+    0.0,
+    0.8819211721420288
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_11",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.47139689326286316,
+    0.0,
+    0.0,
+    0.8819211721420288
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_11",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.47139689326286316,
+    0.0,
+    0.0,
+    0.8819211721420288
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Chase",
+   "label": "Chase_11",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.47139689326286316,
+    0.0,
+    0.0,
+    0.8819211721420288
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_12",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.38268333673477173,
+    0.0,
+    0.0,
+    0.9238795638084412
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_12",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.38268333673477173,
+    0.0,
+    0.0,
+    0.9238795638084412
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_12",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.38268333673477173,
+    0.0,
+    0.0,
+    0.9238795638084412
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_12",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.38268333673477173,
+    0.0,
+    0.0,
+    0.9238795638084412
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VerticalSupply",
+   "label": "Access_12",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.38268333673477173,
+    0.0,
+    0.0,
+    0.9238795638084412
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_13",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.29028478264808655,
+    0.0,
+    0.0,
+    0.9569402933120728
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_13",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.29028478264808655,
+    0.0,
+    0.0,
+    0.9569402933120728
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_13",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.29028478264808655,
+    0.0,
+    0.0,
+    0.9569402933120728
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_13",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.29028478264808655,
+    0.0,
+    0.0,
+    0.9569402933120728
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Chase",
+   "label": "Chase_13",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.29028478264808655,
+    0.0,
+    0.0,
+    0.9569402933120728
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_14",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.19509035348892212,
+    0.0,
+    0.0,
+    0.9807852506637573
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_14",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.19509035348892212,
+    0.0,
+    0.0,
+    0.9807852506637573
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_14",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.19509035348892212,
+    0.0,
+    0.0,
+    0.9807852506637573
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_14",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.19509035348892212,
+    0.0,
+    0.0,
+    0.9807852506637573
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_15",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.0980171337723732,
+    0.0,
+    0.0,
+    0.9951847195625305
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_15",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.0980171337723732,
+    0.0,
+    0.0,
+    0.9951847195625305
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_15",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.0980171337723732,
+    0.0,
+    0.0,
+    0.9951847195625305
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_15",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.0980171337723732,
+    0.0,
+    0.0,
+    0.9951847195625305
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Chase",
+   "label": "Chase_15",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.0980171337723732,
+    0.0,
+    0.0,
+    0.9951847195625305
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_16",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    4.371138828673793e-08,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_16",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    4.371138828673793e-08,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_16",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    4.371138828673793e-08,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VerticalSupply",
+   "label": "Access_16",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    4.371138828673793e-08,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_17",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.0980171337723732,
+    -0.0,
+    -0.0,
+    -0.9951847195625305
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_17",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.0980171337723732,
+    -0.0,
+    -0.0,
+    -0.9951847195625305
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_17",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.0980171337723732,
+    -0.0,
+    -0.0,
+    -0.9951847195625305
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_17",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.0980171337723732,
+    -0.0,
+    -0.0,
+    -0.9951847195625305
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Chase",
+   "label": "Chase_17",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.0980171337723732,
+    -0.0,
+    -0.0,
+    -0.9951847195625305
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_18",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.1950901299715042,
+    -0.0,
+    -0.0,
+    -0.9807853102684021
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_18",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.1950901299715042,
+    -0.0,
+    -0.0,
+    -0.9807853102684021
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_18",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.1950901299715042,
+    -0.0,
+    -0.0,
+    -0.9807853102684021
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_18",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.1950901299715042,
+    -0.0,
+    -0.0,
+    -0.9807853102684021
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_19",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.29028478264808655,
+    -0.0,
+    -0.0,
+    -0.9569402933120728
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_19",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.29028478264808655,
+    -0.0,
+    -0.0,
+    -0.9569402933120728
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_19",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.29028478264808655,
+    -0.0,
+    -0.0,
+    -0.9569402933120728
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_19",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.29028478264808655,
+    -0.0,
+    -0.0,
+    -0.9569402933120728
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Chase",
+   "label": "Chase_19",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.29028478264808655,
+    -0.0,
+    -0.0,
+    -0.9569402933120728
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_20",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.38268333673477173,
+    -0.0,
+    -0.0,
+    -0.9238795638084412
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_20",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.38268333673477173,
+    -0.0,
+    -0.0,
+    -0.9238795638084412
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_20",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.38268333673477173,
+    -0.0,
+    -0.0,
+    -0.9238795638084412
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_20",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.38268333673477173,
+    -0.0,
+    -0.0,
+    -0.9238795638084412
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VerticalSupply",
+   "label": "Access_20",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.38268333673477173,
+    -0.0,
+    -0.0,
+    -0.9238795638084412
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_21",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.47139644622802734,
+    -0.0,
+    -0.0,
+    -0.8819214105606079
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_21",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.47139644622802734,
+    -0.0,
+    -0.0,
+    -0.8819214105606079
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_21",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.47139644622802734,
+    -0.0,
+    -0.0,
+    -0.8819214105606079
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_21",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.47139644622802734,
+    -0.0,
+    -0.0,
+    -0.8819214105606079
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Chase",
+   "label": "Chase_21",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.47139644622802734,
+    -0.0,
+    -0.0,
+    -0.8819214105606079
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_22",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.5555701851844788,
+    -0.0,
+    -0.0,
+    -0.8314696550369263
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_22",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.5555701851844788,
+    -0.0,
+    -0.0,
+    -0.8314696550369263
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_22",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.5555701851844788,
+    -0.0,
+    -0.0,
+    -0.8314696550369263
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_22",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.5555701851844788,
+    -0.0,
+    -0.0,
+    -0.8314696550369263
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_23",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.6343930959701538,
+    -0.0,
+    -0.0,
+    -0.7730106115341187
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_23",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.6343930959701538,
+    -0.0,
+    -0.0,
+    -0.7730106115341187
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_23",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.6343930959701538,
+    -0.0,
+    -0.0,
+    -0.7730106115341187
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_23",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.6343930959701538,
+    -0.0,
+    -0.0,
+    -0.7730106115341187
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Chase",
+   "label": "Chase_23",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.6343930959701538,
+    -0.0,
+    -0.0,
+    -0.7730106115341187
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_24",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    -0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_24",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    -0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_24",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    -0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_24",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    -0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VerticalSupply",
+   "label": "Access_24",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    -0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_25",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7730103731155396,
+    0.0,
+    0.0,
+    -0.6343933939933777
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_25",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7730103731155396,
+    0.0,
+    0.0,
+    -0.6343933939933777
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_25",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7730103731155396,
+    0.0,
+    0.0,
+    -0.6343933939933777
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_25",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7730103731155396,
+    0.0,
+    0.0,
+    -0.6343933939933777
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Chase",
+   "label": "Chase_25",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7730103731155396,
+    0.0,
+    0.0,
+    -0.6343933939933777
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_26",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8314696550369263,
+    0.0,
+    0.0,
+    -0.5555701851844788
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_26",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8314696550369263,
+    0.0,
+    0.0,
+    -0.5555701851844788
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_26",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8314696550369263,
+    0.0,
+    0.0,
+    -0.5555701851844788
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_26",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8314696550369263,
+    0.0,
+    0.0,
+    -0.5555701851844788
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_27",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8819212317466736,
+    0.0,
+    0.0,
+    -0.471396803855896
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_27",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8819212317466736,
+    0.0,
+    0.0,
+    -0.471396803855896
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_27",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8819212317466736,
+    0.0,
+    0.0,
+    -0.471396803855896
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_27",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8819212317466736,
+    0.0,
+    0.0,
+    -0.471396803855896
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Chase",
+   "label": "Chase_27",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8819212317466736,
+    0.0,
+    0.0,
+    -0.471396803855896
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_28",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9238794445991516,
+    0.0,
+    0.0,
+    -0.3826836943626404
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_28",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9238794445991516,
+    0.0,
+    0.0,
+    -0.3826836943626404
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_28",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9238794445991516,
+    0.0,
+    0.0,
+    -0.3826836943626404
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_28",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9238794445991516,
+    0.0,
+    0.0,
+    -0.3826836943626404
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VerticalSupply",
+   "label": "Access_28",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9238794445991516,
+    0.0,
+    0.0,
+    -0.3826836943626404
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_29",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9569402933120728,
+    0.0,
+    0.0,
+    -0.2902847230434418
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_29",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9569402933120728,
+    0.0,
+    0.0,
+    -0.2902847230434418
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_29",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9569402933120728,
+    0.0,
+    0.0,
+    -0.2902847230434418
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_29",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9569402933120728,
+    0.0,
+    0.0,
+    -0.2902847230434418
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Chase",
+   "label": "Chase_29",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9569402933120728,
+    0.0,
+    0.0,
+    -0.2902847230434418
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_30",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9807852506637573,
+    0.0,
+    0.0,
+    -0.19509053230285645
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_30",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9807852506637573,
+    0.0,
+    0.0,
+    -0.19509053230285645
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_30",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9807852506637573,
+    0.0,
+    0.0,
+    -0.19509053230285645
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_30",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9807852506637573,
+    0.0,
+    0.0,
+    -0.19509053230285645
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Inlay",
+   "label": "Inlay_31",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9951847195625305,
+    0.0,
+    0.0,
+    -0.09801705926656723
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "VentBay",
+   "label": "VentBay_31",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9951847195625305,
+    0.0,
+    0.0,
+    -0.09801705926656723
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Galleries",
+   "label": "Galleries_31",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9951847195625305,
+    0.0,
+    0.0,
+    -0.09801705926656723
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoulder",
+   "label": "Hatch_31",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9951847195625305,
+    0.0,
+    0.0,
+    -0.09801705926656723
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Chase",
+   "label": "Chase_31",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9951847195625305,
+    0.0,
+    0.0,
+    -0.09801705926656723
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ ]
+}

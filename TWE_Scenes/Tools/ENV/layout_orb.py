@@ -1,0 +1,93 @@
+"""A continuous airlock, EVA bay and ring habitat at the same origin."""
+from ue_levels import *
+def install_hud(a):
+    c=a.camera_component
+    pp=c.get_editor_property('post_process_settings')
+    visor=load(MAT+'/MI_Visor')
+    if visor is None:raise RuntimeError('Missing visor material')
+    entry=u.WeightedBlendable()
+    entry.set_editor_properties(dict(weight=1.,object=visor))
+    values=u.WeightedBlendables()
+    values.set_editor_property('array',[entry])
+    pp.set_editor_property('weighted_blendables',values)
+    c.set_editor_property('post_process_settings',pp)
+    c.set_editor_property('post_process_blend_weight',1.)
+def layout(s):
+    port=s.asset('ORB-01',folder='20_Environment/Airlock')
+    from promenade import cabin_materials
+    cabin_materials(port.values())
+    if 'ORB-02' in s.data:s.asset('ORB-02',folder='25_Exoskeleton')
+    if 'ORB-08' in s.data:s.asset('ORB-08',folder='27_Tether')
+    if 'ORB-03' in s.data:
+        bodies=s.asset('ORB-03',folder='15_Atmosphere')
+        for k,a in bodies.items():
+            a.static_mesh_component.set_cull_distance(2295000.)
+            if k in ('Terra','Cirrus','Atmos','Jove','Aerosol','Field'):
+                a.static_mesh_component.set_material(0,load(MAT+'/MI_Forward'+k))
+            if k=='Confluence':
+                a.static_mesh_component.set_material(0,load(MAT+'/MI_Foam'))
+                a.static_mesh_component.set_material(1,load(MAT+'/MI_Wisp'))
+        for k,i in [('Cirrus',-6),('Atmos',-5),('Aerosol',-8)]:
+            bodies[k].static_mesh_component.set_editor_property('translucency_sort_priority',i)
+    if 'ORB-02' in s.data and 'SpinKeel' in s.data['ORB-02']['meshes']:
+        from promenade import berth
+        berth(s)
+        if os.getenv("TWE_STUDIES")=="1":
+            from layout_wheel import wheel
+            wheel(s)
+    s.post(-.167,.447,.318,.828)
+    s.sun((-21.11,116.47,0),5.946,(1.,.913,.768),.711)
+    sky=s.sky(.146,(.452,.715,1.))
+    sky.get_component_by_class(u.SkyLightComponent).set_editor_properties(dict(source_type=u.SkyLightSourceType.SLS_SPECIFIED_CUBEMAP,cubemap=load(TEX+'/T_PH_Snowfield')))
+    fill=spawn(u.DirectionalLight,'Earthshine','10_Light',(0,0,10),ROTS(pitch=49,yaw=131,roll=0))
+    c=fill.get_component_by_class(u.DirectionalLightComponent)
+    c.set_mobility(u.ComponentMobility.MOVABLE)
+    c.set_intensity(2.165);c.set_light_color(color((.351,.612,.881)))
+    c.set_cast_shadows(False)
+    for j,x in enumerate((-7.24,-4.66,-2.17,-.46)):
+        s.lamp('Aisle_'+str(j),(x,.033,3.077),(.549,.81,1.),48 if j!=3 else 32,4.71,(x+.34,0,.03),57,.319,False,scatter=0)
+    for i in both():
+        s.lamp('Port_'+str(i),(-1.21,i*1.13,1.96),(1.,.377,.123) if i==1 else (.112,.573,1.),8.88,2.281,soft=.13)
+    s.lamp('Aft',(2.807,2.147,3.448),(1.,.62,.29),59.,5.607,(1.,-.18,1.619),52.,.27)
+    s.lamp('Deck',(4.287,.691,.176),(.461,.667,1.),41.,4.786,(2.,2.312,2.421),45,.21)
+    s.lamp('Backscatter',(2.579,-1.912,2.151),(.27,.58,1.),17.8,3.379,soft=.31)
+    s.lamp('WorkLight',(9.64,-5.31,2.713),(.95,.617,.323),211.,7.568,(12.41,-8.274,.212),35.,.39)
+    s.lamp('Beacon',(5.571,1.913,1.956),(1.,.316,.091),20.,2.791,soft=.163)
+    s.start((-3.207,.561,1.72),(4.478,-.179,1.72),(4.2,-1.05,1.762),(9.1,-1.18,1.56))
+    s.lamp('Eyelet',(1.662,-1.491,2.268),(.735,.866,1.),1.721,1.167,(1.242,-1.727,1.73),37.,.065)
+    s.lamp('Tester',(2.076,-.971,1.756),(.527,.71,1.),1.12,1.47,(2.317,-1.416,1.216),28.,.057)
+    s.lamp('ReadingLamp',(-1.484,1.003,2.531),(.964,.821,.621),1.173,.918,(-1.055,1.274,2.263),22.,.061)
+    s.camera('Leaflet',(-1.576,1.002,2.271),(-1.053,1.274,2.261),34.5,-1.72)
+    s.camera('Keepsake',(-1.549,.796,2.169),(-1.068,1.279,2.251),37.,1.2)
+    s.camera('Notes',(-1.443,1.068,2.262),(-1.052,1.274,2.271),31.,-3.2)
+    s.camera('Buckle',(1.878,-1.261,1.529),(1.284,-1.763,1.735),49.,8.)
+    s.camera('Anchor',(1.81,1.42,1.957),(1.241,1.724,1.733),54.,-7.)
+    s.camera('Seam',(1.771,.867,1.95),(1.268,1.734,1.731),52.,-5.)
+    s.camera('Lock',(-5.32,.31,1.437),(1.,-.02,1.784),87,2.831)
+    s.camera('Threshold',(-1.53,.626,1.621),(10,-.313,1.047),83,-4.133)
+    s.camera('EVA',(4.2,-1.05,1.762),(55.,-1.05,-2.666),82,-5.)
+    s.camera('Orbit',(9.1,-1.18,1.56),(59.78,-2.031,.337),83,-4.34)
+    s.camera('Hemisphere',(7.821,1.07,2.674),(42.47,-.21,-4.431),106,-11.773)
+    s.camera('Earth',(5.2,-.9,1.84),(51.8,12.84,-13.762),58,-11.776)
+    s.camera('Solar',(9.2,2.3,.48),(36.47,-5.59,5.197),51,-7.)
+    s.camera('Transit',(10.72,-.091,2.116),(44.4,-5.69,4.111),72,1.7)
+    s.camera('Eclipse',(12.364,-.772,3.061),(68.4,-.59,5.177),91,-4.27)
+    s.camera('Rift',(10.62,.71,2.831),(51.,-3.17,3.671),98,5.76)
+    s.camera('Chasm',(11.49,-3.141,2.713),(52.,-11.289,6.33),67,12.68)
+    s.camera('Giant',(13.1,.762,3.781),(48.41,-8.947,12.62),49,-7.62)
+    s.camera('Nadir',(16.849,2.13,3.574),(55.,6.13,-4.632),92,-3.7)
+    s.camera('Cross',(8.51,-.247,3.729),(53.4,-1.366,2.67),87,-8.43)
+    s.camera('Bow',(10.816,-.437,4.923),(45.,.736,4.481),88,-7.74)
+    s.camera('Meter',(1.616,-.735,1.595),(2.308,-1.451,1.226),57,2.)
+    s.camera('Tether',(2.816,-.411,1.712),(3.581,1.883,1.161),80,-6.)
+    s.camera('Blue',(12.817,-2.596,2.641),(61.5,-3.172,.657),85,-9.21)
+    s.camera('Glass',(7.83,.361,1.609),(51.,-2.597,3.127),82,-2.)
+    s.camera('Gantry',(4.38,-1.392,1.21),(39.44,-.541,-.295),96,-7.88)
+    s.camera('Crescent',(3.473,-1.75,1.539),(38.5,-1.16,.731),103,-14.477)
+    s.camera('Drift',(2.121,-.688,1.64),(81.58,-1.041,-.075),101,-7.7)
+    s.camera('Wings',(-2.424,-12.88,2.61),(10.92,-2.688,2.61),89,6.)
+    s.camera('Coupler',(-1.461,1.181,1.75),(1.017,.522,1.341),101,-4.57)
+    s.camera('Return',(5.3,-1.811,2.003),(.31,.322,1.728),92,-3.772)
+    camera=s.camera('HUD',(7.83,.361,1.609),(51.,-2.597,3.127),82,-2.)
+    install_hud(camera)
+def both(): return (-1,1)

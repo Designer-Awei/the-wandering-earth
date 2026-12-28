@@ -1,0 +1,369 @@
+{
+ "code": "ICE-09",
+ "source": "Blender/Environments/ICE/ICE_09_Slush.blend",
+ "meshes": {
+  "Contact": {
+   "name": "SM_ICE_09_Contact",
+   "slots": [
+    "WheelMist"
+   ],
+   "collision": "none",
+   "sockets": {
+    "Touch": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "file": "Exports/Environments/ICE/SM_ICE_09_Contact.fbx"
+  },
+  "Stamp": {
+   "name": "SM_ICE_09_Stamp",
+   "slots": [
+    "Groove"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ICE/SM_ICE_09_Stamp.fbx"
+  }
+ },
+ "instances": [
+  {
+   "key": "Contact",
+   "label": "Mist_01_R",
+   "parent": null,
+   "movable": true,
+   "p": [
+    8.449999809265137,
+    -2.4600000381469727,
+    -0.004000000189989805
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "shade": false,
+   "sample": true,
+   "zone": "Steer",
+   "steer": "Steer_01_R"
+  },
+  {
+   "key": "Contact",
+   "label": "Mist_01_L",
+   "parent": null,
+   "movable": true,
+   "p": [
+    8.449999809265137,
+    2.4600000381469727,
+    -0.004000000189989805
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "shade": false,
+   "sample": true,
+   "zone": "Steer",
+   "steer": "Steer_01_L"
+  },
+  {
+   "key": "Contact",
+   "label": "Mist_02_R",
+   "parent": null,
+   "movable": true,
+   "p": [
+    5.099999904632568,
+    -2.4600000381469727,
+    -0.004000000189989805
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "shade": false,
+   "sample": true,
+   "zone": "Steer",
+   "steer": "Steer_02_R"
+  },
+  {
+   "key": "Contact",
+   "label": "Mist_02_L",
+   "parent": null,
+   "movable": true,
+   "p": [
+    5.099999904632568,
+    2.4600000381469727,
+    -0.004000000189989805
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "shade": false,
+   "sample": true,
+   "zone": "Steer",
+   "steer": "Steer_02_L"
+  },
+  {
+   "key": "Contact",
+   "label": "Mist_03_R",
+   "parent": null,
+   "movable": true,
+   "p": [
+    1.75,
+    -2.4600000381469727,
+    -0.004000000189989805
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "shade": false,
+   "sample": true,
+   "zone": "Steer",
+   "steer": "Steer_03_R"
+  },
+  {
+   "key": "Contact",
+   "label": "Mist_03_L",
+   "parent": null,
+   "movable": true,
+   "p": [
+    1.75,
+    2.4600000381469727,
+    -0.004000000189989805
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "shade": false,
+   "sample": true,
+   "zone": "Steer",
+   "steer": "Steer_03_L"
+  },
+  {
+   "key": "Contact",
+   "label": "Mist_04_R",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -1.75,
+    -2.4600000381469727,
+    -0.004000000189989805
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "shade": false,
+   "sample": true,
+   "zone": "Steer",
+   "steer": "Steer_04_R"
+  },
+  {
+   "key": "Contact",
+   "label": "Mist_04_L",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -1.75,
+    2.4600000381469727,
+    -0.004000000189989805
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "shade": false,
+   "sample": true,
+   "zone": "Steer",
+   "steer": "Steer_04_L"
+  },
+  {
+   "key": "Contact",
+   "label": "Mist_05_R",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -5.099999904632568,
+    -2.4600000381469727,
+    -0.004000000189989805
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "shade": false,
+   "sample": true,
+   "zone": "Steer",
+   "steer": "Steer_05_R"
+  },
+  {
+   "key": "Contact",
+   "label": "Mist_05_L",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -5.099999904632568,
+    2.4600000381469727,
+    -0.004000000189989805
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "shade": false,
+   "sample": true,
+   "zone": "Steer",
+   "steer": "Steer_05_L"
+  },
+  {
+   "key": "Contact",
+   "label": "Mist_06_R",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -8.449999809265137,
+    -2.4600000381469727,
+    -0.004000000189989805
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "shade": false,
+   "sample": true,
+   "zone": "Steer",
+   "steer": "Steer_06_R"
+  },
+  {
+   "key": "Contact",
+   "label": "Mist_06_L",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -8.449999809265137,
+    2.4600000381469727,
+    -0.004000000189989805
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "shade": false,
+   "sample": true,
+   "zone": "Steer",
+   "steer": "Steer_06_L"
+  },
+  {
+   "key": "Stamp",
+   "label": "Stamp",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.3799999952316284,
+    2.4600000381469727,
+    -0.004000000189989805
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Rut",
+   "shade": false
+  }
+ ]
+}

@@ -1,0 +1,1274 @@
+{
+ "code": "ORB-03",
+ "source": "Blender/Environments/ORB/ORB_03_Pair.blend",
+ "meshes": {
+  "Terra": {
+   "name": "SM_ORB_03_Terra",
+   "slots": [
+    "Terra"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_03_Terra.fbx"
+  },
+  "Cirrus": {
+   "name": "SM_ORB_03_Cirrus",
+   "slots": [
+    "Cirrus"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_03_Cirrus.fbx"
+  },
+  "Atmos": {
+   "name": "SM_ORB_03_Atmos",
+   "slots": [
+    "Atmos"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_03_Atmos.fbx"
+  },
+  "Jove": {
+   "name": "SM_ORB_03_Jove",
+   "slots": [
+    "Jove"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_03_Jove.fbx"
+  },
+  "Aerosol": {
+   "name": "SM_ORB_03_Aerosol",
+   "slots": [
+    "Aerosol"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_03_Aerosol.fbx"
+  },
+  "Field": {
+   "name": "SM_ORB_03_Field",
+   "slots": [
+    "Field"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_03_Field.fbx"
+  },
+  "Exhaust": {
+   "name": "SM_ORB_03_Exhaust",
+   "slots": [
+    "IonJet"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_03_Exhaust.fbx"
+  },
+  "DriveHalo": {
+   "name": "SM_ORB_03_DriveHalo",
+   "slots": [
+    "CoreGlow"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_03_DriveHalo.fbx"
+  },
+  "Gyre": {
+   "name": "SM_ORB_03_Gyre",
+   "slots": [
+    "Tidal",
+    "TidalSub",
+    "Tail"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_03_Gyre.fbx"
+  },
+  "Aureole": {
+   "name": "SM_ORB_03_Aureole",
+   "slots": [
+    "Fluorescence",
+    "JovianGlow"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_03_Aureole.fbx"
+  },
+  "Confluence": {
+   "name": "SM_ORB_03_Confluence",
+   "slots": [
+    "Transfer",
+    "TransferThin"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_03_Confluence.fbx"
+  },
+  "Torrent": {
+   "name": "SM_ORB_03_Torrent",
+   "slots": [
+    "Roche",
+    "RocheSub",
+    "Ejecta",
+    "EmberMoon"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_03_Torrent.fbx"
+  },
+  "Fountain": {
+   "name": "SM_ORB_03_Fountain",
+   "slots": [
+    "Capture",
+    "Rarefied",
+    "Strike",
+    "Ejecta",
+    "VenusLight",
+    "PlasmaBurst"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_03_Fountain.fbx"
+  },
+  "Shard0": {
+   "name": "SM_ORB_03_Shard0",
+   "slots": [
+    "Basalt"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_03_Shard0.fbx"
+  },
+  "Shard1": {
+   "name": "SM_ORB_03_Shard1",
+   "slots": [
+    "Chondrite"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_03_Shard1.fbx"
+  },
+  "Shard2": {
+   "name": "SM_ORB_03_Shard2",
+   "slots": [
+    "MagmaRock"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_03_Shard2.fbx"
+  },
+  "Shard3": {
+   "name": "SM_ORB_03_Shard3",
+   "slots": [
+    "Silicate"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_03_Shard3.fbx"
+  },
+  "Shard4": {
+   "name": "SM_ORB_03_Shard4",
+   "slots": [
+    "MagmaRock"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_03_Shard4.fbx"
+  },
+  "Shard5": {
+   "name": "SM_ORB_03_Shard5",
+   "slots": [
+    "Basalt"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_03_Shard5.fbx"
+  },
+  "FragmentBand0": {
+   "name": "SM_ORB_03_FragmentBand0",
+   "slots": [
+    "Basalt",
+    "Silicate",
+    "MagmaRock",
+    "Chondrite",
+    "Quartzite"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_03_FragmentBand0.fbx"
+  },
+  "FragmentBand1": {
+   "name": "SM_ORB_03_FragmentBand1",
+   "slots": [
+    "MagmaRock",
+    "Basalt",
+    "Chondrite",
+    "Quartzite",
+    "Silicate"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_03_FragmentBand1.fbx"
+  },
+  "FragmentBand2": {
+   "name": "SM_ORB_03_FragmentBand2",
+   "slots": [
+    "MagmaRock",
+    "Chondrite",
+    "Basalt",
+    "Quartzite",
+    "Silicate"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_03_FragmentBand2.fbx"
+  },
+  "FragmentBand3": {
+   "name": "SM_ORB_03_FragmentBand3",
+   "slots": [
+    "Basalt",
+    "MagmaRock",
+    "Silicate",
+    "Chondrite",
+    "Quartzite"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_03_FragmentBand3.fbx"
+  },
+  "Crystals": {
+   "name": "SM_ORB_03_Crystals",
+   "slots": [
+    "MagmaRock",
+    "EjectaAsh",
+    "Basalt",
+    "EjectaSnow",
+    "EjectaDust"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_03_Crystals.fbx"
+  },
+  "Dust0": {
+   "name": "SM_ORB_03_Dust0",
+   "slots": [
+    "BeltHaze"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_03_Dust0.fbx"
+  },
+  "Dust1": {
+   "name": "SM_ORB_03_Dust1",
+   "slots": [
+    "Granules"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_03_Dust1.fbx"
+  },
+  "Dust2": {
+   "name": "SM_ORB_03_Dust2",
+   "slots": [
+    "LunarHaze"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_03_Dust2.fbx"
+  },
+  "LunarBody": {
+   "name": "SM_ORB_03_LunarBody",
+   "slots": [
+    "LavaRock"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_03_LunarBody.fbx"
+  },
+  "EjectaCone": {
+   "name": "SM_ORB_03_EjectaCone",
+   "slots": [
+    "DebrisVeil"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_03_EjectaCone.fbx"
+  },
+  "GlassDust": {
+   "name": "SM_ORB_03_GlassDust",
+   "slots": [
+    "EjectaAsh",
+    "MagmaRock",
+    "EjectaDust",
+    "Basalt"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_03_GlassDust.fbx"
+  }
+ },
+ "instances": [
+  {
+   "key": "Terra",
+   "label": "Terra",
+   "parent": null,
+   "movable": true,
+   "p": [
+    4550.0,
+    1480.0,
+    -7680.0
+   ],
+   "q": [
+    0.7648565173149109,
+    -0.10913005471229553,
+    -0.25659966468811035,
+    -0.5807251930236816
+   ],
+   "s": [
+    74.0999984741211,
+    74.0999984741211,
+    74.0999984741211
+   ],
+   "shade": false
+  },
+  {
+   "key": "Cirrus",
+   "label": "Cirrus",
+   "parent": null,
+   "movable": true,
+   "p": [
+    4550.0,
+    1480.0,
+    -7680.0
+   ],
+   "q": [
+    0.7648565173149109,
+    -0.10913004726171494,
+    -0.25659966468811035,
+    -0.5807251930236816
+   ],
+   "s": [
+    74.19633483886719,
+    74.19632720947266,
+    74.19632720947266
+   ],
+   "shade": false
+  },
+  {
+   "key": "Atmos",
+   "label": "Atmos",
+   "parent": null,
+   "movable": true,
+   "p": [
+    4550.0,
+    1480.0,
+    -7680.0
+   ],
+   "q": [
+    0.7648565173149109,
+    -0.10913003236055374,
+    -0.25659966468811035,
+    -0.5807251930236816
+   ],
+   "s": [
+    74.53719329833984,
+    74.53719329833984,
+    74.53719329833984
+   ],
+   "shade": false
+  },
+  {
+   "key": "Jove",
+   "label": "Jove",
+   "parent": null,
+   "movable": true,
+   "p": [
+    8150.0,
+    -6040.0,
+    4960.0
+   ],
+   "q": [
+    0.6864392161369324,
+    -0.001514528295956552,
+    0.37586838006973267,
+    -0.6225125193595886
+   ],
+   "s": [
+    55.70000076293945,
+    55.70000076293945,
+    55.70000076293945
+   ],
+   "shade": false
+  },
+  {
+   "key": "Aerosol",
+   "label": "Aerosol",
+   "parent": null,
+   "movable": true,
+   "p": [
+    8150.0,
+    -6040.0,
+    4960.0
+   ],
+   "q": [
+    0.6864392161369324,
+    -0.001514528295956552,
+    0.37586838006973267,
+    -0.6225124597549438
+   ],
+   "s": [
+    56.145599365234375,
+    56.145599365234375,
+    56.145599365234375
+   ],
+   "shade": false
+  },
+  {
+   "key": "Field",
+   "label": "Field",
+   "parent": null,
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9520126581192017,
+    0.13379475474357605,
+    0.27388909459114075,
+    0.027488986030220985
+   ],
+   "s": [
+    197.5,
+    197.50001525878906,
+    197.5
+   ],
+   "shade": false
+  },
+  {
+   "key": "Exhaust",
+   "label": "Exhaust",
+   "parent": null,
+   "movable": true,
+   "p": [
+    0.0,
+    360.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "shade": false,
+   "zone": "Drive"
+  },
+  {
+   "key": "DriveHalo",
+   "label": "DriveHalo",
+   "parent": null,
+   "movable": true,
+   "p": [
+    0.0,
+    360.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "shade": false,
+   "zone": "Drive"
+  },
+  {
+   "key": "Gyre",
+   "label": "Gyre",
+   "parent": null,
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel",
+   "shade": false
+  },
+  {
+   "key": "Aureole",
+   "label": "Aureole",
+   "parent": null,
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel",
+   "shade": false
+  },
+  {
+   "key": "Confluence",
+   "label": "Confluence",
+   "parent": null,
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "shade": false
+  },
+  {
+   "key": "Torrent",
+   "label": "Torrent",
+   "parent": null,
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Close",
+   "shade": false
+  },
+  {
+   "key": "Fountain",
+   "label": "Fountain",
+   "parent": null,
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Close",
+   "shade": false
+  },
+  {
+   "key": "Shard0",
+   "label": "Wreck_00",
+   "parent": null,
+   "movable": true,
+   "p": [
+    109.0,
+    17.99138069152832,
+    4.926915645599365
+   ],
+   "q": [
+    0.7424854636192322,
+    -0.009607985615730286,
+    0.6108778715133667,
+    0.2746838629245758
+   ],
+   "s": [
+    1.1007883548736572,
+    1.1007883548736572,
+    1.1007883548736572
+   ],
+   "sample": true,
+   "zone": "Ejecta",
+   "shade": false
+  },
+  {
+   "key": "Shard1",
+   "label": "Wreck_01",
+   "parent": null,
+   "movable": true,
+   "p": [
+    121.0,
+    8.934879302978516,
+    -0.14781968295574188
+   ],
+   "q": [
+    0.658027708530426,
+    -0.24499401450157166,
+    0.6679380536079407,
+    0.24665014445781708
+   ],
+   "s": [
+    1.471627116203308,
+    1.4716272354125977,
+    1.4716269969940186
+   ],
+   "sample": true,
+   "zone": "Ejecta",
+   "shade": false
+  },
+  {
+   "key": "Shard2",
+   "label": "Wreck_02",
+   "parent": null,
+   "movable": true,
+   "p": [
+    38.0,
+    0.28885242342948914,
+    -4.085198879241943
+   ],
+   "q": [
+    0.5356719493865967,
+    -0.6449248194694519,
+    0.4921627342700958,
+    0.23431482911109924
+   ],
+   "s": [
+    0.9903512597084045,
+    0.9903512001037598,
+    0.9903512001037598
+   ],
+   "sample": true,
+   "zone": "Ejecta",
+   "shade": false
+  },
+  {
+   "key": "Shard3",
+   "label": "Wreck_03",
+   "parent": null,
+   "movable": true,
+   "p": [
+    86.0,
+    -5.883468151092529,
+    1.2607431411743164
+   ],
+   "q": [
+    0.6301731467247009,
+    -0.16441677510738373,
+    0.7548128366470337,
+    -0.07814444601535797
+   ],
+   "s": [
+    1.1206605434417725,
+    1.1206605434417725,
+    1.1206605434417725
+   ],
+   "sample": true,
+   "zone": "Ejecta",
+   "shade": false
+  },
+  {
+   "key": "Shard4",
+   "label": "Wreck_04",
+   "parent": null,
+   "movable": true,
+   "p": [
+    29.0,
+    -2.6137888431549072,
+    2.497663974761963
+   ],
+   "q": [
+    0.3079005181789398,
+    -0.5701061487197876,
+    -0.2939945459365845,
+    -0.7026688456535339
+   ],
+   "s": [
+    0.8502686023712158,
+    0.8502686619758606,
+    0.8502686023712158
+   ],
+   "sample": true,
+   "zone": "Ejecta",
+   "shade": false
+  },
+  {
+   "key": "Shard5",
+   "label": "Wreck_05",
+   "parent": null,
+   "movable": true,
+   "p": [
+    32.0,
+    -10.528996467590332,
+    -4.104744911193848
+   ],
+   "q": [
+    0.8553608655929565,
+    -0.2926993668079376,
+    -0.332645446062088,
+    0.2683875262737274
+   ],
+   "s": [
+    1.0424749851226807,
+    1.0424749851226807,
+    1.0424749851226807
+   ],
+   "sample": true,
+   "zone": "Ejecta",
+   "shade": false
+  },
+  {
+   "key": "Shard0",
+   "label": "Wreck_06",
+   "parent": null,
+   "movable": true,
+   "p": [
+    36.0,
+    -14.112504959106445,
+    3.36442494392395
+   ],
+   "q": [
+    0.4406094253063202,
+    -0.5596532821655273,
+    -0.42669758200645447,
+    -0.5572976469993591
+   ],
+   "s": [
+    0.8248583078384399,
+    0.8248583078384399,
+    0.8248583078384399
+   ],
+   "sample": true,
+   "zone": "Ejecta",
+   "shade": false
+  },
+  {
+   "key": "Shard1",
+   "label": "Wreck_07",
+   "parent": null,
+   "movable": true,
+   "p": [
+    63.0,
+    -31.81177520751953,
+    -1.5007973909378052
+   ],
+   "q": [
+    0.0485566109418869,
+    0.6714466214179993,
+    0.009738516993820667,
+    0.739396333694458
+   ],
+   "s": [
+    2.1207847595214844,
+    2.1207849979400635,
+    2.1207849979400635
+   ],
+   "sample": true,
+   "zone": "Ejecta",
+   "shade": false
+  },
+  {
+   "key": "Shard2",
+   "label": "Wreck_08",
+   "parent": null,
+   "movable": true,
+   "p": [
+    113.0,
+    -33.62199020385742,
+    -30.232179641723633
+   ],
+   "q": [
+    0.38276538252830505,
+    -0.5162979960441589,
+    -0.4057365655899048,
+    0.6498498916625977
+   ],
+   "s": [
+    2.5768678188323975,
+    2.5768678188323975,
+    2.5768678188323975
+   ],
+   "sample": true,
+   "zone": "Ejecta",
+   "shade": false
+  },
+  {
+   "key": "Shard3",
+   "label": "Wreck_09",
+   "parent": null,
+   "movable": true,
+   "p": [
+    191.0,
+    79.43767547607422,
+    -34.53361129760742
+   ],
+   "q": [
+    0.13760484755039215,
+    0.42377156019210815,
+    -0.7629526257514954,
+    0.4683864116668701
+   ],
+   "s": [
+    2.0740907192230225,
+    2.0740907192230225,
+    2.0740907192230225
+   ],
+   "sample": true,
+   "zone": "Ejecta",
+   "shade": false
+  },
+  {
+   "key": "Shard4",
+   "label": "Wreck_10",
+   "parent": null,
+   "movable": true,
+   "p": [
+    75.0,
+    35.183528900146484,
+    -7.696396827697754
+   ],
+   "q": [
+    0.6660845279693604,
+    -0.010440072044730186,
+    -0.7253350615501404,
+    0.1735266000032425
+   ],
+   "s": [
+    0.8958768844604492,
+    0.8958768844604492,
+    0.8958768248558044
+   ],
+   "sample": true,
+   "zone": "Ejecta",
+   "shade": false
+  },
+  {
+   "key": "Shard5",
+   "label": "Wreck_11",
+   "parent": null,
+   "movable": true,
+   "p": [
+    83.0,
+    -12.618290901184082,
+    -15.66583251953125
+   ],
+   "q": [
+    0.21047523617744446,
+    0.24313975870609283,
+    0.030793672427535057,
+    -0.9463799595832825
+   ],
+   "s": [
+    1.5322209596633911,
+    1.5322208404541016,
+    1.5322209596633911
+   ],
+   "sample": true,
+   "zone": "Ejecta",
+   "shade": false
+  },
+  {
+   "key": "Shard0",
+   "label": "Wreck_12",
+   "parent": null,
+   "movable": true,
+   "p": [
+    65.0,
+    6.35258150100708,
+    -10.481760025024414
+   ],
+   "q": [
+    0.2522260546684265,
+    0.7753579020500183,
+    -0.5710464119911194,
+    -0.09543675929307938
+   ],
+   "s": [
+    0.8470109105110168,
+    0.8470109105110168,
+    0.8470109105110168
+   ],
+   "sample": true,
+   "zone": "Ejecta",
+   "shade": false
+  },
+  {
+   "key": "Shard1",
+   "label": "Wreck_13",
+   "parent": null,
+   "movable": true,
+   "p": [
+    67.0,
+    -4.656388282775879,
+    -17.884349822998047
+   ],
+   "q": [
+    0.6690853238105774,
+    0.028531759977340698,
+    -0.6306341886520386,
+    -0.3921879529953003
+   ],
+   "s": [
+    1.0913408994674683,
+    1.0913408994674683,
+    1.0913408994674683
+   ],
+   "sample": true,
+   "zone": "Ejecta",
+   "shade": false
+  },
+  {
+   "key": "Shard2",
+   "label": "Wreck_14",
+   "parent": null,
+   "movable": true,
+   "p": [
+    47.0,
+    -22.456647872924805,
+    5.6843390464782715
+   ],
+   "q": [
+    0.17467311024665833,
+    -0.12333416938781738,
+    0.4106207489967346,
+    -0.8863794803619385
+   ],
+   "s": [
+    0.7145296931266785,
+    0.7145296931266785,
+    0.7145296931266785
+   ],
+   "sample": true,
+   "zone": "Ejecta",
+   "shade": false
+  },
+  {
+   "key": "FragmentBand0",
+   "label": "FragmentBand0",
+   "parent": null,
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Ejecta",
+   "shade": false
+  },
+  {
+   "key": "FragmentBand1",
+   "label": "FragmentBand1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Ejecta",
+   "shade": false
+  },
+  {
+   "key": "FragmentBand2",
+   "label": "FragmentBand2",
+   "parent": null,
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Ejecta",
+   "shade": false
+  },
+  {
+   "key": "FragmentBand3",
+   "label": "FragmentBand3",
+   "parent": null,
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Ejecta",
+   "shade": false
+  },
+  {
+   "key": "Crystals",
+   "label": "Crystals",
+   "parent": null,
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Ejecta",
+   "shade": false
+  },
+  {
+   "key": "Dust0",
+   "label": "Dust0",
+   "parent": null,
+   "movable": true,
+   "p": [
+    518.0,
+    -86.0,
+    -33.0
+   ],
+   "q": [
+    0.9850727915763855,
+    -0.17213833332061768,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Ejecta",
+   "shade": false
+  },
+  {
+   "key": "Dust1",
+   "label": "Dust1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    878.0,
+    -236.0,
+    21.0
+   ],
+   "q": [
+    0.9820042252540588,
+    -0.18885889649391174,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Ejecta",
+   "shade": false
+  },
+  {
+   "key": "Dust2",
+   "label": "Dust2",
+   "parent": null,
+   "movable": true,
+   "p": [
+    686.0,
+    -174.0,
+    142.0
+   ],
+   "q": [
+    0.9553364515304565,
+    -0.29552021622657776,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Ejecta",
+   "shade": false
+  },
+  {
+   "key": "LunarBody",
+   "label": "LunarBody",
+   "parent": null,
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "shade": false,
+   "sample": true,
+   "zone": "Mare"
+  },
+  {
+   "key": "EjectaCone",
+   "label": "EjectaCone",
+   "parent": null,
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "shade": false,
+   "sample": true,
+   "zone": "Ejecta"
+  },
+  {
+   "key": "GlassDust",
+   "label": "GlassDust",
+   "parent": null,
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Ejecta",
+   "shade": false
+  }
+ ]
+}

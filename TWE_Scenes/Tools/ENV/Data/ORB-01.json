@@ -1,0 +1,1069 @@
+{
+ "code": "ORB-01",
+ "source": "Blender/Environments/ORB/ORB_01_Port.blend",
+ "meshes": {
+  "Collar": {
+   "name": "SM_ORB_01_Collar",
+   "slots": [
+    "Graphite",
+    "Alloy",
+    "White",
+    "Steel",
+    "Seal",
+    "Nickel",
+    "Jet",
+    "Ochre",
+    "IcePaint",
+    "Rescue",
+    "Lead",
+    "Storm",
+    "Rubber",
+    "Orange",
+    "Cold",
+    "Honey",
+    "Warm",
+    "Lamp",
+    "Green",
+    "Tar",
+    "Invar",
+    "Navy"
+   ],
+   "collision": "complex",
+   "sockets": {
+    "Port_01": [
+     -1.194,
+     1.416,
+     1.684
+    ],
+    "Port_02": [
+     -1.194,
+     -1.416,
+     1.684
+    ],
+    "Tether_01": [
+     1.188,
+     1.826,
+     1.761
+    ],
+    "Tether_02": [
+     1.188,
+     -1.826,
+     1.761
+    ],
+    "Egress": [
+     1.2,
+     0,
+     1.77
+    ]
+   },
+   "file": "Exports/Environments/ORB/SM_ORB_01_Collar.fbx"
+  },
+  "Leaf": {
+   "name": "SM_ORB_01_Leaf",
+   "slots": [
+    "Storm",
+    "Rubber",
+    "Nickel",
+    "White",
+    "Graphite",
+    "Orange"
+   ],
+   "collision": "box",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_01_Leaf.fbx"
+  },
+  "Tunnel": {
+   "name": "SM_ORB_01_Tunnel",
+   "slots": [
+    "Jet",
+    "Storm",
+    "Graphite",
+    "Lead",
+    "Ochre",
+    "Steel",
+    "Burnish",
+    "White",
+    "Float",
+    "IcePaint",
+    "Day",
+    "Alloy",
+    "Warm",
+    "Panel",
+    "Paint",
+    "Tungsten",
+    "Invar",
+    "Comms",
+    "Green",
+    "Binder",
+    "Honey",
+    "Velcro",
+    "Rubber"
+   ],
+   "collision": "complex",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_01_Tunnel.fbx"
+  },
+  "ClipBoard": {
+   "name": "SM_ORB_01_ClipBoard",
+   "slots": [
+    "Graphite",
+    "Nickel",
+    "Lead",
+    "Alloy",
+    "Steel"
+   ],
+   "collision": "none",
+   "sockets": {
+    "PhotoGuide": [
+     0.008,
+     0.0,
+     0.0
+    ]
+   },
+   "file": "Exports/Environments/ORB/SM_ORB_01_ClipBoard.fbx"
+  },
+  "Memo": {
+   "name": "SM_ORB_01_Memo",
+   "slots": [
+    "Note",
+    "Tape",
+    "Sienna",
+    "Ink"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_01_Memo.fbx"
+  },
+  "Interlock": {
+   "name": "SM_ORB_01_Interlock",
+   "slots": [
+    "Lead",
+    "Enamel",
+    "Invar",
+    "Tungsten",
+    "FrostWhite",
+    "Seal",
+    "Baffle",
+    "Titanium",
+    "Graphite",
+    "Heatpipe",
+    "Binder",
+    "FlightRed",
+    "AisleLamp",
+    "Smoke",
+    "Brine",
+    "SmokedLens",
+    "Alloy",
+    "Velcro",
+    "Paint",
+    "Lamp",
+    "Honey"
+   ],
+   "collision": "complex",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_01_Interlock.fbx"
+  },
+  "Louver": {
+   "name": "SM_ORB_01_Louver",
+   "slots": [
+    "Tungsten",
+    "Invar",
+    "Titanium",
+    "Graphite",
+    "Jet"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_01_Louver.fbx"
+  },
+  "Kit0": {
+   "name": "SM_ORB_01_Kit0",
+   "slots": [
+    "Tungsten",
+    "Flax",
+    "Beta",
+    "Strap",
+    "Invar",
+    "Velcro",
+    "Titanium",
+    "Baffle",
+    "Binder",
+    "Paint"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_01_Kit0.fbx"
+  },
+  "Manifold0": {
+   "name": "SM_ORB_01_Manifold0",
+   "slots": [
+    "Tungsten",
+    "Invar",
+    "Enamel",
+    "Graphite",
+    "Titanium",
+    "Baffle",
+    "Binder",
+    "Heatpipe",
+    "FlightRed",
+    "Paint",
+    "Seal",
+    "Velcro",
+    "Honey",
+    "Comms",
+    "Green",
+    "SageBag"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_01_Manifold0.fbx"
+  },
+  "Kit1": {
+   "name": "SM_ORB_01_Kit1",
+   "slots": [
+    "Tungsten",
+    "SageBag",
+    "BowWeave",
+    "Strap",
+    "Invar",
+    "Velcro",
+    "Flax",
+    "Titanium",
+    "Baffle",
+    "Binder",
+    "Paint"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_01_Kit1.fbx"
+  },
+  "Manifold1": {
+   "name": "SM_ORB_01_Manifold1",
+   "slots": [
+    "Tungsten",
+    "Invar",
+    "Enamel",
+    "Graphite",
+    "Titanium",
+    "Baffle",
+    "FlightRed",
+    "Heatpipe",
+    "Paint",
+    "Seal",
+    "Velcro",
+    "Green",
+    "Binder",
+    "Comms",
+    "Honey",
+    "SageBag"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_01_Manifold1.fbx"
+  },
+  "Loom": {
+   "name": "SM_ORB_01_Loom",
+   "slots": [
+    "Baffle",
+    "Titanium",
+    "Enamel",
+    "Tungsten",
+    "Comms",
+    "Binder",
+    "Velcro",
+    "Invar",
+    "Seal",
+    "Paint",
+    "FlightLamp"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_01_Loom.fbx"
+  },
+  "Neck": {
+   "name": "SM_ORB_01_Neck",
+   "slots": [
+    "Tungsten",
+    "Titanium",
+    "Invar",
+    "Heatpipe",
+    "FrostWhite",
+    "Baffle",
+    "Beta",
+    "Strap",
+    "Mylar",
+    "Copper"
+   ],
+   "collision": "complex",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_01_Neck.fbx"
+  },
+  "Shroud": {
+   "name": "SM_ORB_01_Shroud",
+   "slots": [
+    "Mylar",
+    "Strap",
+    "Invar",
+    "Heatpipe",
+    "Beta",
+    "Tungsten",
+    "Stencil",
+    "Flax",
+    "Titanium",
+    "Baffle",
+    "AisleLamp",
+    "Binder"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_01_Shroud.fbx"
+  },
+  "PressureDial": {
+   "name": "SM_ORB_01_PressureDial",
+   "slots": [
+    "Tungsten",
+    "Invar",
+    "Velcro",
+    "Heatpipe",
+    "Titanium",
+    "Baffle",
+    "FlightLamp",
+    "Stencil",
+    "Enamel",
+    "FlightRed",
+    "SmokedLens"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_01_PressureDial.fbx"
+  }
+ },
+ "instances": [
+  {
+   "key": "Collar",
+   "label": "Collar",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Leaf",
+   "label": "Shutter_R",
+   "parent": null,
+   "movable": true,
+   "p": [
+    0.06800000369548798,
+    -2.253000020980835,
+    1.7699999809265137
+   ],
+   "q": [
+    4.371138828673793e-08,
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Leaf",
+   "label": "Shutter_L",
+   "parent": null,
+   "movable": true,
+   "p": [
+    0.06800000369548798,
+    2.253000020980835,
+    1.7699999809265137
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Tunnel",
+   "label": "Tunnel",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "ClipBoard",
+   "label": "ClipBoard",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -1.0549999475479126,
+    1.2740000486373901,
+    2.263000011444092
+   ],
+   "q": [
+    0.231741264462471,
+    -0.05094918981194496,
+    0.019611675292253494,
+    -0.9712443351745605
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Memo",
+   "label": "Memo",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -1.0549999475479126,
+    1.2740000486373901,
+    2.263000011444092
+   ],
+   "q": [
+    0.231741264462471,
+    -0.05094918981194496,
+    0.019611675292253494,
+    -0.9712443351745605
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Interlock",
+   "label": "Interlock",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -8.59000015258789,
+    0.0,
+    1.7699999809265137
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Louver",
+   "label": "Louver_2_0",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -1.8170000314712524,
+    0.0,
+    1.7699999809265137
+   ],
+   "q": [
+    0.6123724579811096,
+    0.3535533845424652,
+    0.6123723983764648,
+    0.3535534143447876
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Louver",
+   "label": "Louver_2_1",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -3.8289999961853027,
+    0.0,
+    1.7699999809265137
+   ],
+   "q": [
+    0.6123724579811096,
+    0.3535533845424652,
+    0.6123723983764648,
+    0.3535534143447876
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Louver",
+   "label": "Louver_2_2",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -5.841000080108643,
+    0.0,
+    1.7699999809265137
+   ],
+   "q": [
+    0.6123724579811096,
+    0.3535533845424652,
+    0.6123723983764648,
+    0.3535534143447876
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Louver",
+   "label": "Louver_2_3",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -7.853000164031982,
+    0.0,
+    1.7699999809265137
+   ],
+   "q": [
+    0.6123724579811096,
+    0.3535533845424652,
+    0.6123723983764648,
+    0.3535534143447876
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Louver",
+   "label": "Louver_4_0",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -1.8170000314712524,
+    0.0,
+    1.7699999809265137
+   ],
+   "q": [
+    0.35355344414711,
+    0.6123723387718201,
+    0.3535534143447876,
+    0.6123724579811096
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Louver",
+   "label": "Louver_4_1",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -3.8289999961853027,
+    0.0,
+    1.7699999809265137
+   ],
+   "q": [
+    0.35355344414711,
+    0.6123723387718201,
+    0.3535534143447876,
+    0.6123724579811096
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Louver",
+   "label": "Louver_4_2",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -5.841000080108643,
+    0.0,
+    1.7699999809265137
+   ],
+   "q": [
+    0.35355344414711,
+    0.6123723387718201,
+    0.3535534143447876,
+    0.6123724579811096
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Louver",
+   "label": "Louver_4_3",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -7.853000164031982,
+    0.0,
+    1.7699999809265137
+   ],
+   "q": [
+    0.35355344414711,
+    0.6123723387718201,
+    0.3535534143447876,
+    0.6123724579811096
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Louver",
+   "label": "Louver_8_0",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -1.8170000314712524,
+    0.0,
+    1.7699999809265137
+   ],
+   "q": [
+    0.35355344414711,
+    -0.6123723387718201,
+    0.3535534143447876,
+    -0.6123724579811096
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Louver",
+   "label": "Louver_8_1",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -3.8289999961853027,
+    0.0,
+    1.7699999809265137
+   ],
+   "q": [
+    0.35355344414711,
+    -0.6123723387718201,
+    0.3535534143447876,
+    -0.6123724579811096
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Louver",
+   "label": "Louver_8_2",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -5.841000080108643,
+    0.0,
+    1.7699999809265137
+   ],
+   "q": [
+    0.35355344414711,
+    -0.6123723387718201,
+    0.3535534143447876,
+    -0.6123724579811096
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Louver",
+   "label": "Louver_8_3",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -7.853000164031982,
+    0.0,
+    1.7699999809265137
+   ],
+   "q": [
+    0.35355344414711,
+    -0.6123723387718201,
+    0.3535534143447876,
+    -0.6123724579811096
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Louver",
+   "label": "Louver_10_0",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -1.8170000314712524,
+    0.0,
+    1.7699999809265137
+   ],
+   "q": [
+    0.6123724579811096,
+    -0.3535533845424652,
+    0.6123723983764648,
+    -0.3535534143447876
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Louver",
+   "label": "Louver_10_1",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -3.8289999961853027,
+    0.0,
+    1.7699999809265137
+   ],
+   "q": [
+    0.6123724579811096,
+    -0.3535533845424652,
+    0.6123723983764648,
+    -0.3535534143447876
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Louver",
+   "label": "Louver_10_2",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -5.841000080108643,
+    0.0,
+    1.7699999809265137
+   ],
+   "q": [
+    0.6123724579811096,
+    -0.3535533845424652,
+    0.6123723983764648,
+    -0.3535534143447876
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Louver",
+   "label": "Louver_10_3",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -7.853000164031982,
+    0.0,
+    1.7699999809265137
+   ],
+   "q": [
+    0.6123724579811096,
+    -0.3535533845424652,
+    0.6123723983764648,
+    -0.3535534143447876
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Manifold1",
+   "label": "Locker_-1_1",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -3.8289999961853027,
+    -1.8760000467300415,
+    1.7710000276565552
+   ],
+   "q": [
+    0.7071067690849304,
+    0.0,
+    0.0,
+    0.7071067690849304
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Kit0",
+   "label": "Locker_-1_2",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -5.841000080108643,
+    -1.8760000467300415,
+    1.7710000276565552
+   ],
+   "q": [
+    0.7071067690849304,
+    0.0,
+    0.0,
+    0.7071067690849304
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Manifold0",
+   "label": "Locker_-1_3",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -7.853000164031982,
+    -1.8760000467300415,
+    1.7710000276565552
+   ],
+   "q": [
+    0.7071067690849304,
+    0.0,
+    0.0,
+    0.7071067690849304
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Kit0",
+   "label": "Locker_1_1",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -3.8289999961853027,
+    1.8760000467300415,
+    1.7710000276565552
+   ],
+   "q": [
+    0.7071067690849304,
+    -0.0,
+    -0.0,
+    -0.7071067690849304
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Manifold1",
+   "label": "Locker_1_2",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -5.841000080108643,
+    1.8760000467300415,
+    1.7710000276565552
+   ],
+   "q": [
+    0.7071067690849304,
+    -0.0,
+    -0.0,
+    -0.7071067690849304
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Kit1",
+   "label": "Locker_1_3",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -7.853000164031982,
+    1.8760000467300415,
+    1.7710000276565552
+   ],
+   "q": [
+    0.7071067690849304,
+    -0.0,
+    -0.0,
+    -0.7071067690849304
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Loom",
+   "label": "Loom",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Neck",
+   "label": "Neck",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shroud",
+   "label": "Shroud",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "PressureDial",
+   "label": "PressureDial",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ ]
+}

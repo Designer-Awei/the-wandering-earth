@@ -1,0 +1,628 @@
+{
+ "code": "ICE-04",
+ "source": "Blender/Environments/ICE/ICE_04_ColdFront.blend",
+ "meshes": {
+  "Sky": {
+   "name": "SM_ICE_04_Sky",
+   "slots": [
+    "Ceiling"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ICE/SM_ICE_04_Sky.fbx"
+  },
+  "Veil": {
+   "name": "SM_ICE_04_Veil",
+   "slots": [
+    "Drift"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ICE/SM_ICE_04_Veil.fbx"
+  },
+  "Flurry": {
+   "name": "SM_ICE_04_Flurry",
+   "slots": [
+    "Spindrift"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ICE/SM_ICE_04_Flurry.fbx"
+  },
+  "Rime": {
+   "name": "SM_ICE_04_Rime",
+   "slots": [
+    "Hoarfrost"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ICE/SM_ICE_04_Rime.fbx"
+  },
+  "HeadGlass": {
+   "name": "SM_ICE_04_HeadGlass",
+   "slots": [
+    "Beam"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ICE/SM_ICE_04_HeadGlass.fbx"
+  }
+ },
+ "instances": [
+  {
+   "key": "Sky",
+   "label": "Sky",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    80.0,
+    80.0,
+    80.0
+   ],
+   "shade": false
+  },
+  {
+   "key": "Veil",
+   "label": "Gust_00",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -65.0,
+    0.0,
+    7.0
+   ],
+   "q": [
+    0.9975640773773193,
+    0.0,
+    0.0,
+    -0.06975648552179337
+   ],
+   "s": [
+    0.9999999403953552,
+    150.0,
+    28.0
+   ],
+   "shade": false
+  },
+  {
+   "key": "Veil",
+   "label": "Gust_01",
+   "parent": null,
+   "movable": false,
+   "p": [
+    32.0,
+    4.0,
+    2.799999952316284
+   ],
+   "q": [
+    0.9945219159126282,
+    0.0,
+    0.0,
+    -0.10452847182750702
+   ],
+   "s": [
+    1.0,
+    76.0,
+    9.0
+   ],
+   "shade": false
+  },
+  {
+   "key": "Veil",
+   "label": "Gust_02",
+   "parent": null,
+   "movable": false,
+   "p": [
+    79.0,
+    0.0,
+    4.099999904632568
+   ],
+   "q": [
+    0.9961947202682495,
+    0.0,
+    0.0,
+    0.08715574443340302
+   ],
+   "s": [
+    0.9999999403953552,
+    139.0,
+    15.0
+   ],
+   "shade": false
+  },
+  {
+   "key": "Veil",
+   "label": "Gust_03",
+   "parent": null,
+   "movable": false,
+   "p": [
+    123.0,
+    18.0,
+    9.0
+   ],
+   "q": [
+    0.9981347918510437,
+    0.0,
+    0.0,
+    -0.06104854494333267
+   ],
+   "s": [
+    1.0,
+    147.0,
+    39.0
+   ],
+   "shade": false
+  },
+  {
+   "key": "Veil",
+   "label": "Gust_04",
+   "parent": null,
+   "movable": false,
+   "p": [
+    250.0,
+    -12.0,
+    36.0
+   ],
+   "q": [
+    0.9953961968421936,
+    0.0,
+    0.0,
+    0.09584575891494751
+   ],
+   "s": [
+    0.9999999403953552,
+    392.0,
+    148.0
+   ],
+   "shade": false
+  },
+  {
+   "key": "Veil",
+   "label": "Gust_05",
+   "parent": null,
+   "movable": false,
+   "p": [
+    29.0,
+    28.0,
+    3.700000047683716
+   ],
+   "q": [
+    0.7193397879600525,
+    0.0,
+    0.0,
+    0.6946583986282349
+   ],
+   "s": [
+    1.0,
+    107.00000762939453,
+    12.0
+   ],
+   "shade": false
+  },
+  {
+   "key": "Veil",
+   "label": "Gust_06",
+   "parent": null,
+   "movable": false,
+   "p": [
+    68.0,
+    -20.0,
+    6.0
+   ],
+   "q": [
+    0.5948228240013123,
+    0.0,
+    0.0,
+    0.8038568496704102
+   ],
+   "s": [
+    0.9999999403953552,
+    191.99998474121094,
+    21.0
+   ],
+   "shade": false
+  },
+  {
+   "key": "Veil",
+   "label": "Gust_07",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -54.0,
+    45.0,
+    18.0
+   ],
+   "q": [
+    0.882947564125061,
+    0.0,
+    0.0,
+    0.46947160363197327
+   ],
+   "s": [
+    0.9999999403953552,
+    185.0,
+    95.0
+   ],
+   "shade": false
+  },
+  {
+   "key": "Veil",
+   "label": "Gust_08",
+   "parent": null,
+   "movable": false,
+   "p": [
+    29.0,
+    -62.0,
+    18.0
+   ],
+   "q": [
+    0.6360782384872437,
+    0.0,
+    0.0,
+    0.7716245651245117
+   ],
+   "s": [
+    0.9999999403953552,
+    238.99998474121094,
+    77.0
+   ],
+   "shade": false
+  },
+  {
+   "key": "Veil",
+   "label": "Gust_09",
+   "parent": null,
+   "movable": false,
+   "p": [
+    160.0,
+    101.0,
+    22.0
+   ],
+   "q": [
+    0.829037606716156,
+    0.0,
+    0.0,
+    0.5591928958892822
+   ],
+   "s": [
+    1.0,
+    240.0,
+    85.0
+   ],
+   "shade": false
+  },
+  {
+   "key": "Veil",
+   "label": "Gust_10",
+   "parent": null,
+   "movable": false,
+   "p": [
+    12.0,
+    9.0,
+    0.46000000834465027
+   ],
+   "q": [
+    0.8703556656837463,
+    0.0,
+    0.0,
+    0.49242353439331055
+   ],
+   "s": [
+    1.0,
+    56.000003814697266,
+    2.0999999046325684
+   ],
+   "shade": false
+  },
+  {
+   "key": "Veil",
+   "label": "Gust_11",
+   "parent": null,
+   "movable": false,
+   "p": [
+    42.0,
+    -5.0,
+    0.9300000071525574
+   ],
+   "q": [
+    0.9170600771903992,
+    0.0,
+    0.0,
+    -0.39874908328056335
+   ],
+   "s": [
+    1.0,
+    101.0,
+    3.140000104904175
+   ],
+   "shade": false
+  },
+  {
+   "key": "Veil",
+   "label": "Gust_12",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    -13.0,
+    2.071000099182129
+   ],
+   "q": [
+    0.713250458240509,
+    0.0,
+    0.0,
+    0.7009091973304749
+   ],
+   "s": [
+    1.0,
+    82.0,
+    7.670000076293945
+   ],
+   "shade": false
+  },
+  {
+   "key": "Veil",
+   "label": "Gust_13",
+   "parent": null,
+   "movable": false,
+   "p": [
+    86.0,
+    17.0,
+    2.8299999237060547
+   ],
+   "q": [
+    0.6018149852752686,
+    0.0,
+    0.0,
+    0.7986355423927307
+   ],
+   "s": [
+    1.0,
+    172.0,
+    11.0
+   ],
+   "shade": false
+  },
+  {
+   "key": "Veil",
+   "label": "Gust_14",
+   "parent": null,
+   "movable": false,
+   "p": [
+    187.0,
+    -31.0,
+    16.610000610351562
+   ],
+   "q": [
+    0.9890158772468567,
+    0.0,
+    0.0,
+    -0.14780940115451813
+   ],
+   "s": [
+    1.0,
+    296.0,
+    106.0
+   ],
+   "shade": false
+  },
+  {
+   "key": "Veil",
+   "label": "Gust_15",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -22.0,
+    4.0,
+    1.399999976158142
+   ],
+   "q": [
+    0.9993908405303955,
+    0.0,
+    0.0,
+    -0.03489949181675911
+   ],
+   "s": [
+    1.0,
+    47.000003814697266,
+    4.071000099182129
+   ],
+   "shade": false
+  },
+  {
+   "key": "Flurry",
+   "label": "Fall_0",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -22.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "shade": false
+  },
+  {
+   "key": "Flurry",
+   "label": "Fall_1",
+   "parent": null,
+   "movable": false,
+   "p": [
+    14.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "shade": false
+  },
+  {
+   "key": "Flurry",
+   "label": "Fall_2",
+   "parent": null,
+   "movable": false,
+   "p": [
+    50.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "shade": false
+  },
+  {
+   "key": "Flurry",
+   "label": "Fall_3",
+   "parent": null,
+   "movable": false,
+   "p": [
+    86.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "shade": false
+  },
+  {
+   "key": "Flurry",
+   "label": "Fall_4",
+   "parent": null,
+   "movable": false,
+   "p": [
+    122.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "shade": false
+  },
+  {
+   "key": "Flurry",
+   "label": "Fall_5",
+   "parent": null,
+   "movable": false,
+   "p": [
+    158.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "shade": false
+  },
+  {
+   "key": "Rime",
+   "label": "Rime",
+   "parent": null,
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "shade": false
+  },
+  {
+   "key": "HeadGlass",
+   "label": "HeadGlass",
+   "parent": null,
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "shade": false
+  }
+ ]
+}

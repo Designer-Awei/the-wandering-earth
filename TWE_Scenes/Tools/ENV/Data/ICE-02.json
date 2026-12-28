@@ -1,0 +1,380 @@
+{
+ "code": "ICE-02",
+ "source": "Blender/Vehicles/ICE/ICE_02_Cab.blend",
+ "meshes": {
+  "CabFrame": {
+   "name": "SM_ICE_02_CabFrame",
+   "slots": [
+    "Jet",
+    "Rescue",
+    "IcePaint",
+    "Graphite",
+    "Steel",
+    "Rubber",
+    "Storm",
+    "Smoke",
+    "Paint",
+    "Mill",
+    "White",
+    "Seal",
+    "Lead",
+    "Orange",
+    "Ochre",
+    "Alloy",
+    "Nickel",
+    "Navy",
+    "Day",
+    "Honey",
+    "Cherry",
+    "Warm"
+   ],
+   "collision": "none",
+   "sockets": {
+    "Seat_Driver": [
+     8.73,
+     1.04,
+     3.94
+    ],
+    "Eye_Driver": [
+     8.85,
+     1.04,
+     4.72
+    ],
+    "WheelMount": [
+     9.375,
+     1.04,
+     4.27
+    ]
+   },
+   "file": "Exports/Vehicles/ICE/SM_ICE_02_CabFrame.fbx"
+  },
+  "Windows": {
+   "name": "SM_ICE_02_Windows",
+   "slots": [
+    "Glass"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Vehicles/ICE/SM_ICE_02_Windows.fbx"
+  },
+  "Console": {
+   "name": "SM_ICE_02_Console",
+   "slots": [
+    "Steel",
+    "Fabric",
+    "Rubber",
+    "Lead",
+    "Tar",
+    "Orange",
+    "Jet",
+    "Graphite",
+    "Seal",
+    "HaulCab",
+    "Green",
+    "Honey",
+    "Navy",
+    "Nickel",
+    "White",
+    "Rescue",
+    "Ochre",
+    "Smoke",
+    "Warm"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Vehicles/ICE/SM_ICE_02_Console.fbx"
+  },
+  "Yoke": {
+   "name": "SM_ICE_02_Yoke",
+   "slots": [
+    "Rubber",
+    "Nickel",
+    "Steel",
+    "Jet",
+    "Warm",
+    "Oxide",
+    "Lead",
+    "Mill",
+    "Seal",
+    "White",
+    "Sill",
+    "Stencil"
+   ],
+   "collision": "none",
+   "sockets": {
+    "Grip_L": [
+     0,
+     0.236,
+     0
+    ],
+    "Grip_R": [
+     0,
+     -0.236,
+     0
+    ]
+   },
+   "file": "Exports/Vehicles/ICE/SM_ICE_02_Yoke.fbx"
+  },
+  "Auxiliaries": {
+   "name": "SM_ICE_02_Auxiliaries",
+   "slots": [
+    "Rubber",
+    "Mill",
+    "Jet",
+    "Nickel",
+    "Steel",
+    "Seal",
+    "Tin",
+    "Lead",
+    "Honey",
+    "Brass",
+    "Ochre",
+    "Sill",
+    "Graphite",
+    "Burnish",
+    "Alloy",
+    "Warm",
+    "Stencil",
+    "Marker",
+    "Tar",
+    "White",
+    "Oxide"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Vehicles/ICE/SM_ICE_02_Auxiliaries.fbx"
+  },
+  "RearDisplay": {
+   "name": "SM_ICE_02_RearDisplay",
+   "slots": [
+    "Jet",
+    "Lead",
+    "Tar",
+    "RearSight",
+    "Graphite",
+    "Rubber",
+    "Seal",
+    "Steel",
+    "Nickel",
+    "White",
+    "Green",
+    "Smoke"
+   ],
+   "collision": "none",
+   "sockets": {
+    "SideCam": [
+     -6.416,
+     -3.322,
+     2.887
+    ]
+   },
+   "file": "Exports/Vehicles/ICE/SM_ICE_02_RearDisplay.fbx"
+  },
+  "WiperL": {
+   "name": "SM_ICE_02_WiperL",
+   "slots": [
+    "Steel",
+    "Jet",
+    "Nickel",
+    "Seal",
+    "Lead",
+    "Rubber"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Vehicles/ICE/SM_ICE_02_WiperL.fbx"
+  },
+  "WiperR": {
+   "name": "SM_ICE_02_WiperR",
+   "slots": [
+    "Steel",
+    "Jet",
+    "Nickel",
+    "Seal",
+    "Lead",
+    "Rubber"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Vehicles/ICE/SM_ICE_02_WiperR.fbx"
+  }
+ },
+ "instances": [
+  {
+   "key": "CabFrame",
+   "label": "CabFrame",
+   "parent": null,
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Windows",
+   "label": "Windows",
+   "parent": "CabFrame",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Console",
+   "label": "Console",
+   "parent": "CabFrame",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Yoke",
+   "label": "Yoke",
+   "parent": "CabFrame",
+   "movable": true,
+   "p": [
+    9.375,
+    1.0399999618530273,
+    4.269999980926514
+   ],
+   "q": [
+    0.9610554575920105,
+    0.0,
+    0.27635565400123596,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Auxiliaries",
+   "label": "Auxiliaries",
+   "parent": "CabFrame",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "RearDisplay",
+   "label": "RearDisplay",
+   "parent": "CabFrame",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "WiperL",
+   "label": "Wiper_L",
+   "parent": "CabFrame",
+   "movable": true,
+   "p": [
+    10.572999954223633,
+    0.45899999141693115,
+    4.150000095367432
+   ],
+   "q": [
+    0.9898406267166138,
+    0.0,
+    -0.14218126237392426,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "WiperR",
+   "label": "Wiper_R",
+   "parent": "CabFrame",
+   "movable": true,
+   "p": [
+    10.572999954223633,
+    -0.45899999141693115,
+    4.150000095367432
+   ],
+   "q": [
+    0.9898406267166138,
+    0.0,
+    -0.14218126237392426,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ ]
+}

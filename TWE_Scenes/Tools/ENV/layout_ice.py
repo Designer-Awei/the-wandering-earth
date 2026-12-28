@@ -1,0 +1,82 @@
+from ue_levels import *
+def layout(s):
+    root=hauler(s)
+    from ue_rear import mount
+    mount(s,root)
+    from layout_fleet import service
+    service(s)
+    s.asset('ICE-03',folder='20_Environment/Lock')
+    if 'ICE-09' in s.data:
+        from layout_contact import contact_points
+        contact_points(s)
+    s.post(-.144,.671,.351,.746)
+    s.sun((-23,157,0),1.97,(.987,.951,.933),9.4)
+    fill=spawn(u.DirectionalLight,'Bounce','10_Light',(0,0,10),ROTS(pitch=-21,yaw=38,roll=0))
+    c=fill.get_component_by_class(u.DirectionalLightComponent)
+    c.set_mobility(u.ComponentMobility.MOVABLE)
+    c.set_intensity(.64);c.set_light_color(color((.592,.777,1.)))
+    c.set_cast_shadows(False)
+    s.fog(.038,(.137,.211,.286),-1.1,.088,.481,210.)
+    if 'ICE-04' in s.data:
+        weather=s.asset('ICE-04',folder='15_Atmosphere')
+        set_parent(weather['Rime'],root)
+        set_parent(weather['HeadGlass'],root)
+        sky=s.sky(1.021,(.554,.791,1.))
+        sky.get_component_by_class(u.SkyLightComponent).set_editor_properties(dict(source_type=u.SkyLightSourceType.SLS_SPECIFIED_CUBEMAP,cubemap=load(TEX+'/T_PH_Snowfield')))
+    if 'ICE-08' in s.data:
+        outpost=s.asset('ICE-08',folder='25_Iceport')
+        for actor in outpost.values():
+            if any(actor.actor_has_tag(tag) for tag in ('Shelf','Catenary','Granite','Range00','Range01','Range02','Range03','Range04','Range05','Range06','Range07')):
+                actor.static_mesh_component.set_cast_shadow(False)
+        s.actors['Road'].static_mesh_component.set_cast_shadow(False)
+        for part,order in (('Stream',-13),('Exhaust',-12),('Vortex',-14)):
+            outpost[part].static_mesh_component.set_editor_property('translucency_sort_priority',order)
+        s.camera('Lockout',(116.13,-7.18,4.72),(410.5,45.81,93.4),84)
+        s.camera('Plateau',(164.973,-8.004,3.042),(405.,46.,77.97),88)
+        s.camera('Mantle',(128.296,-5.338,1.7),(405.,42.181,104.263),72)
+        s.camera('Stack',(-34.422,-90.02,31.412),(425.,39.982,111.463),63)
+        s.camera('Snowfield',(96.7,-30.431,12.659),(402.,15.976,67.411),73)
+        s.camera('Basin',(167.,-104.6,86.344),(402.,26.164,113.143),83)
+        s.camera('Hearth',(35.981,76.773,13.86),(398.614,1.666,124.216),62)
+        s.camera('Cowl',(291.03,-48.192,124.057),(413.17,46.,149.),77)
+        s.camera('Range',(91.,-18.,11.2),(412.,32.,115.),87)
+        s.camera('Convoy',(9.4,14.2,3.81),(94.74,24.87,15.44),67)
+    for j,y in enumerate((-6.6,5.2)):
+        s.lamp('Portal_'+str(j),(60.7,y,9.586),(.617,.884,1.) if j==0 else (1,.182,.04),475,15,(57.63,y,0),38,.32,False,scatter=2.21)
+    for j,y in enumerate((-12.5,-.7,11.1)):
+        s.lamp('Utility_'+str(j),(59.34,y,9.113),(1.,.507,.201),231,11,(58.61,y,0.),39,.12,False,scatter=1.53)
+    for i,y in enumerate((1.72,8.68)):
+        s.lamp('Beacon_'+str(i),(60.33,y,5.022),(1.,.081,.019),22,3.9,soft=.21,scatter=2.2)
+    for j,y in enumerate((-6.6,5.2)):
+        s.lamp('Plate_'+str(j),(57.91,y,12.52),(1.,.768,.51),8.2,2.91,(58.4,y,11.35),61,.37,False,scatter=.1)
+    s.camera('Follow',(-29.491,9.619,7.082),(41.496,-2.421,8.681),62,parent=root)
+    s.camera('Tail',(-17.044,4.467,2.053),(-5.034,2.951,.977),59,parent=root)
+    s.camera('Imprint',(-16.917,1.312,.569),(-11.259,2.993,.103),64,parent=root)
+    s.camera('High',(-6.247,.041,25.014),(-2.619,0.,.282),75,parent=root)
+    s.camera('Merge',(47.132,-2.86,41.231),(49.615,-2.86,1.351),74)
+    s.camera('Pass',(74.92,-.216,3.717),(60.1,-6.661,3.967),71)
+    s.camera('Slip',(15.663,-10.823,1.571),(21.714,-3.571,1.916),73)
+    s.camera('CabGlass',(10.91,.886,4.357),(10.089,1.418,4.685),78,parent=root)
+    s.camera('North',(-31.2,8.3,2.751),(120,4.27,36.3),66)
+    s.camera('Arrival',(-34.1,-9.54,2.739),(95.4,5.91,32.6),71)
+    s.camera('Standby',(22.98,16.734,3.633),(.89,-.224,3.619),52)
+    s.camera('Fleet',(28.35,6.61,1.876),(1.72,-2.324,3.985),49)
+    s.start((8.85,1.04,4.72),(10.8,.981,4.329),(62,-6.6,0),(78,-6.6,1.8))
+    s.camera('Driver',(8.85,1.04,4.72),(10.8,.981,4.329),90,parent=root)
+    s.camera('Gauges',(8.728,1.084,4.691),(9.609,1.041,4.221),78,parent=root)
+    s.camera('Dial',(9.292,1.354,4.387),(9.607,1.347,4.22),77,parent=root)
+    s.camera('Steering',(8.969,-.987,4.627),(9.609,-1.347,4.218),57,parent=root)
+    s.camera('Navigator',(8.877,.217,4.771),(9.382,.013,4.349),79,parent=root)
+    s.camera('Tyre',(9.341,4.698,1.162),(8.452,2.699,1.286),71,parent=root)
+    s.camera('Truckside',(14.419,5.671,.73),(4.631,2.712,1.888),64,parent=root)
+    s.camera('Roadside',(7.619,5.472,1.014),(1.66,2.983,1.29),62,parent=root)
+    s.camera('Entry',(-30.6,13.75,10.56),(19.64,-2.33,5.76),57)
+    s.camera('Frontier',(-41.23,-17.35,5.08),(103.45,7.22,27.19),64)
+    s.camera('Sleet',(26.3,-8.83,1.597),(5.916,.123,3.143),49)
+    s.camera('Dusk',(-33.246,6.608,2.379),(93.51,2.67,24.197),59)
+    s.camera('Gate',(37.2,-11.53,3.26),(62,-.77,6.076),71)
+    s.camera('Tow',(-15.61,5.24,8.469),(38,-3.46,3.6),69)
+    s.camera('Backtrack',(90.,-4.733,4.681),(8.,-4.178,13.791),73)
+    s.camera('Inspect',(13.456,4.248,1.72),(10.93,2.17,2.426),55)
+    s.camera('Bench',(60.07,-14.303,9.9),(47.171,-5.29,2.617),71)
+    s.camera('Reveal',(68.14,-6.58,4.68),(143.4,-7.,26.6),82)

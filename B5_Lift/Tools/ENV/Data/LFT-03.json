@@ -1,0 +1,72 @@
+{
+ "code": "LFT-03",
+ "source": "Blender/Environments/LFT/LFT_03_Stratosphere.blend",
+ "meshes": {
+  "Stratosphere": {
+   "name": "SM_LFT_03_Stratosphere",
+   "slots": [
+    "Stratos"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/LFT/SM_LFT_03_Stratosphere.fbx"
+  },
+  "Cumulus": {
+   "name": "SM_LFT_03_Cumulus",
+   "slots": [
+    "Stratum"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/LFT/SM_LFT_03_Cumulus.fbx"
+  }
+ },
+ "instances": [
+  {
+   "key": "Stratosphere",
+   "label": "Stratosphere",
+   "parent": null,
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    110.0,
+    110.0,
+    110.0
+   ],
+   "shade": false
+  },
+  {
+   "key": "Cumulus",
+   "label": "Cumulus",
+   "parent": null,
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    27.0,
+    27.0,
+    27.0
+   ],
+   "shade": false
+  }
+ ]
+}

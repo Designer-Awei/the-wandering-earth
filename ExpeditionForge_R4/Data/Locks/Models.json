@@ -1,0 +1,86 @@
+{
+  "SM_PS_FreightLock0": {
+    "file": "SM_PS_FreightLock0.fbx",
+    "sha256": "f238005b1d7db281242cda7248810bbbb28fefe969bf23d7fe41f0754889441d",
+    "bounds_cm": [
+      [
+        -113.80499267578125,
+        -124.98500061035156,
+        5.5
+      ],
+      [
+        113.80499267578125,
+        124.98500061035156,
+        127.5
+      ]
+    ],
+    "triangles": 15520,
+    "slots": [
+      "PS_Alloy",
+      "PS_Ink"
+    ]
+  },
+  "SM_PS_FreightLock1": {
+    "file": "SM_PS_FreightLock1.fbx",
+    "sha256": "064eada320b855274676d3fec4972d350fcc91942c8d58b2d965b116551071d1",
+    "bounds_cm": [
+      [
+        -113.80499267578125,
+        -124.98500061035156,
+        5.5
+      ],
+      [
+        113.80499267578125,
+        124.98500061035156,
+        127.5
+      ]
+    ],
+    "triangles": 15520,
+    "slots": [
+      "PS_Alloy",
+      "PS_Ink"
+    ]
+  },
+  "SM_PS_FreightLock2": {
+    "file": "SM_PS_FreightLock2.fbx",
+    "sha256": "89e6e01555de6062703c3ce1253823f9bb48bed5989d3fc90ff1dcddd37d7c7d",
+    "bounds_cm": [
+      [
+        -113.80499267578125,
+        -124.98500061035156,
+        5.5
+      ],
+      [
+        113.80499267578125,
+        124.98500061035156,
+        127.5
+      ]
+    ],
+    "triangles": 15520,
+    "slots": [
+      "PS_Alloy",
+      "PS_Ink"
+    ]
+  },
+  "SM_PS_FreightLock3": {
+    "file": "SM_PS_FreightLock3.fbx",
+    "sha256": "a887f9d27e96b155471f82a03a6fa1767dc0d169b3cecce1e1fb235b91903b5e",
+    "bounds_cm": [
+      [
+        -113.80499267578125,
+        -124.98500061035156,
+        5.5
+      ],
+      [
+        113.80499267578125,
+        124.98500061035156,
+        127.5
+      ]
+    ],
+    "triangles": 15520,
+    "slots": [
+      "PS_Alloy",
+      "PS_Ink"
+    ]
+  }
+}

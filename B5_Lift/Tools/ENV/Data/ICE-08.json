@@ -1,0 +1,92 @@
+{
+ "code": "ICE-08",
+ "source": "Blender/Environments/ICE/ICE_08_Iceport.blend",
+ "meshes": {
+  "Crane": {
+   "name": "SM_ICE_08_Crane",
+   "slots": [
+    "Steel",
+    "Rescue",
+    "Graphite",
+    "Alloy",
+    "Warm",
+    "IcePaint",
+    "Marker",
+    "Jet",
+    "Ochre",
+    "Cherry"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ICE/SM_ICE_08_Crane.fbx"
+  }
+ },
+ "instances": [
+  {
+   "key": "Crane",
+   "label": "Lifter_00",
+   "parent": null,
+   "movable": false,
+   "p": [
+    121.0,
+    94.0,
+    -2.121000051498413
+   ],
+   "q": [
+    0.9736663699150085,
+    0.0,
+    0.0,
+    -0.22797754406929016
+   ],
+   "s": [
+    0.7299999594688416,
+    0.7299999594688416,
+    0.7300000190734863
+   ]
+  },
+  {
+   "key": "Crane",
+   "label": "Lifter_01",
+   "parent": null,
+   "movable": false,
+   "p": [
+    189.0,
+    -72.0,
+    -2.121000051498413
+   ],
+   "q": [
+    0.06914843618869781,
+    -0.0,
+    -0.0,
+    -0.9976063966751099
+   ],
+   "s": [
+    1.0169999599456787,
+    1.0169999599456787,
+    1.0169999599456787
+   ]
+  },
+  {
+   "key": "Crane",
+   "label": "Lifter_02",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -112.0,
+    -107.0,
+    -2.121000051498413
+   ],
+   "q": [
+    0.28518906235694885,
+    -0.0,
+    -0.0,
+    -0.9584712982177734
+   ],
+   "s": [
+    0.9100000262260437,
+    0.9100000262260437,
+    0.9100000262260437
+   ]
+  }
+ ]
+}

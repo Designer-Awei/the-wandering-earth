@@ -1,0 +1,321 @@
+{
+ "code": "SH-04",
+ "source": "Blender/ModularKit/SH/SH_04_Structure.blend",
+ "meshes": {
+  "Scale100": {
+   "name": "SM_SH_04_Scale100",
+   "slots": [
+    "White"
+   ],
+   "collision": "box",
+   "sockets": {},
+   "file": "Exports/ModularKit/SH/SM_SH_04_Scale100.fbx"
+  },
+  "Scale180": {
+   "name": "SM_SH_04_Scale180",
+   "slots": [
+    "Steel",
+    "Ochre",
+    "White",
+    "Float",
+    "Graphite",
+    "Nickel"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/ModularKit/SH/SM_SH_04_Scale180.fbx"
+  },
+  "AxisX": {
+   "name": "SM_SH_04_AxisX",
+   "slots": [
+    "Ochre"
+   ],
+   "collision": "none",
+   "sockets": {
+    "Tip": [
+     1,
+     0.2,
+     0.02
+    ]
+   },
+   "file": "Exports/ModularKit/SH/SM_SH_04_AxisX.fbx"
+  },
+  "Deck4m": {
+   "name": "SM_SH_04_Deck4m",
+   "slots": [
+    "Graphite",
+    "Steel",
+    "Alloy",
+    "Ochre",
+    "White",
+    "Nickel",
+    "Warm",
+    "Storm",
+    "Lead"
+   ],
+   "collision": "complex",
+   "sockets": {
+    "Start_A": [
+     0,
+     0,
+     0
+    ],
+    "End_B": [
+     4,
+     0,
+     0
+    ]
+   },
+   "file": "Exports/ModularKit/SH/SM_SH_04_Deck4m.fbx"
+  },
+  "Rail4m": {
+   "name": "SM_SH_04_Rail4m",
+   "slots": [
+    "Graphite",
+    "Steel",
+    "Ochre",
+    "Alloy",
+    "Nickel"
+   ],
+   "collision": "complex",
+   "sockets": {
+    "Post_A": [
+     0,
+     0,
+     0
+    ],
+    "Post_B": [
+     4,
+     0,
+     0
+    ]
+   },
+   "file": "Exports/ModularKit/SH/SM_SH_04_Rail4m.fbx"
+  },
+  "Pipe4m": {
+   "name": "SM_SH_04_Pipe4m",
+   "slots": [
+    "Burnish",
+    "Steel",
+    "Nickel",
+    "Ochre",
+    "Jet"
+   ],
+   "collision": "none",
+   "sockets": {
+    "Inlet": [
+     0,
+     0,
+     0
+    ],
+    "Outlet": [
+     4,
+     0,
+     0
+    ]
+   },
+   "file": "Exports/ModularKit/SH/SM_SH_04_Pipe4m.fbx"
+  },
+  "Girder4m": {
+   "name": "SM_SH_04_Girder4m",
+   "slots": [
+    "Steel",
+    "Graphite",
+    "Nickel",
+    "Alloy"
+   ],
+   "collision": "box",
+   "sockets": {
+    "A": [
+     0,
+     0,
+     0
+    ],
+    "B": [
+     4,
+     0,
+     0
+    ]
+   },
+   "file": "Exports/ModularKit/SH/SM_SH_04_Girder4m.fbx"
+  }
+ },
+ "instances": [
+  {
+   "key": "Scale100",
+   "label": "Scale100",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    2.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Scale180",
+   "label": "Scale180",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "AxisX",
+   "label": "AxisX",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Deck4m",
+   "label": "Deck4m",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    -2.440000057220459,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail4m",
+   "label": "Rail4m",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    -3.9159998893737793,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail4m",
+   "label": "Opposite",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    -0.9639999866485596,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Pipe4m",
+   "label": "Pipe4m",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    -4.3420000076293945,
+    -0.17800000309944153
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Girder4m",
+   "label": "Girder4m",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    -2.447999954223633,
+    -0.628000020980835
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ ]
+}

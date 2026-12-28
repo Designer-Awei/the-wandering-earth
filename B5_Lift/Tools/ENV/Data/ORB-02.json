@@ -1,0 +1,4153 @@
+{
+ "code": "ORB-02",
+ "source": "Blender/Environments/ORB/ORB_02_Keel.blend",
+ "meshes": {
+  "Rim": {
+   "name": "SM_ORB_02_Rim",
+   "slots": [
+    "Invar",
+    "Tungsten",
+    "BrightAlloy",
+    "Radiator",
+    "Heatpipe",
+    "ArcWindow",
+    "AirWindow"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_02_Rim.fbx"
+  },
+  "Peripheral": {
+   "name": "SM_ORB_02_Peripheral",
+   "slots": [
+    "Radiator",
+    "Ivory",
+    "BrightAlloy",
+    "Invar",
+    "Heatpipe",
+    "Tungsten",
+    "FrostWhite"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_02_Peripheral.fbx"
+  },
+  "Umbilical": {
+   "name": "SM_ORB_02_Umbilical",
+   "slots": [
+    "Heatpipe",
+    "Invar",
+    "Tungsten",
+    "BrightAlloy",
+    "Radiator"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_02_Umbilical.fbx"
+  },
+  "PalletStrip0": {
+   "name": "SM_ORB_02_PalletStrip0",
+   "slots": [
+    "Invar",
+    "Tungsten",
+    "Radiator",
+    "Heatpipe",
+    "BrightAlloy",
+    "AirWindow",
+    "FrostWhite"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_02_PalletStrip0.fbx"
+  },
+  "PalletStrip1": {
+   "name": "SM_ORB_02_PalletStrip1",
+   "slots": [
+    "Invar",
+    "Tungsten",
+    "Heatpipe",
+    "FrostWhite",
+    "BrightAlloy",
+    "Radiator",
+    "AirWindow"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_02_PalletStrip1.fbx"
+  },
+  "PalletStrip2": {
+   "name": "SM_ORB_02_PalletStrip2",
+   "slots": [
+    "Invar",
+    "Tungsten",
+    "Radiator",
+    "BrightAlloy",
+    "FrostWhite",
+    "Heatpipe",
+    "AirWindow"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_02_PalletStrip2.fbx"
+  },
+  "PressureArc": {
+   "name": "SM_ORB_02_PressureArc",
+   "slots": [
+    "Baffle",
+    "Radiator",
+    "Tungsten",
+    "Invar",
+    "Heatpipe",
+    "BrightAlloy",
+    "FrostWhite",
+    "Ivory",
+    "ArcWindow",
+    "AirWindow"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_02_PressureArc.fbx"
+  },
+  "CollectorArc": {
+   "name": "SM_ORB_02_CollectorArc",
+   "slots": [
+    "Ivory",
+    "Invar",
+    "FrostWhite",
+    "Heatpipe",
+    "BrightAlloy",
+    "Tungsten",
+    "Radiator",
+    "Cells",
+    "SunGlass",
+    "ArcWindow"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_02_CollectorArc.fbx"
+  },
+  "ElevatorSpoke": {
+   "name": "SM_ORB_02_ElevatorSpoke",
+   "slots": [
+    "Radiator",
+    "Invar",
+    "FrostWhite",
+    "Heatpipe",
+    "Tungsten",
+    "Ivory",
+    "AirWindow",
+    "ArcWindow"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_02_ElevatorSpoke.fbx"
+  },
+  "WebSpoke": {
+   "name": "SM_ORB_02_WebSpoke",
+   "slots": [
+    "Tungsten",
+    "BrightAlloy",
+    "Ivory",
+    "Invar",
+    "Radiator"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_02_WebSpoke.fbx"
+  },
+  "Bearing": {
+   "name": "SM_ORB_02_Bearing",
+   "slots": [
+    "Tungsten",
+    "Heatpipe",
+    "Invar",
+    "Radiator",
+    "Ivory",
+    "BrightAlloy",
+    "Baffle",
+    "AirWindow"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_02_Bearing.fbx"
+  },
+  "SpinKeel": {
+   "name": "SM_ORB_02_SpinKeel",
+   "slots": [
+    "Tungsten",
+    "Invar",
+    "Heatpipe",
+    "Radiator",
+    "Copper",
+    "Ivory",
+    "BrightAlloy",
+    "AirWindow",
+    "FrostWhite",
+    "Baffle"
+   ],
+   "collision": "none",
+   "sockets": {
+    "LabCrown": [
+     0,
+     0,
+     18.97
+    ],
+    "DriveCore": [
+     0,
+     0,
+     -122.3
+    ]
+   },
+   "file": "Exports/Environments/ORB/SM_ORB_02_SpinKeel.fbx"
+  },
+  "Rigging": {
+   "name": "SM_ORB_02_Rigging",
+   "slots": [
+    "Tungsten",
+    "Invar",
+    "Heatpipe",
+    "AirWindow",
+    "Ivory",
+    "BrightAlloy",
+    "ArcWindow"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_02_Rigging.fbx"
+  },
+  "Propulsion": {
+   "name": "SM_ORB_02_Propulsion",
+   "slots": [
+    "Tungsten",
+    "Heatpipe",
+    "Ivory",
+    "Radiator",
+    "FrostWhite",
+    "Invar",
+    "BrightAlloy",
+    "Cells",
+    "Marker",
+    "DriveGlow"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_02_Propulsion.fbx"
+  },
+  "RadialDock": {
+   "name": "SM_ORB_02_RadialDock",
+   "slots": [
+    "Invar",
+    "Ivory",
+    "Radiator",
+    "BrightAlloy",
+    "ArcWindow"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_02_RadialDock.fbx"
+  },
+  "LongCell": {
+   "name": "SM_ORB_02_LongCell",
+   "slots": [
+    "Invar",
+    "Cells",
+    "SunGlass",
+    "Radiator",
+    "Ivory"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/ORB/SM_ORB_02_LongCell.fbx"
+  }
+ },
+ "instances": [
+  {
+   "key": "SpinKeel",
+   "label": "SpinKeel",
+   "parent": null,
+   "movable": true,
+   "p": [
+    0.0,
+    360.0,
+    0.0
+   ],
+   "q": [
+    0.6592550277709961,
+    -0.2557007372379303,
+    -0.6592549681663513,
+    -0.2557007372379303
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Propulsion",
+   "label": "Propulsion",
+   "parent": "SpinKeel",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Rigging",
+   "label": "Rigging",
+   "parent": "SpinKeel",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Bearing",
+   "label": "Spin_Habitat",
+   "parent": "SpinKeel",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Bearing",
+   "label": "Spin_Collector",
+   "parent": "SpinKeel",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    -61.20000076293945
+   ],
+   "q": [
+    0.9892149567604065,
+    0.0,
+    0.0,
+    0.14647115767002106
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Rim",
+   "label": "Rail_0",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PalletStrip0",
+   "label": "Bay_0",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Umbilical",
+   "label": "Bundle_0",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Peripheral",
+   "label": "RadialSplice_0",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PressureArc",
+   "label": "Habitat_00",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "CollectorArc",
+   "label": "Collector_00",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "WebSpoke",
+   "label": "CableSpoke_00",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "ElevatorSpoke",
+   "label": "Transfer_0",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "RadialDock",
+   "label": "PortArm_0",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    16.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Rim",
+   "label": "Rail_1",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9914448857307434,
+    0.0,
+    0.0,
+    0.13052617013454437
+   ],
+   "s": [
+    0.9999999403953552,
+    0.9999999403953552,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PalletStrip2",
+   "label": "Bay_1",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9914448857307434,
+    0.0,
+    0.0,
+    0.13052617013454437
+   ],
+   "s": [
+    0.9999999403953552,
+    0.9999999403953552,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PressureArc",
+   "label": "Habitat_01",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9914448857307434,
+    0.0,
+    0.0,
+    0.13052617013454437
+   ],
+   "s": [
+    0.9999999403953552,
+    0.9999999403953552,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "CollectorArc",
+   "label": "Collector_01",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9914448857307434,
+    0.0,
+    0.0,
+    0.13052617013454437
+   ],
+   "s": [
+    0.9999999403953552,
+    0.9999999403953552,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "WebSpoke",
+   "label": "CableSpoke_01",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9914448857307434,
+    0.0,
+    0.0,
+    0.13052617013454437
+   ],
+   "s": [
+    0.9999999403953552,
+    0.9999999403953552,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Rim",
+   "label": "Rail_2",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9659258127212524,
+    0.0,
+    0.0,
+    0.2588191032409668
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PalletStrip1",
+   "label": "Bay_2",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9659258127212524,
+    0.0,
+    0.0,
+    0.2588191032409668
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Peripheral",
+   "label": "RadialSplice_2",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9659258127212524,
+    0.0,
+    0.0,
+    0.2588191032409668
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PressureArc",
+   "label": "Habitat_02",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9659258127212524,
+    0.0,
+    0.0,
+    0.2588191032409668
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "CollectorArc",
+   "label": "Collector_02",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9659258127212524,
+    0.0,
+    0.0,
+    0.2588191032409668
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "WebSpoke",
+   "label": "CableSpoke_02",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9659258127212524,
+    0.0,
+    0.0,
+    0.2588191032409668
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "RadialDock",
+   "label": "PortArm_2",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    13.856405258178711,
+    8.000001907348633,
+    0.0
+   ],
+   "q": [
+    0.9659258127212524,
+    0.0,
+    0.0,
+    0.2588191032409668
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Rim",
+   "label": "Rail_3",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9238795042037964,
+    0.0,
+    0.0,
+    0.3826834559440613
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PalletStrip0",
+   "label": "Bay_3",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9238795042037964,
+    0.0,
+    0.0,
+    0.3826834559440613
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Peripheral",
+   "label": "RadialSplice_3",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9238795042037964,
+    0.0,
+    0.0,
+    0.3826834559440613
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PressureArc",
+   "label": "Habitat_03",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9238795042037964,
+    0.0,
+    0.0,
+    0.3826834559440613
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "CollectorArc",
+   "label": "Collector_03",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9238795042037964,
+    0.0,
+    0.0,
+    0.3826834559440613
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "WebSpoke",
+   "label": "CableSpoke_03",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9238795042037964,
+    0.0,
+    0.0,
+    0.3826834559440613
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Rim",
+   "label": "Rail_4",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8660253882408142,
+    0.0,
+    0.0,
+    0.5
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PalletStrip0",
+   "label": "Bay_4",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8660253882408142,
+    0.0,
+    0.0,
+    0.5
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Peripheral",
+   "label": "RadialSplice_4",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8660253882408142,
+    0.0,
+    0.0,
+    0.5
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PressureArc",
+   "label": "Habitat_04",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8660253882408142,
+    0.0,
+    0.0,
+    0.5
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "CollectorArc",
+   "label": "Collector_04",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8660253882408142,
+    0.0,
+    0.0,
+    0.5
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "WebSpoke",
+   "label": "CableSpoke_04",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8660253882408142,
+    0.0,
+    0.0,
+    0.5
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "LongCell",
+   "label": "Array_4",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    7.499999523162842,
+    12.990381240844727,
+    0.0
+   ],
+   "q": [
+    0.8660253882408142,
+    0.0,
+    0.0,
+    0.5
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Rim",
+   "label": "Rail_5",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7933533787727356,
+    0.0,
+    0.0,
+    0.6087613701820374
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PalletStrip2",
+   "label": "Bay_5",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7933533787727356,
+    0.0,
+    0.0,
+    0.6087613701820374
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Peripheral",
+   "label": "RadialSplice_5",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7933533787727356,
+    0.0,
+    0.0,
+    0.6087613701820374
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PressureArc",
+   "label": "Habitat_05",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7933533787727356,
+    0.0,
+    0.0,
+    0.6087613701820374
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "CollectorArc",
+   "label": "Collector_05",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7933533787727356,
+    0.0,
+    0.0,
+    0.6087613701820374
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "WebSpoke",
+   "label": "CableSpoke_05",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7933533787727356,
+    0.0,
+    0.0,
+    0.6087613701820374
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Rim",
+   "label": "Rail_6",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PalletStrip1",
+   "label": "Bay_6",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Peripheral",
+   "label": "RadialSplice_6",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PressureArc",
+   "label": "Habitat_06",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "CollectorArc",
+   "label": "Collector_06",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "WebSpoke",
+   "label": "CableSpoke_06",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "RadialDock",
+   "label": "PortArm_6",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    1.2079664202246931e-06,
+    16.0,
+    0.0
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Rim",
+   "label": "Rail_7",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.6087614893913269,
+    0.0,
+    0.0,
+    0.793353259563446
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PalletStrip0",
+   "label": "Bay_7",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.6087614893913269,
+    0.0,
+    0.0,
+    0.793353259563446
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PressureArc",
+   "label": "Habitat_07",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.6087614893913269,
+    0.0,
+    0.0,
+    0.793353259563446
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "CollectorArc",
+   "label": "Collector_07",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.6087614893913269,
+    0.0,
+    0.0,
+    0.793353259563446
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "WebSpoke",
+   "label": "CableSpoke_07",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.6087614893913269,
+    0.0,
+    0.0,
+    0.793353259563446
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Rim",
+   "label": "Rail_8",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.5000000596046448,
+    0.0,
+    0.0,
+    0.8660253882408142
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PalletStrip0",
+   "label": "Bay_8",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.5000000596046448,
+    0.0,
+    0.0,
+    0.8660253882408142
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Umbilical",
+   "label": "Bundle_1",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.5000000596046448,
+    0.0,
+    0.0,
+    0.8660253882408142
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Peripheral",
+   "label": "RadialSplice_8",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.5000000596046448,
+    0.0,
+    0.0,
+    0.8660253882408142
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PressureArc",
+   "label": "Habitat_08",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.5000000596046448,
+    0.0,
+    0.0,
+    0.8660253882408142
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "CollectorArc",
+   "label": "Collector_08",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.5000000596046448,
+    0.0,
+    0.0,
+    0.8660253882408142
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "WebSpoke",
+   "label": "CableSpoke_08",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.5000000596046448,
+    0.0,
+    0.0,
+    0.8660253882408142
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "ElevatorSpoke",
+   "label": "Transfer_1",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.5000000596046448,
+    0.0,
+    0.0,
+    0.8660253882408142
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "RadialDock",
+   "label": "PortArm_8",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    -7.999997615814209,
+    13.85640811920166,
+    0.0
+   ],
+   "q": [
+    0.5000000596046448,
+    0.0,
+    0.0,
+    0.8660253882408142
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Rim",
+   "label": "Rail_9",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.38268333673477173,
+    0.0,
+    0.0,
+    0.9238795638084412
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PalletStrip2",
+   "label": "Bay_9",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.38268333673477173,
+    0.0,
+    0.0,
+    0.9238795638084412
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Peripheral",
+   "label": "RadialSplice_9",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.38268333673477173,
+    0.0,
+    0.0,
+    0.9238795638084412
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PressureArc",
+   "label": "Habitat_09",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.38268333673477173,
+    0.0,
+    0.0,
+    0.9238795638084412
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "CollectorArc",
+   "label": "Collector_09",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.38268333673477173,
+    0.0,
+    0.0,
+    0.9238795638084412
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "WebSpoke",
+   "label": "CableSpoke_09",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.38268333673477173,
+    0.0,
+    0.0,
+    0.9238795638084412
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Rim",
+   "label": "Rail_10",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.25881919264793396,
+    0.0,
+    0.0,
+    0.9659257531166077
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PalletStrip1",
+   "label": "Bay_10",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.25881919264793396,
+    0.0,
+    0.0,
+    0.9659257531166077
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Peripheral",
+   "label": "RadialSplice_10",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.25881919264793396,
+    0.0,
+    0.0,
+    0.9659257531166077
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PressureArc",
+   "label": "Habitat_10",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.25881919264793396,
+    0.0,
+    0.0,
+    0.9659257531166077
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "CollectorArc",
+   "label": "Collector_10",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.25881919264793396,
+    0.0,
+    0.0,
+    0.9659257531166077
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "WebSpoke",
+   "label": "CableSpoke_10",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.25881919264793396,
+    0.0,
+    0.0,
+    0.9659257531166077
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "LongCell",
+   "label": "Array_10",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    -12.990379333496094,
+    7.500003814697266,
+    0.0
+   ],
+   "q": [
+    0.25881919264793396,
+    0.0,
+    0.0,
+    0.9659257531166077
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Rim",
+   "label": "Rail_11",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.1305261254310608,
+    0.0,
+    0.0,
+    0.9914448857307434
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PalletStrip0",
+   "label": "Bay_11",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.1305261254310608,
+    0.0,
+    0.0,
+    0.9914448857307434
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Peripheral",
+   "label": "RadialSplice_11",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.1305261254310608,
+    0.0,
+    0.0,
+    0.9914448857307434
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PressureArc",
+   "label": "Habitat_11",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.1305261254310608,
+    0.0,
+    0.0,
+    0.9914448857307434
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "CollectorArc",
+   "label": "Collector_11",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.1305261254310608,
+    0.0,
+    0.0,
+    0.9914448857307434
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "WebSpoke",
+   "label": "CableSpoke_11",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.1305261254310608,
+    0.0,
+    0.0,
+    0.9914448857307434
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Rim",
+   "label": "Rail_12",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    4.371138828673793e-08,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PalletStrip0",
+   "label": "Bay_12",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    4.371138828673793e-08,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Peripheral",
+   "label": "RadialSplice_12",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    4.371138828673793e-08,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PressureArc",
+   "label": "Habitat_12",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    4.371138828673793e-08,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "CollectorArc",
+   "label": "Collector_12",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    4.371138828673793e-08,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "WebSpoke",
+   "label": "CableSpoke_12",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    4.371138828673793e-08,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "RadialDock",
+   "label": "PortArm_12",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    -16.0,
+    1.3987644251756137e-06,
+    0.0
+   ],
+   "q": [
+    4.371138828673793e-08,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Rim",
+   "label": "Rail_13",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.1305261254310608,
+    -0.0,
+    -0.0,
+    -0.9914448857307434
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PalletStrip2",
+   "label": "Bay_13",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.1305261254310608,
+    -0.0,
+    -0.0,
+    -0.9914448857307434
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PressureArc",
+   "label": "Habitat_13",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.1305261254310608,
+    -0.0,
+    -0.0,
+    -0.9914448857307434
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "CollectorArc",
+   "label": "Collector_13",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.1305261254310608,
+    -0.0,
+    -0.0,
+    -0.9914448857307434
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "WebSpoke",
+   "label": "CableSpoke_13",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.1305261254310608,
+    -0.0,
+    -0.0,
+    -0.9914448857307434
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Rim",
+   "label": "Rail_14",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.25881895422935486,
+    -0.0,
+    -0.0,
+    -0.9659258127212524
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PalletStrip1",
+   "label": "Bay_14",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.25881895422935486,
+    -0.0,
+    -0.0,
+    -0.9659258127212524
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Peripheral",
+   "label": "RadialSplice_14",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.25881895422935486,
+    -0.0,
+    -0.0,
+    -0.9659258127212524
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PressureArc",
+   "label": "Habitat_14",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.25881895422935486,
+    -0.0,
+    -0.0,
+    -0.9659258127212524
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "CollectorArc",
+   "label": "Collector_14",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.25881895422935486,
+    -0.0,
+    -0.0,
+    -0.9659258127212524
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "WebSpoke",
+   "label": "CableSpoke_14",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.25881895422935486,
+    -0.0,
+    -0.0,
+    -0.9659258127212524
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "RadialDock",
+   "label": "PortArm_14",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    -13.85640811920166,
+    -7.999997138977051,
+    0.0
+   ],
+   "q": [
+    0.25881895422935486,
+    -0.0,
+    -0.0,
+    -0.9659258127212524
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Rim",
+   "label": "Rail_15",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.38268333673477173,
+    -0.0,
+    -0.0,
+    -0.9238795638084412
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PalletStrip0",
+   "label": "Bay_15",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.38268333673477173,
+    -0.0,
+    -0.0,
+    -0.9238795638084412
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Peripheral",
+   "label": "RadialSplice_15",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.38268333673477173,
+    -0.0,
+    -0.0,
+    -0.9238795638084412
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PressureArc",
+   "label": "Habitat_15",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.38268333673477173,
+    -0.0,
+    -0.0,
+    -0.9238795638084412
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "CollectorArc",
+   "label": "Collector_15",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.38268333673477173,
+    -0.0,
+    -0.0,
+    -0.9238795638084412
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "WebSpoke",
+   "label": "CableSpoke_15",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.38268333673477173,
+    -0.0,
+    -0.0,
+    -0.9238795638084412
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Rim",
+   "label": "Rail_16",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.5000000596046448,
+    -0.0,
+    -0.0,
+    -0.8660253882408142
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PalletStrip0",
+   "label": "Bay_16",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.5000000596046448,
+    -0.0,
+    -0.0,
+    -0.8660253882408142
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Umbilical",
+   "label": "Bundle_2",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.5000000596046448,
+    -0.0,
+    -0.0,
+    -0.8660253882408142
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Peripheral",
+   "label": "RadialSplice_16",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.5000000596046448,
+    -0.0,
+    -0.0,
+    -0.8660253882408142
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PressureArc",
+   "label": "Habitat_16",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.5000000596046448,
+    -0.0,
+    -0.0,
+    -0.8660253882408142
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "CollectorArc",
+   "label": "Collector_16",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.5000000596046448,
+    -0.0,
+    -0.0,
+    -0.8660253882408142
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "WebSpoke",
+   "label": "CableSpoke_16",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.5000000596046448,
+    -0.0,
+    -0.0,
+    -0.8660253882408142
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "ElevatorSpoke",
+   "label": "Transfer_2",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.5000000596046448,
+    -0.0,
+    -0.0,
+    -0.8660253882408142
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "LongCell",
+   "label": "Array_16",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    -7.499997615814209,
+    -12.990382194519043,
+    0.0
+   ],
+   "q": [
+    0.5000000596046448,
+    -0.0,
+    -0.0,
+    -0.8660253882408142
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Rim",
+   "label": "Rail_17",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.6087613105773926,
+    -0.0,
+    -0.0,
+    -0.7933534383773804
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PalletStrip2",
+   "label": "Bay_17",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.6087613105773926,
+    -0.0,
+    -0.0,
+    -0.7933534383773804
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PressureArc",
+   "label": "Habitat_17",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.6087613105773926,
+    -0.0,
+    -0.0,
+    -0.7933534383773804
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "CollectorArc",
+   "label": "Collector_17",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.6087613105773926,
+    -0.0,
+    -0.0,
+    -0.7933534383773804
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "WebSpoke",
+   "label": "CableSpoke_17",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.6087613105773926,
+    -0.0,
+    -0.0,
+    -0.7933534383773804
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Rim",
+   "label": "Rail_18",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    -0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PalletStrip1",
+   "label": "Bay_18",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    -0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Peripheral",
+   "label": "RadialSplice_18",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    -0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PressureArc",
+   "label": "Habitat_18",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    -0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "CollectorArc",
+   "label": "Collector_18",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    -0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "WebSpoke",
+   "label": "CableSpoke_18",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    -0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "RadialDock",
+   "label": "PortArm_18",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    1.2079664202246931e-06,
+    -16.0,
+    0.0
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    -0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Rim",
+   "label": "Rail_19",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7933531999588013,
+    0.0,
+    0.0,
+    -0.6087616086006165
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PalletStrip0",
+   "label": "Bay_19",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7933531999588013,
+    0.0,
+    0.0,
+    -0.6087616086006165
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Peripheral",
+   "label": "RadialSplice_19",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7933531999588013,
+    0.0,
+    0.0,
+    -0.6087616086006165
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PressureArc",
+   "label": "Habitat_19",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7933531999588013,
+    0.0,
+    0.0,
+    -0.6087616086006165
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "CollectorArc",
+   "label": "Collector_19",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7933531999588013,
+    0.0,
+    0.0,
+    -0.6087616086006165
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "WebSpoke",
+   "label": "CableSpoke_19",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7933531999588013,
+    0.0,
+    0.0,
+    -0.6087616086006165
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Rim",
+   "label": "Rail_20",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8660253882408142,
+    0.0,
+    0.0,
+    -0.5
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PalletStrip0",
+   "label": "Bay_20",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8660253882408142,
+    0.0,
+    0.0,
+    -0.5
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Peripheral",
+   "label": "RadialSplice_20",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8660253882408142,
+    0.0,
+    0.0,
+    -0.5
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PressureArc",
+   "label": "Habitat_20",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8660253882408142,
+    0.0,
+    0.0,
+    -0.5
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "CollectorArc",
+   "label": "Collector_20",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8660253882408142,
+    0.0,
+    0.0,
+    -0.5
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "WebSpoke",
+   "label": "CableSpoke_20",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8660253882408142,
+    0.0,
+    0.0,
+    -0.5
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "RadialDock",
+   "label": "PortArm_20",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    7.999999523162842,
+    -13.856407165527344,
+    0.0
+   ],
+   "q": [
+    0.8660253882408142,
+    0.0,
+    0.0,
+    -0.5
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Rim",
+   "label": "Rail_21",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9238794445991516,
+    0.0,
+    0.0,
+    -0.3826836943626404
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PalletStrip2",
+   "label": "Bay_21",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9238794445991516,
+    0.0,
+    0.0,
+    -0.3826836943626404
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PressureArc",
+   "label": "Habitat_21",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9238794445991516,
+    0.0,
+    0.0,
+    -0.3826836943626404
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "CollectorArc",
+   "label": "Collector_21",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9238794445991516,
+    0.0,
+    0.0,
+    -0.3826836943626404
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "WebSpoke",
+   "label": "CableSpoke_21",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9238794445991516,
+    0.0,
+    0.0,
+    -0.3826836943626404
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Rim",
+   "label": "Rail_22",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9659258127212524,
+    0.0,
+    0.0,
+    -0.2588191032409668
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PalletStrip1",
+   "label": "Bay_22",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9659258127212524,
+    0.0,
+    0.0,
+    -0.2588191032409668
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Peripheral",
+   "label": "RadialSplice_22",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9659258127212524,
+    0.0,
+    0.0,
+    -0.2588191032409668
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PressureArc",
+   "label": "Habitat_22",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9659258127212524,
+    0.0,
+    0.0,
+    -0.2588191032409668
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "CollectorArc",
+   "label": "Collector_22",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9659258127212524,
+    0.0,
+    0.0,
+    -0.2588191032409668
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "WebSpoke",
+   "label": "CableSpoke_22",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9659258127212524,
+    0.0,
+    0.0,
+    -0.2588191032409668
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "LongCell",
+   "label": "Array_22",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    12.99038028717041,
+    -7.500001907348633,
+    0.0
+   ],
+   "q": [
+    0.9659258127212524,
+    0.0,
+    0.0,
+    -0.2588191032409668
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Rim",
+   "label": "Rail_23",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9914448857307434,
+    0.0,
+    0.0,
+    -0.13052606582641602
+   ],
+   "s": [
+    0.9999999403953552,
+    0.9999999403953552,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PalletStrip0",
+   "label": "Bay_23",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9914448857307434,
+    0.0,
+    0.0,
+    -0.13052606582641602
+   ],
+   "s": [
+    0.9999999403953552,
+    0.9999999403953552,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "Peripheral",
+   "label": "RadialSplice_23",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9914448857307434,
+    0.0,
+    0.0,
+    -0.13052606582641602
+   ],
+   "s": [
+    0.9999999403953552,
+    0.9999999403953552,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "PressureArc",
+   "label": "Habitat_23",
+   "parent": "Spin_Habitat",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9914448857307434,
+    0.0,
+    0.0,
+    -0.13052606582641602
+   ],
+   "s": [
+    0.9999999403953552,
+    0.9999999403953552,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "CollectorArc",
+   "label": "Collector_23",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9914448857307434,
+    0.0,
+    0.0,
+    -0.13052606582641602
+   ],
+   "s": [
+    0.9999999403953552,
+    0.9999999403953552,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  },
+  {
+   "key": "WebSpoke",
+   "label": "CableSpoke_23",
+   "parent": "Spin_Collector",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9914448857307434,
+    0.0,
+    0.0,
+    -0.13052606582641602
+   ],
+   "s": [
+    0.9999999403953552,
+    0.9999999403953552,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Wheel"
+  }
+ ]
+}

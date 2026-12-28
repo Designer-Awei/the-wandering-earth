@@ -1,0 +1,5115 @@
+{
+ "code": "LFT-02",
+ "source": "Blender/Machinery/LFT/LFT_02_Railcar.blend",
+ "meshes": {
+  "Sled": {
+   "name": "SM_LFT_02_Sled",
+   "slots": [
+    "Petrol",
+    "Titan",
+    "Satin",
+    "Recess",
+    "Iron",
+    "Etched",
+    "Warm",
+    "Slate",
+    "Marker",
+    "Nickel",
+    "Tar",
+    "Steel",
+    "Graphite",
+    "WhiteTube",
+    "Safety",
+    "Carmine",
+    "Soot",
+    "CapSeal",
+    "Ceramic",
+    "Ivory",
+    "Stencil"
+   ],
+   "collision": "complex",
+   "sockets": {},
+   "file": "Exports/Machinery/LFT/SM_LFT_02_Sled.fbx"
+  },
+  "Shoe": {
+   "name": "SM_LFT_02_Shoe",
+   "slots": [
+    "Iron",
+    "Slate",
+    "Petrol",
+    "FlightMetal",
+    "Titan",
+    "Baffle",
+    "Inconel",
+    "Soot",
+    "CapSeal",
+    "Ceramic",
+    "Etched",
+    "Safety",
+    "Satin",
+    "RailLamp"
+   ],
+   "collision": "complex",
+   "sockets": {
+    "Lock_Face": [
+     0,
+     0.751,
+     0
+    ]
+   },
+   "file": "Exports/Machinery/LFT/SM_LFT_02_Shoe.fbx"
+  },
+  "Rail": {
+   "name": "SM_LFT_02_Rail",
+   "slots": [
+    "Petrol",
+    "Titan",
+    "Etched",
+    "Soot",
+    "Safety",
+    "Iron",
+    "Slate",
+    "Ceramic"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Machinery/LFT/SM_LFT_02_Rail.fbx"
+  },
+  "Ribbon": {
+   "name": "SM_LFT_02_Ribbon",
+   "slots": [
+    "Petrol",
+    "Etched",
+    "Iron"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Machinery/LFT/SM_LFT_02_Ribbon.fbx"
+  },
+  "Stay": {
+   "name": "SM_LFT_02_Stay",
+   "slots": [
+    "Petrol",
+    "Etched"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Machinery/LFT/SM_LFT_02_Stay.fbx"
+  },
+  "Bridle": {
+   "name": "SM_LFT_02_Bridle",
+   "slots": [
+    "Iron",
+    "Petrol",
+    "Titan",
+    "Etched"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Machinery/LFT/SM_LFT_02_Bridle.fbx"
+  },
+  "TorusDeck": {
+   "name": "SM_LFT_02_TorusDeck",
+   "slots": [
+    "Petrol",
+    "Iron",
+    "Satin",
+    "Slate",
+    "Etched",
+    "Titan",
+    "Safety",
+    "Recess",
+    "Soot",
+    "Carmine",
+    "Tube",
+    "Ceramic",
+    "BlackGlass"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Machinery/LFT/SM_LFT_02_TorusDeck.fbx"
+  },
+  "Skywalk": {
+   "name": "SM_LFT_02_Skywalk",
+   "slots": [
+    "Petrol",
+    "Titan",
+    "Slate",
+    "Soot",
+    "Etched",
+    "Iron",
+    "Satin"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Machinery/LFT/SM_LFT_02_Skywalk.fbx"
+  },
+  "ServiceBay": {
+   "name": "SM_LFT_02_ServiceBay",
+   "slots": [
+    "Slate",
+    "Etched",
+    "Satin",
+    "Soot",
+    "Petrol",
+    "Iron",
+    "Titan",
+    "Safety",
+    "Recess",
+    "BlackGlass",
+    "Tube",
+    "Warning"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Machinery/LFT/SM_LFT_02_ServiceBay.fbx"
+  },
+  "Coupling": {
+   "name": "SM_LFT_02_Coupling",
+   "slots": [
+    "Slate",
+    "Titan",
+    "Iron",
+    "Etched",
+    "Recess",
+    "Satin",
+    "Soot"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Machinery/LFT/SM_LFT_02_Coupling.fbx"
+  },
+  "Suspension": {
+   "name": "SM_LFT_02_Suspension",
+   "slots": [
+    "Iron",
+    "Petrol",
+    "Titan",
+    "Etched",
+    "Soot"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Machinery/LFT/SM_LFT_02_Suspension.fbx"
+  },
+  "LiftHouse": {
+   "name": "SM_LFT_02_LiftHouse",
+   "slots": [
+    "Satin",
+    "Titan",
+    "Recess",
+    "Iron",
+    "Etched",
+    "Slate",
+    "Ceramic",
+    "Soot",
+    "BlackGlass",
+    "Tube",
+    "Petrol",
+    "Warning"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Machinery/LFT/SM_LFT_02_LiftHouse.fbx"
+  },
+  "Outreach": {
+   "name": "SM_LFT_02_Outreach",
+   "slots": [
+    "Petrol",
+    "Satin",
+    "Ceramic",
+    "Iron",
+    "Etched",
+    "Titan",
+    "Soot",
+    "Recess",
+    "Carmine",
+    "Warning",
+    "Slate",
+    "Safety"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Machinery/LFT/SM_LFT_02_Outreach.fbx"
+  },
+  "Mooring": {
+   "name": "SM_LFT_02_Mooring",
+   "slots": [
+    "Iron",
+    "Soot",
+    "Ceramic",
+    "Satin",
+    "Etched",
+    "Slate",
+    "Petrol",
+    "Titan"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Machinery/LFT/SM_LFT_02_Mooring.fbx"
+  },
+  "Pier": {
+   "name": "SM_LFT_02_Pier",
+   "slots": [
+    "Iron",
+    "Recess",
+    "Slate",
+    "Petrol",
+    "Ceramic",
+    "Etched"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Machinery/LFT/SM_LFT_02_Pier.fbx"
+  },
+  "District": {
+   "name": "SM_LFT_02_District",
+   "slots": [
+    "WetYard",
+    "Iron",
+    "Satin",
+    "Petrol",
+    "HarborStone",
+    "SeaWall",
+    "Tube"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Machinery/LFT/SM_LFT_02_District.fbx"
+  },
+  "Surveyor": {
+   "name": "SM_LFT_02_Surveyor",
+   "slots": [
+    "Satin",
+    "Etched",
+    "BlackGlass",
+    "Titan",
+    "Carmine",
+    "Slate",
+    "Iron",
+    "Soot",
+    "Ceramic",
+    "Tube",
+    "Recess"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Machinery/LFT/SM_LFT_02_Surveyor.fbx"
+  },
+  "Vortices": {
+   "name": "SM_LFT_02_Vortices",
+   "slots": [
+    "Condensate",
+    "Streamers"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Machinery/LFT/SM_LFT_02_Vortices.fbx"
+  },
+  "CrossGallery": {
+   "name": "SM_LFT_02_CrossGallery",
+   "slots": [
+    "Iron",
+    "Etched",
+    "Baffle",
+    "Titan",
+    "GripPaint",
+    "Petrol",
+    "Slate",
+    "Tube",
+    "Satin",
+    "Ceramic",
+    "Safety",
+    "Bonded",
+    "Soot"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Machinery/LFT/SM_LFT_02_CrossGallery.fbx"
+  },
+  "Apron": {
+   "name": "SM_LFT_02_Apron",
+   "slots": [
+    "Slate",
+    "Ceramic",
+    "Safety",
+    "Iron",
+    "Etched",
+    "Petrol",
+    "Inconel",
+    "Titan",
+    "GripPaint",
+    "Tube"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Machinery/LFT/SM_LFT_02_Apron.fbx"
+  },
+  "QuayBase": {
+   "name": "SM_LFT_02_QuayBase",
+   "slots": [
+    "Iron",
+    "Etched",
+    "Slate",
+    "Inconel",
+    "Petrol",
+    "Satin",
+    "Carmine",
+    "Titan",
+    "Safety",
+    "Baffle",
+    "Ceramic",
+    "BlackGlass",
+    "WhiteTube",
+    "Soot",
+    "Tube"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Machinery/LFT/SM_LFT_02_QuayBase.fbx"
+  },
+  "QuayFrame": {
+   "name": "SM_LFT_02_QuayFrame",
+   "slots": [
+    "Iron",
+    "Etched",
+    "Slate",
+    "Inconel",
+    "Petrol",
+    "Satin",
+    "Carmine",
+    "Titan",
+    "Safety",
+    "Baffle",
+    "Ceramic",
+    "BlackGlass",
+    "WhiteTube",
+    "Soot",
+    "Tube"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Machinery/LFT/SM_LFT_02_QuayFrame.fbx"
+  },
+  "FeedHead_R": {
+   "name": "SM_LFT_02_FeedHead_R",
+   "slots": [
+    "Titan",
+    "Etched",
+    "Petrol",
+    "Inconel",
+    "Iron",
+    "GripPaint",
+    "Satin",
+    "Baffle",
+    "FlightMetal",
+    "Bonded",
+    "Tube",
+    "CapSeal",
+    "Warning",
+    "Service",
+    "Safety",
+    "Soot"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Machinery/LFT/SM_LFT_02_FeedHead_R.fbx"
+  },
+  "FeedHead_R_Sleeve": {
+   "name": "SM_LFT_02_FeedHead_R_Sleeve",
+   "slots": [
+    "Petrol",
+    "Iron",
+    "GripPaint",
+    "Carmine",
+    "Slate",
+    "Etched",
+    "Baffle",
+    "Tube"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Machinery/LFT/SM_LFT_02_FeedHead_R_Sleeve.fbx"
+  },
+  "FeedHead_L": {
+   "name": "SM_LFT_02_FeedHead_L",
+   "slots": [
+    "Titan",
+    "Etched",
+    "Petrol",
+    "Inconel",
+    "Iron",
+    "GripPaint",
+    "Satin",
+    "Baffle",
+    "FlightMetal",
+    "Bonded",
+    "Tube",
+    "CapSeal",
+    "Warning",
+    "Service",
+    "Safety",
+    "Soot"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Machinery/LFT/SM_LFT_02_FeedHead_L.fbx"
+  },
+  "FeedHead_L_Sleeve": {
+   "name": "SM_LFT_02_FeedHead_L_Sleeve",
+   "slots": [
+    "Petrol",
+    "Iron",
+    "GripPaint",
+    "Carmine",
+    "Slate",
+    "Etched",
+    "Baffle",
+    "Tube"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Machinery/LFT/SM_LFT_02_FeedHead_L_Sleeve.fbx"
+  },
+  "TransferCable": {
+   "name": "SM_LFT_02_TransferCable",
+   "slots": [
+    "Iron",
+    "Etched"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Machinery/LFT/SM_LFT_02_TransferCable.fbx"
+  },
+  "HighClamps": {
+   "name": "SM_LFT_02_HighClamps",
+   "slots": [
+    "Iron",
+    "Titan",
+    "Etched",
+    "Safety",
+    "Petrol"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Machinery/LFT/SM_LFT_02_HighClamps.fbx"
+  },
+  "PressureFerry": {
+   "name": "SM_LFT_02_PressureFerry",
+   "slots": [
+    "Petrol",
+    "Etched",
+    "Iron",
+    "Satin",
+    "Recess",
+    "BlackGlass",
+    "WhiteTube",
+    "Ceramic",
+    "Slate",
+    "Carmine",
+    "Baffle",
+    "Service",
+    "Tube",
+    "Safety",
+    "Inconel",
+    "Warning"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Machinery/LFT/SM_LFT_02_PressureFerry.fbx"
+  },
+  "Exchange": {
+   "name": "SM_LFT_02_Exchange",
+   "slots": [
+    "Slate",
+    "Etched",
+    "Titan",
+    "Iron",
+    "Petrol",
+    "Safety",
+    "Satin",
+    "Carmine",
+    "Warm",
+    "Baffle",
+    "Tube",
+    "Recess",
+    "WhiteTube",
+    "Ceramic",
+    "Warning"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Machinery/LFT/SM_LFT_02_Exchange.fbx"
+  }
+ },
+ "instances": [
+  {
+   "key": "Sled",
+   "label": "Sled",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoe",
+   "label": "Lock_-1_0",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    -7.182000160217285,
+    0.46000000834465027
+   ],
+   "q": [
+    4.371138828673793e-08,
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoe",
+   "label": "Lock_-1_1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    -7.182000160217285,
+    4.821000099182129
+   ],
+   "q": [
+    4.371138828673793e-08,
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoe",
+   "label": "Lock_1_0",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    7.182000160217285,
+    0.46000000834465027
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Shoe",
+   "label": "Lock_1_1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    7.182000160217285,
+    4.821000099182129
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail",
+   "label": "Mag_-1_-7",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    -8.437999725341797,
+    -87.4000015258789
+   ],
+   "q": [
+    4.371138828673793e-08,
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail",
+   "label": "Mag_-1_-6",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    -8.437999725341797,
+    -75.4000015258789
+   ],
+   "q": [
+    4.371138828673793e-08,
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail",
+   "label": "Mag_-1_-5",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    -8.437999725341797,
+    -63.400001525878906
+   ],
+   "q": [
+    4.371138828673793e-08,
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail",
+   "label": "Mag_-1_-4",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    -8.437999725341797,
+    -51.400001525878906
+   ],
+   "q": [
+    4.371138828673793e-08,
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail",
+   "label": "Mag_-1_-3",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    -8.437999725341797,
+    -39.400001525878906
+   ],
+   "q": [
+    4.371138828673793e-08,
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail",
+   "label": "Mag_-1_-2",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    -8.437999725341797,
+    -27.399999618530273
+   ],
+   "q": [
+    4.371138828673793e-08,
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail",
+   "label": "Mag_-1_-1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    -8.437999725341797,
+    -15.399999618530273
+   ],
+   "q": [
+    4.371138828673793e-08,
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail",
+   "label": "Mag_-1_0",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    -8.437999725341797,
+    -3.4000000953674316
+   ],
+   "q": [
+    4.371138828673793e-08,
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail",
+   "label": "Mag_-1_1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    -8.437999725341797,
+    8.600000381469727
+   ],
+   "q": [
+    4.371138828673793e-08,
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail",
+   "label": "Mag_-1_2",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    -8.437999725341797,
+    20.600000381469727
+   ],
+   "q": [
+    4.371138828673793e-08,
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail",
+   "label": "Mag_-1_3",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    -8.437999725341797,
+    32.599998474121094
+   ],
+   "q": [
+    4.371138828673793e-08,
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail",
+   "label": "Mag_-1_4",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    -8.437999725341797,
+    44.599998474121094
+   ],
+   "q": [
+    4.371138828673793e-08,
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail",
+   "label": "Mag_-1_5",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    -8.437999725341797,
+    56.599998474121094
+   ],
+   "q": [
+    4.371138828673793e-08,
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail",
+   "label": "Mag_-1_6",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    -8.437999725341797,
+    68.5999984741211
+   ],
+   "q": [
+    4.371138828673793e-08,
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail",
+   "label": "Mag_-1_7",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    -8.437999725341797,
+    80.5999984741211
+   ],
+   "q": [
+    4.371138828673793e-08,
+    -0.0,
+    -0.0,
+    -1.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Ribbon",
+   "label": "Reach_-1_-1",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -0.5139999985694885,
+    -8.437999725341797,
+    -715.885009765625
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Ribbon",
+   "label": "Reach_-1_1",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -0.5139999985694885,
+    -8.437999725341797,
+    721.0850219726562
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Stay",
+   "label": "Outer_-1_0",
+   "parent": null,
+   "movable": false,
+   "p": [
+    5.177000045776367,
+    -5.729000091552734,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Stay",
+   "label": "Outer_-1_1",
+   "parent": null,
+   "movable": false,
+   "p": [
+    5.7210001945495605,
+    -6.098999977111816,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail",
+   "label": "Mag_1_-7",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    8.437999725341797,
+    -87.4000015258789
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail",
+   "label": "Mag_1_-6",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    8.437999725341797,
+    -75.4000015258789
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail",
+   "label": "Mag_1_-5",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    8.437999725341797,
+    -63.400001525878906
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail",
+   "label": "Mag_1_-4",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    8.437999725341797,
+    -51.400001525878906
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail",
+   "label": "Mag_1_-3",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    8.437999725341797,
+    -39.400001525878906
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail",
+   "label": "Mag_1_-2",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    8.437999725341797,
+    -27.399999618530273
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail",
+   "label": "Mag_1_-1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    8.437999725341797,
+    -15.399999618530273
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail",
+   "label": "Mag_1_0",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    8.437999725341797,
+    -3.4000000953674316
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail",
+   "label": "Mag_1_1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    8.437999725341797,
+    8.600000381469727
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail",
+   "label": "Mag_1_2",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    8.437999725341797,
+    20.600000381469727
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail",
+   "label": "Mag_1_3",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    8.437999725341797,
+    32.599998474121094
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail",
+   "label": "Mag_1_4",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    8.437999725341797,
+    44.599998474121094
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail",
+   "label": "Mag_1_5",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    8.437999725341797,
+    56.599998474121094
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail",
+   "label": "Mag_1_6",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    8.437999725341797,
+    68.5999984741211
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Rail",
+   "label": "Mag_1_7",
+   "parent": null,
+   "movable": true,
+   "p": [
+    -0.5139999985694885,
+    8.437999725341797,
+    80.5999984741211
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Ribbon",
+   "label": "Reach_1_-1",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -0.5139999985694885,
+    8.437999725341797,
+    -715.885009765625
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Ribbon",
+   "label": "Reach_1_1",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -0.5139999985694885,
+    8.437999725341797,
+    721.0850219726562
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Stay",
+   "label": "Outer_1_0",
+   "parent": null,
+   "movable": false,
+   "p": [
+    5.177000045776367,
+    5.729000091552734,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Stay",
+   "label": "Outer_1_1",
+   "parent": null,
+   "movable": false,
+   "p": [
+    5.7210001945495605,
+    6.098999977111816,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Bridle",
+   "label": "Bridle",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Suspension",
+   "label": "Suspension",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -171.8000030517578
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Skywalk",
+   "label": "Foot_0_0",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -171.8000030517578
+   ],
+   "q": [
+    0.9659258127212524,
+    0.0,
+    0.0,
+    0.2588191032409668
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "TorusDeck",
+   "label": "Torus_0_0",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -171.8000030517578
+   ],
+   "q": [
+    0.9659258127212524,
+    0.0,
+    0.0,
+    0.2588191032409668
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "ServiceBay",
+   "label": "Haul_0_0",
+   "parent": null,
+   "movable": true,
+   "p": [
+    527.6314086914062,
+    200.5,
+    -170.57000732421875
+   ],
+   "q": [
+    0.9659258127212524,
+    0.0,
+    0.0,
+    0.2588191032409668
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Skywalk",
+   "label": "Foot_0_1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -171.8000030517578
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "TorusDeck",
+   "label": "Torus_0_1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -171.8000030517578
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Skywalk",
+   "label": "Foot_0_2",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -171.8000030517578
+   ],
+   "q": [
+    0.25881919264793396,
+    0.0,
+    0.0,
+    0.9659257531166077
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "TorusDeck",
+   "label": "Torus_0_2",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -171.8000030517578
+   ],
+   "q": [
+    0.25881919264793396,
+    0.0,
+    0.0,
+    0.9659257531166077
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "ServiceBay",
+   "label": "Haul_0_2",
+   "parent": null,
+   "movable": true,
+   "p": [
+    432.3686218261719,
+    200.50001525878906,
+    -170.57000732421875
+   ],
+   "q": [
+    0.25881919264793396,
+    0.0,
+    0.0,
+    0.9659257531166077
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Skywalk",
+   "label": "Foot_0_3",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -171.8000030517578
+   ],
+   "q": [
+    0.25881895422935486,
+    -0.0,
+    -0.0,
+    -0.9659258127212524
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "TorusDeck",
+   "label": "Torus_0_3",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -171.8000030517578
+   ],
+   "q": [
+    0.25881895422935486,
+    -0.0,
+    -0.0,
+    -0.9659258127212524
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "ServiceBay",
+   "label": "Haul_0_3",
+   "parent": null,
+   "movable": true,
+   "p": [
+    432.36859130859375,
+    145.50001525878906,
+    -170.57000732421875
+   ],
+   "q": [
+    0.25881895422935486,
+    -0.0,
+    -0.0,
+    -0.9659258127212524
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Skywalk",
+   "label": "Foot_0_4",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -171.8000030517578
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    -0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "TorusDeck",
+   "label": "Torus_0_4",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -171.8000030517578
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    -0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "ServiceBay",
+   "label": "Haul_0_4",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    118.0,
+    -170.57000732421875
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    -0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Skywalk",
+   "label": "Foot_0_5",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -171.8000030517578
+   ],
+   "q": [
+    0.9659258127212524,
+    0.0,
+    0.0,
+    -0.2588191032409668
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "TorusDeck",
+   "label": "Torus_0_5",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -171.8000030517578
+   ],
+   "q": [
+    0.9659258127212524,
+    0.0,
+    0.0,
+    -0.2588191032409668
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Skywalk",
+   "label": "Foot_1_0",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -77.80000305175781
+   ],
+   "q": [
+    0.9659258127212524,
+    0.0,
+    0.0,
+    0.2588191032409668
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "ServiceBay",
+   "label": "Haul_1_0",
+   "parent": null,
+   "movable": true,
+   "p": [
+    527.6314086914062,
+    200.5,
+    -76.56999969482422
+   ],
+   "q": [
+    0.9659258127212524,
+    0.0,
+    0.0,
+    0.2588191032409668
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Skywalk",
+   "label": "Foot_1_1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -77.80000305175781
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "TorusDeck",
+   "label": "Torus_1_1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -77.80000305175781
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Skywalk",
+   "label": "Foot_1_2",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -77.80000305175781
+   ],
+   "q": [
+    0.25881919264793396,
+    0.0,
+    0.0,
+    0.9659257531166077
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "TorusDeck",
+   "label": "Torus_1_2",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -77.80000305175781
+   ],
+   "q": [
+    0.25881919264793396,
+    0.0,
+    0.0,
+    0.9659257531166077
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "ServiceBay",
+   "label": "Haul_1_2",
+   "parent": null,
+   "movable": true,
+   "p": [
+    432.3686218261719,
+    200.50001525878906,
+    -76.56999969482422
+   ],
+   "q": [
+    0.25881919264793396,
+    0.0,
+    0.0,
+    0.9659257531166077
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Skywalk",
+   "label": "Foot_1_3",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -77.80000305175781
+   ],
+   "q": [
+    0.25881895422935486,
+    -0.0,
+    -0.0,
+    -0.9659258127212524
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "ServiceBay",
+   "label": "Haul_1_3",
+   "parent": null,
+   "movable": true,
+   "p": [
+    432.36859130859375,
+    145.50001525878906,
+    -76.56999969482422
+   ],
+   "q": [
+    0.25881895422935486,
+    -0.0,
+    -0.0,
+    -0.9659258127212524
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Skywalk",
+   "label": "Foot_1_4",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -77.80000305175781
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    -0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "TorusDeck",
+   "label": "Torus_1_4",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -77.80000305175781
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    -0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "ServiceBay",
+   "label": "Haul_1_4",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    118.0,
+    -76.56999969482422
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    -0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Skywalk",
+   "label": "Foot_1_5",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -77.80000305175781
+   ],
+   "q": [
+    0.9659258127212524,
+    0.0,
+    0.0,
+    -0.2588191032409668
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "TorusDeck",
+   "label": "Torus_1_5",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -77.80000305175781
+   ],
+   "q": [
+    0.9659258127212524,
+    0.0,
+    0.0,
+    -0.2588191032409668
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Skywalk",
+   "label": "Foot_2_0",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -509.79998779296875
+   ],
+   "q": [
+    0.9659258127212524,
+    0.0,
+    0.0,
+    0.2588191032409668
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "ServiceBay",
+   "label": "Haul_2_0",
+   "parent": null,
+   "movable": true,
+   "p": [
+    527.6314086914062,
+    200.5,
+    -508.5699768066406
+   ],
+   "q": [
+    0.9659258127212524,
+    0.0,
+    0.0,
+    0.2588191032409668
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Skywalk",
+   "label": "Foot_2_1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -509.79998779296875
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "TorusDeck",
+   "label": "Torus_2_1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -509.79998779296875
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Skywalk",
+   "label": "Foot_2_2",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -509.79998779296875
+   ],
+   "q": [
+    0.25881919264793396,
+    0.0,
+    0.0,
+    0.9659257531166077
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "TorusDeck",
+   "label": "Torus_2_2",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -509.79998779296875
+   ],
+   "q": [
+    0.25881919264793396,
+    0.0,
+    0.0,
+    0.9659257531166077
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "ServiceBay",
+   "label": "Haul_2_2",
+   "parent": null,
+   "movable": true,
+   "p": [
+    432.3686218261719,
+    200.50001525878906,
+    -508.5699768066406
+   ],
+   "q": [
+    0.25881919264793396,
+    0.0,
+    0.0,
+    0.9659257531166077
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Skywalk",
+   "label": "Foot_2_3",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -509.79998779296875
+   ],
+   "q": [
+    0.25881895422935486,
+    -0.0,
+    -0.0,
+    -0.9659258127212524
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "ServiceBay",
+   "label": "Haul_2_3",
+   "parent": null,
+   "movable": true,
+   "p": [
+    432.36859130859375,
+    145.50001525878906,
+    -508.5699768066406
+   ],
+   "q": [
+    0.25881895422935486,
+    -0.0,
+    -0.0,
+    -0.9659258127212524
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Skywalk",
+   "label": "Foot_2_4",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -509.79998779296875
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    -0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "TorusDeck",
+   "label": "Torus_2_4",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -509.79998779296875
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    -0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "ServiceBay",
+   "label": "Haul_2_4",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    118.0,
+    -508.5699768066406
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    -0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Skywalk",
+   "label": "Foot_2_5",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -509.79998779296875
+   ],
+   "q": [
+    0.9659258127212524,
+    0.0,
+    0.0,
+    -0.2588191032409668
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "TorusDeck",
+   "label": "Torus_2_5",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    -509.79998779296875
+   ],
+   "q": [
+    0.9659258127212524,
+    0.0,
+    0.0,
+    -0.2588191032409668
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Skywalk",
+   "label": "Foot_3_0",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    239.1999969482422
+   ],
+   "q": [
+    0.9659258127212524,
+    0.0,
+    0.0,
+    0.2588191032409668
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Skywalk",
+   "label": "Foot_3_1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    239.1999969482422
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "TorusDeck",
+   "label": "Torus_3_1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    239.1999969482422
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Skywalk",
+   "label": "Foot_3_2",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    239.1999969482422
+   ],
+   "q": [
+    0.25881919264793396,
+    0.0,
+    0.0,
+    0.9659257531166077
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "TorusDeck",
+   "label": "Torus_3_2",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    239.1999969482422
+   ],
+   "q": [
+    0.25881919264793396,
+    0.0,
+    0.0,
+    0.9659257531166077
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Skywalk",
+   "label": "Foot_3_3",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    239.1999969482422
+   ],
+   "q": [
+    0.25881895422935486,
+    -0.0,
+    -0.0,
+    -0.9659258127212524
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Skywalk",
+   "label": "Foot_3_4",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    239.1999969482422
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    -0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "TorusDeck",
+   "label": "Torus_3_4",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    239.1999969482422
+   ],
+   "q": [
+    0.7071068286895752,
+    0.0,
+    0.0,
+    -0.7071067094802856
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Skywalk",
+   "label": "Foot_3_5",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    239.1999969482422
+   ],
+   "q": [
+    0.9659258127212524,
+    0.0,
+    0.0,
+    -0.2588191032409668
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "TorusDeck",
+   "label": "Torus_3_5",
+   "parent": null,
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    239.1999969482422
+   ],
+   "q": [
+    0.9659258127212524,
+    0.0,
+    0.0,
+    -0.2588191032409668
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Coupling",
+   "label": "Link_0",
+   "parent": null,
+   "movable": true,
+   "p": [
+    528.4083251953125,
+    185.51547241210938,
+    -170.57000732421875
+   ],
+   "q": [
+    0.9920095205307007,
+    0.0,
+    0.0,
+    0.12616290152072906
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Coupling",
+   "label": "UpperLink_0",
+   "parent": null,
+   "movable": true,
+   "p": [
+    528.4083251953125,
+    185.51547241210938,
+    -78.80000305175781
+   ],
+   "q": [
+    0.9920095205307007,
+    0.0,
+    0.0,
+    0.12616290152072906
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Coupling",
+   "label": "Link_1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    509.0381164550781,
+    213.7036590576172,
+    -170.57000732421875
+   ],
+   "q": [
+    0.8890337944030762,
+    0.0,
+    0.0,
+    0.45784154534339905
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Coupling",
+   "label": "Link_2",
+   "parent": null,
+   "movable": true,
+   "p": [
+    476.0806579589844,
+    222.84616088867188,
+    -170.57000732421875
+   ],
+   "q": [
+    0.6788274049758911,
+    0.0,
+    0.0,
+    0.7342978715896606
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Coupling",
+   "label": "Link_3",
+   "parent": null,
+   "movable": true,
+   "p": [
+    444.9571228027344,
+    208.66506958007812,
+    -170.57000732421875
+   ],
+   "q": [
+    0.3867444396018982,
+    0.0,
+    0.0,
+    0.9221869111061096
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Coupling",
+   "label": "UpperLink_3",
+   "parent": null,
+   "movable": true,
+   "p": [
+    444.9571228027344,
+    208.66506958007812,
+    -78.80000305175781
+   ],
+   "q": [
+    0.3867444396018982,
+    0.0,
+    0.0,
+    0.9221869111061096
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Coupling",
+   "label": "Link_4",
+   "parent": null,
+   "movable": true,
+   "p": [
+    430.23052978515625,
+    177.79591369628906,
+    -170.57000732421875
+   ],
+   "q": [
+    0.04801448434591293,
+    0.0,
+    0.0,
+    0.9988466501235962
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Coupling",
+   "label": "Link_5",
+   "parent": null,
+   "movable": true,
+   "p": [
+    438.7916259765625,
+    144.68270874023438,
+    -170.57000732421875
+   ],
+   "q": [
+    0.2965066432952881,
+    -0.0,
+    -0.0,
+    -0.9550307989120483
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Coupling",
+   "label": "Link_6",
+   "parent": null,
+   "movable": true,
+   "p": [
+    466.6345520019531,
+    124.8194580078125,
+    -170.57000732421875
+   ],
+   "q": [
+    0.6052649021148682,
+    -0.0,
+    -0.0,
+    -0.7960241436958313
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Coupling",
+   "label": "UpperLink_6",
+   "parent": null,
+   "movable": true,
+   "p": [
+    466.6345520019531,
+    124.8194580078125,
+    -78.80000305175781
+   ],
+   "q": [
+    0.6052649021148682,
+    -0.0,
+    -0.0,
+    -0.7960241436958313
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Coupling",
+   "label": "Link_7",
+   "parent": null,
+   "movable": true,
+   "p": [
+    500.7313537597656,
+    127.50043487548828,
+    -170.57000732421875
+   ],
+   "q": [
+    0.8410193920135498,
+    0.0,
+    0.0,
+    -0.5410049557685852
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Coupling",
+   "label": "Link_8",
+   "parent": null,
+   "movable": true,
+   "p": [
+    525.127685546875,
+    151.47117614746094,
+    -170.57000732421875
+   ],
+   "q": [
+    0.9753342866897583,
+    0.0,
+    0.0,
+    -0.22073283791542053
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Mooring",
+   "label": "Crown_0",
+   "parent": null,
+   "movable": true,
+   "p": [
+    737.0,
+    -287.0,
+    -218.0
+   ],
+   "q": [
+    0.9872272610664368,
+    0.0,
+    0.0,
+    0.159318208694458
+   ],
+   "s": [
+    1.3600000143051147,
+    1.2799999713897705,
+    1.3899999856948853
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Pier",
+   "label": "Pier_0",
+   "parent": null,
+   "movable": true,
+   "p": [
+    737.0,
+    -287.0,
+    -429.0
+   ],
+   "q": [
+    0.9872272610664368,
+    0.0,
+    0.0,
+    0.159318208694458
+   ],
+   "s": [
+    1.3600000143051147,
+    1.2799999713897705,
+    184.58999633789062
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "LiftHouse",
+   "label": "Rack_0",
+   "parent": null,
+   "movable": true,
+   "p": [
+    758.9463500976562,
+    -279.72723388671875,
+    -209.2012939453125
+   ],
+   "q": [
+    0.9872272610664368,
+    0.0,
+    0.0,
+    0.159318208694458
+   ],
+   "s": [
+    1.3600000143051147,
+    1.2799999713897705,
+    1.3899999856948853
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Outreach",
+   "label": "Boom_0_-1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    756.0842895507812,
+    -312.984619140625,
+    -151.27999877929688
+   ],
+   "q": [
+    0.9953973889350891,
+    -0.002080206759274006,
+    0.09435436129570007,
+    0.01413820218294859
+   ],
+   "s": [
+    1.354894995689392,
+    1.2867733240127563,
+    1.3887311220169067
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Outreach",
+   "label": "Boom_0_1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    736.78955078125,
+    -254.7607879638672,
+    -151.27999877929688
+   ],
+   "q": [
+    0.9493414163589478,
+    -0.0270200427621603,
+    0.09070046991109848,
+    0.29952308535575867
+   ],
+   "s": [
+    1.354894995689392,
+    1.2867733240127563,
+    1.3887311220169067
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Mooring",
+   "label": "Floor_0",
+   "parent": null,
+   "movable": true,
+   "p": [
+    726.8143310546875,
+    -290.37542724609375,
+    -288.8900146484375
+   ],
+   "q": [
+    0.9872272610664368,
+    0.0,
+    0.0,
+    0.159318208694458
+   ],
+   "s": [
+    1.5368000268936157,
+    1.3696000576019287,
+    2.2379000186920166
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Mooring",
+   "label": "Crown_1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    901.0,
+    -367.0,
+    -194.0
+   ],
+   "q": [
+    0.9895058870315552,
+    0.0,
+    0.0,
+    0.14449241757392883
+   ],
+   "s": [
+    1.442000150680542,
+    1.1700000762939453,
+    1.6699999570846558
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Pier",
+   "label": "Pier_1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    901.0,
+    -367.0,
+    -429.0
+   ],
+   "q": [
+    0.9895058870315552,
+    0.0,
+    0.0,
+    0.14449241757392883
+   ],
+   "s": [
+    1.442000150680542,
+    1.1700000762939453,
+    203.27000427246094
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "LiftHouse",
+   "label": "Rack_1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    924.4904174804688,
+    -359.99017333984375,
+    -183.42889404296875
+   ],
+   "q": [
+    0.9895058870315552,
+    0.0,
+    0.0,
+    0.14449241757392883
+   ],
+   "s": [
+    1.442000150680542,
+    1.1700000762939453,
+    1.6699999570846558
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "LiftHouse",
+   "label": "Return_1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    836.5646362304688,
+    -367.91357421875,
+    -194.0
+   ],
+   "q": [
+    0.9073123335838318,
+    0.0,
+    0.0,
+    0.4204573929309845
+   ],
+   "s": [
+    1.044360637664795,
+    0.960233747959137,
+    1.275879979133606
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Mooring",
+   "label": "Floor_1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    890.0977172851562,
+    -370.2533874511719,
+    -279.16998291015625
+   ],
+   "q": [
+    0.9895058870315552,
+    0.0,
+    0.0,
+    0.14449241757392883
+   ],
+   "s": [
+    1.6294602155685425,
+    1.25190007686615,
+    2.688699960708618
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Mooring",
+   "label": "Crown_2",
+   "parent": null,
+   "movable": true,
+   "p": [
+    1083.0,
+    -338.0,
+    -247.0
+   ],
+   "q": [
+    0.9909013509750366,
+    0.0,
+    0.0,
+    0.13459031283855438
+   ],
+   "s": [
+    1.3700000047683716,
+    1.309999942779541,
+    1.3799999952316284
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Pier",
+   "label": "Pier_2",
+   "parent": null,
+   "movable": true,
+   "p": [
+    1083.0,
+    -338.0,
+    -429.0
+   ],
+   "q": [
+    0.9909013509750366,
+    0.0,
+    0.0,
+    0.13459031283855438
+   ],
+   "s": [
+    1.3700000047683716,
+    1.309999942779541,
+    155.77999877929688
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "LiftHouse",
+   "label": "Rack_2",
+   "parent": null,
+   "movable": true,
+   "p": [
+    1105.4461669921875,
+    -331.7878112792969,
+    -238.2646026611328
+   ],
+   "q": [
+    0.9909013509750366,
+    0.0,
+    0.0,
+    0.13459031283855438
+   ],
+   "s": [
+    1.3700000047683716,
+    1.309999942779541,
+    1.3799999952316284
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Outreach",
+   "label": "Boom_2_-1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    1101.02392578125,
+    -365.5792236328125,
+    -180.760009765625
+   ],
+   "q": [
+    0.9954617023468018,
+    0.0004164961283095181,
+    0.0943695679306984,
+    -0.0106211481615901
+   ],
+   "s": [
+    1.3656870126724243,
+    1.31504225730896,
+    1.3794788122177124
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Outreach",
+   "label": "Boom_2_1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    1084.27978515625,
+    -305.07830810546875,
+    -180.760009765625
+   ],
+   "q": [
+    0.9565723538398743,
+    -0.02535361237823963,
+    0.09106937050819397,
+    0.2756944000720978
+   ],
+   "s": [
+    1.3656871318817139,
+    1.31504225730896,
+    1.3794788122177124
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Mooring",
+   "label": "Floor_2",
+   "parent": null,
+   "movable": true,
+   "p": [
+    1072.582275390625,
+    -340.8831787109375,
+    -317.3800048828125
+   ],
+   "q": [
+    0.9909013509750366,
+    0.0,
+    0.0,
+    0.13459031283855438
+   ],
+   "s": [
+    1.5480999946594238,
+    1.4016999006271362,
+    2.2218000888824463
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Mooring",
+   "label": "Crown_3",
+   "parent": null,
+   "movable": true,
+   "p": [
+    1080.0,
+    -559.0,
+    -311.0
+   ],
+   "q": [
+    0.9887710809707642,
+    0.0,
+    0.0,
+    0.14943814277648926
+   ],
+   "s": [
+    1.4390000104904175,
+    1.0119999647140503,
+    1.9700000286102295
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Pier",
+   "label": "Pier_3",
+   "parent": null,
+   "movable": true,
+   "p": [
+    1080.0,
+    -559.0,
+    -429.0
+   ],
+   "q": [
+    0.9887710809707642,
+    0.0,
+    0.0,
+    0.14943814277648926
+   ],
+   "s": [
+    1.4390000104904175,
+    1.0119999647140503,
+    80.56999969482422
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "LiftHouse",
+   "label": "Rack_3",
+   "parent": null,
+   "movable": true,
+   "p": [
+    1103.370361328125,
+    -551.7706909179688,
+    -298.5299072265625
+   ],
+   "q": [
+    0.9887710809707642,
+    0.0,
+    0.0,
+    0.14943814277648926
+   ],
+   "s": [
+    1.4390000104904175,
+    1.0119999647140503,
+    1.9700000286102295
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "LiftHouse",
+   "label": "Return_3",
+   "parent": null,
+   "movable": true,
+   "p": [
+    1016.400634765625,
+    -562.7838745117188,
+    -311.0
+   ],
+   "q": [
+    0.9045280814170837,
+    0.0,
+    0.0,
+    0.4264141023159027
+   ],
+   "s": [
+    1.0136277675628662,
+    0.8826205730438232,
+    1.505079984664917
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Mooring",
+   "label": "Floor_3",
+   "parent": null,
+   "movable": true,
+   "p": [
+    1069.1534423828125,
+    -562.355224609375,
+    -411.4700012207031
+   ],
+   "q": [
+    0.9887710809707642,
+    0.0,
+    0.0,
+    0.14943814277648926
+   ],
+   "s": [
+    1.6260700225830078,
+    1.082840085029602,
+    3.1717000007629395
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Mooring",
+   "label": "Crown_4",
+   "parent": null,
+   "movable": true,
+   "p": [
+    614.0,
+    -342.0,
+    -313.0
+   ],
+   "q": [
+    0.9933947920799255,
+    0.0,
+    0.0,
+    0.11474669724702835
+   ],
+   "s": [
+    0.9999999403953552,
+    1.2000000476837158,
+    0.8809999823570251
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Pier",
+   "label": "Pier_4",
+   "parent": null,
+   "movable": true,
+   "p": [
+    614.0,
+    -342.0,
+    -429.0
+   ],
+   "q": [
+    0.9933947920799255,
+    0.0,
+    0.0,
+    0.11474669724702835
+   ],
+   "s": [
+    0.9999999403953552,
+    1.2000000476837158,
+    99.26100158691406
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "LiftHouse",
+   "label": "Rack_4",
+   "parent": null,
+   "movable": true,
+   "p": [
+    630.5523071289062,
+    -338.1243896484375,
+    -307.42327880859375
+   ],
+   "q": [
+    0.9933947920799255,
+    0.0,
+    0.0,
+    0.11474669724702835
+   ],
+   "s": [
+    0.9999999403953552,
+    1.2000000476837158,
+    0.8809999823570251
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Outreach",
+   "label": "Boom_4_-1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    627.6723022460938,
+    -368.3283386230469,
+    -270.7120056152344
+   ],
+   "q": [
+    0.9949401021003723,
+    0.006228868383914232,
+    0.09498527646064758,
+    -0.032143719494342804
+   ],
+   "s": [
+    1.013429880142212,
+    1.184812307357788,
+    0.8861942887306213
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Outreach",
+   "label": "Boom_4_1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    614.5626831054688,
+    -312.338623046875,
+    -270.7120056152344
+   ],
+   "q": [
+    0.9613391160964966,
+    -0.030546052381396294,
+    0.08963941782712936,
+    0.2585708498954773
+   ],
+   "s": [
+    1.0134299993515015,
+    1.1848124265670776,
+    0.8861942887306213
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Mooring",
+   "label": "Floor_4",
+   "parent": null,
+   "movable": true,
+   "p": [
+    606.3177490234375,
+    -343.7987365722656,
+    -357.9309997558594
+   ],
+   "q": [
+    0.9933947920799255,
+    0.0,
+    0.0,
+    0.11474669724702835
+   ],
+   "s": [
+    1.1299998760223389,
+    1.2840001583099365,
+    1.4184099435806274
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Mooring",
+   "label": "Crown_5",
+   "parent": null,
+   "movable": true,
+   "p": [
+    891.0,
+    -178.0,
+    -326.0
+   ],
+   "q": [
+    0.9887710809707642,
+    0.0,
+    0.0,
+    0.14943812787532806
+   ],
+   "s": [
+    1.371000051498413,
+    0.971000075340271,
+    1.7799999713897705
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Pier",
+   "label": "Pier_5",
+   "parent": null,
+   "movable": true,
+   "p": [
+    891.0,
+    -178.0,
+    -429.0
+   ],
+   "q": [
+    0.9887710809707642,
+    0.0,
+    0.0,
+    0.14943812787532806
+   ],
+   "s": [
+    1.371000051498413,
+    0.971000075340271,
+    69.18000030517578
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "LiftHouse",
+   "label": "Rack_5",
+   "parent": null,
+   "movable": true,
+   "p": [
+    913.2660522460938,
+    -171.1123046875,
+    -314.73260498046875
+   ],
+   "q": [
+    0.9887710809707642,
+    0.0,
+    0.0,
+    0.14943812787532806
+   ],
+   "s": [
+    1.371000051498413,
+    0.971000075340271,
+    1.7799999713897705
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "LiftHouse",
+   "label": "Return_5",
+   "parent": null,
+   "movable": true,
+   "p": [
+    830.3757934570312,
+    -181.50732421875,
+    -326.0
+   ],
+   "q": [
+    0.9045676589012146,
+    0.0,
+    0.0,
+    0.42633017897605896
+   ],
+   "s": [
+    0.966911792755127,
+    0.8441287279129028,
+    1.3599200248718262
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Mooring",
+   "label": "Floor_5",
+   "parent": null,
+   "movable": true,
+   "p": [
+    880.6659545898438,
+    -181.1967010498047,
+    -416.7799987792969
+   ],
+   "q": [
+    0.9887710809707642,
+    0.0,
+    0.0,
+    0.14943812787532806
+   ],
+   "s": [
+    1.5492300987243652,
+    1.0389701128005981,
+    2.865799903869629
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Mooring",
+   "label": "Crown_6",
+   "parent": null,
+   "movable": true,
+   "p": [
+    1391.0,
+    -389.0,
+    -355.0
+   ],
+   "q": [
+    0.9892880320549011,
+    0.0,
+    0.0,
+    0.14597652852535248
+   ],
+   "s": [
+    1.472000002861023,
+    1.2710000276565552,
+    1.2999999523162842
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Pier",
+   "label": "Pier_6",
+   "parent": null,
+   "movable": true,
+   "p": [
+    1391.0,
+    -389.0,
+    -429.0
+   ],
+   "q": [
+    0.9892880320549011,
+    0.0,
+    0.0,
+    0.14597652852535248
+   ],
+   "s": [
+    1.472000002861023,
+    1.2710000276565552,
+    49.29999923706055
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "LiftHouse",
+   "label": "Rack_6",
+   "parent": null,
+   "movable": true,
+   "p": [
+    1414.95751953125,
+    -381.7724304199219,
+    -346.77099609375
+   ],
+   "q": [
+    0.9892880320549011,
+    0.0,
+    0.0,
+    0.14597652852535248
+   ],
+   "s": [
+    1.472000002861023,
+    1.2710000276565552,
+    1.2999999523162842
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Outreach",
+   "label": "Boom_6_-1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    1410.097412109375,
+    -415.0474548339844,
+    -292.6000061035156
+   ],
+   "q": [
+    0.9952276945114136,
+    -0.0021017862018197775,
+    0.09487274289131165,
+    -0.00037944538053125143
+   ],
+   "s": [
+    1.451265573501587,
+    1.2887303829193115,
+    1.305843472480774
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Outreach",
+   "label": "Boom_6_1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    1392.506103515625,
+    -356.7368469238281,
+    -292.6000061035156
+   ],
+   "q": [
+    0.9526340365409851,
+    -0.028559239581227303,
+    0.09116123616695404,
+    0.28828996419906616
+   ],
+   "s": [
+    1.4512654542922974,
+    1.288730502128601,
+    1.305843472480774
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Mooring",
+   "label": "Floor_6",
+   "parent": null,
+   "movable": true,
+   "p": [
+    1379.880859375,
+    -392.35443115234375,
+    -421.29998779296875
+   ],
+   "q": [
+    0.9892880320549011,
+    0.0,
+    0.0,
+    0.14597652852535248
+   ],
+   "s": [
+    1.6633599996566772,
+    1.359969973564148,
+    2.0929999351501465
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Mooring",
+   "label": "Crown_7",
+   "parent": null,
+   "movable": true,
+   "p": [
+    1573.0,
+    -475.0,
+    -323.0
+   ],
+   "q": [
+    0.9872272610664368,
+    0.0,
+    0.0,
+    0.159318208694458
+   ],
+   "s": [
+    1.4200000762939453,
+    1.399999976158142,
+    1.9199999570846558
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Pier",
+   "label": "Pier_7",
+   "parent": null,
+   "movable": true,
+   "p": [
+    1573.0,
+    -475.0,
+    -429.0
+   ],
+   "q": [
+    0.9872272610664368,
+    0.0,
+    0.0,
+    0.159318208694458
+   ],
+   "s": [
+    1.4200000762939453,
+    1.399999976158142,
+    69.5199966430664
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "LiftHouse",
+   "label": "Rack_7",
+   "parent": null,
+   "movable": true,
+   "p": [
+    1595.91455078125,
+    -467.4063720703125,
+    -310.8464050292969
+   ],
+   "q": [
+    0.9872272610664368,
+    0.0,
+    0.0,
+    0.159318208694458
+   ],
+   "s": [
+    1.4200000762939453,
+    1.399999976158142,
+    1.9199999570846558
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "LiftHouse",
+   "label": "Return_7",
+   "parent": null,
+   "movable": true,
+   "p": [
+    1508.433837890625,
+    -474.27349853515625,
+    -323.0
+   ],
+   "q": [
+    0.9013075828552246,
+    0.0,
+    0.0,
+    0.4331647753715515
+   ],
+   "s": [
+    1.080369472503662,
+    1.0741558074951172,
+    1.466879963874817
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Mooring",
+   "label": "Floor_7",
+   "parent": null,
+   "movable": true,
+   "p": [
+    1562.364990234375,
+    -478.52435302734375,
+    -420.91998291015625
+   ],
+   "q": [
+    0.9872272610664368,
+    0.0,
+    0.0,
+    0.159318208694458
+   ],
+   "s": [
+    1.604599952697754,
+    1.4980000257492065,
+    3.0911998748779297
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "District",
+   "label": "District",
+   "parent": null,
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Surveyor",
+   "label": "Surveyor",
+   "parent": null,
+   "movable": true,
+   "p": [
+    266.5,
+    38.20000076293945,
+    -11.270000457763672
+   ],
+   "q": [
+    0.9855813384056091,
+    -0.027612661942839622,
+    0.15495212376117706,
+    0.062103573232889175
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": true
+  },
+  {
+   "key": "Vortices",
+   "label": "Streamers",
+   "parent": "Surveyor",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "LiftPort",
+   "shade": false
+  },
+  {
+   "key": "FeedHead_R",
+   "label": "FeedHead_R",
+   "parent": null,
+   "movable": true,
+   "p": [
+    7.820000171661377,
+    -2.0360000133514404,
+    1.3270000219345093
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Launch",
+   "shade": true
+  },
+  {
+   "key": "FeedHead_R_Sleeve",
+   "label": "FeedHead_R_Sleeve",
+   "parent": null,
+   "movable": true,
+   "p": [
+    7.820000171661377,
+    -6.173999786376953,
+    1.3270000219345093
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Launch",
+   "shade": true
+  },
+  {
+   "key": "QuayBase",
+   "label": "Mast_-1_0",
+   "parent": null,
+   "movable": true,
+   "p": [
+    11.479999542236328,
+    -10.904000282287598,
+    -6.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Launch",
+   "shade": true
+  },
+  {
+   "key": "QuayFrame",
+   "label": "Mast_-1_1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    11.479999542236328,
+    -10.904000282287598,
+    10.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Launch",
+   "shade": true
+  },
+  {
+   "key": "QuayFrame",
+   "label": "Mast_-1_2",
+   "parent": null,
+   "movable": true,
+   "p": [
+    11.479999542236328,
+    -10.904000282287598,
+    26.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Launch",
+   "shade": true
+  },
+  {
+   "key": "QuayFrame",
+   "label": "Mast_-1_3",
+   "parent": null,
+   "movable": true,
+   "p": [
+    11.479999542236328,
+    -10.904000282287598,
+    42.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Launch",
+   "shade": true
+  },
+  {
+   "key": "QuayFrame",
+   "label": "Mast_-1_4",
+   "parent": null,
+   "movable": true,
+   "p": [
+    11.479999542236328,
+    -10.904000282287598,
+    58.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Launch",
+   "shade": true
+  },
+  {
+   "key": "FeedHead_L",
+   "label": "FeedHead_L",
+   "parent": null,
+   "movable": true,
+   "p": [
+    7.820000171661377,
+    1.6059999465942383,
+    1.3270000219345093
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Launch",
+   "shade": true
+  },
+  {
+   "key": "FeedHead_L_Sleeve",
+   "label": "FeedHead_L_Sleeve",
+   "parent": null,
+   "movable": true,
+   "p": [
+    7.820000171661377,
+    5.74399995803833,
+    1.3270000219345093
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Launch",
+   "shade": true
+  },
+  {
+   "key": "QuayBase",
+   "label": "Mast_1_0",
+   "parent": null,
+   "movable": true,
+   "p": [
+    12.260000228881836,
+    8.156000137329102,
+    -6.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Launch",
+   "shade": true
+  },
+  {
+   "key": "QuayFrame",
+   "label": "Mast_1_1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    12.260000228881836,
+    8.156000137329102,
+    10.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Launch",
+   "shade": true
+  },
+  {
+   "key": "QuayFrame",
+   "label": "Mast_1_2",
+   "parent": null,
+   "movable": true,
+   "p": [
+    12.260000228881836,
+    8.156000137329102,
+    26.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Launch",
+   "shade": true
+  },
+  {
+   "key": "QuayFrame",
+   "label": "Mast_1_3",
+   "parent": null,
+   "movable": true,
+   "p": [
+    12.260000228881836,
+    8.156000137329102,
+    42.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Launch",
+   "shade": true
+  },
+  {
+   "key": "QuayFrame",
+   "label": "Mast_1_4",
+   "parent": null,
+   "movable": true,
+   "p": [
+    12.260000228881836,
+    8.156000137329102,
+    58.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Launch",
+   "shade": true
+  },
+  {
+   "key": "QuayFrame",
+   "label": "Mast_1_5",
+   "parent": null,
+   "movable": true,
+   "p": [
+    12.260000228881836,
+    8.156000137329102,
+    74.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Launch",
+   "shade": true
+  },
+  {
+   "key": "QuayFrame",
+   "label": "Mast_1_6",
+   "parent": null,
+   "movable": true,
+   "p": [
+    12.260000228881836,
+    8.156000137329102,
+    90.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Launch",
+   "shade": true
+  },
+  {
+   "key": "QuayFrame",
+   "label": "Mast_1_7",
+   "parent": null,
+   "movable": true,
+   "p": [
+    12.260000228881836,
+    8.156000137329102,
+    106.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Launch",
+   "shade": true
+  },
+  {
+   "key": "CrossGallery",
+   "label": "DepartureDeck_0",
+   "parent": null,
+   "movable": true,
+   "p": [
+    11.869999885559082,
+    -1.3739999532699585,
+    -4.710000038146973
+   ],
+   "q": [
+    0.9997898936271667,
+    0.0,
+    0.0,
+    -0.02049856446683407
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Launch",
+   "shade": true
+  },
+  {
+   "key": "CrossGallery",
+   "label": "DepartureDeck_1",
+   "parent": null,
+   "movable": true,
+   "p": [
+    11.869999885559082,
+    -1.3739999532699585,
+    8.430000305175781
+   ],
+   "q": [
+    0.9997898936271667,
+    0.0,
+    0.0,
+    -0.02049856446683407
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Launch",
+   "shade": true
+  },
+  {
+   "key": "CrossGallery",
+   "label": "DepartureDeck_2",
+   "parent": null,
+   "movable": true,
+   "p": [
+    11.869999885559082,
+    -1.3739999532699585,
+    26.350000381469727
+   ],
+   "q": [
+    0.9997898936271667,
+    0.0,
+    0.0,
+    -0.02049856446683407
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Launch",
+   "shade": true
+  },
+  {
+   "key": "CrossGallery",
+   "label": "DepartureDeck_3",
+   "parent": null,
+   "movable": true,
+   "p": [
+    11.869999885559082,
+    -1.3739999532699585,
+    56.97999954223633
+   ],
+   "q": [
+    0.9997898936271667,
+    0.0,
+    0.0,
+    -0.02049856446683407
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Launch",
+   "shade": true
+  },
+  {
+   "key": "Apron",
+   "label": "Apron",
+   "parent": null,
+   "movable": true,
+   "p": [
+    8.07699966430664,
+    -1.3739999532699585,
+    -0.7739999890327454
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Launch",
+   "shade": true
+  },
+  {
+   "key": "TransferCable",
+   "label": "TransferCable",
+   "parent": null,
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Strand",
+   "shade": false
+  },
+  {
+   "key": "HighClamps",
+   "label": "HighClamps",
+   "parent": null,
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Track",
+   "shade": false
+  },
+  {
+   "key": "PressureFerry",
+   "label": "CounterCar",
+   "parent": "HighClamps",
+   "movable": true,
+   "p": [
+    86.0,
+    -51.548980712890625,
+    1147.0
+   ],
+   "q": [
+    0.9993100166320801,
+    0.037141453474760056,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Vehicle",
+   "shade": true
+  },
+  {
+   "key": "PressureFerry",
+   "label": "Hauler",
+   "parent": null,
+   "movable": true,
+   "p": [
+    378.0,
+    127.0,
+    -279.0
+   ],
+   "q": [
+    0.9801657795906067,
+    0.0,
+    0.0,
+    0.19817925989627838
+   ],
+   "s": [
+    2.5420000553131104,
+    2.5420000553131104,
+    2.5420000553131104
+   ],
+   "sample": true,
+   "zone": "Vehicle",
+   "shade": true
+  },
+  {
+   "key": "Exchange",
+   "label": "Exchange_0",
+   "parent": "HighClamps",
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    643.0
+   ],
+   "q": [
+    0.9396926760673523,
+    0.0,
+    0.0,
+    -0.3420201539993286
+   ],
+   "s": [
+    0.9999999403953552,
+    0.9999999403953552,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Transit",
+   "shade": true
+  },
+  {
+   "key": "Exchange",
+   "label": "Exchange_1",
+   "parent": "HighClamps",
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    1446.0
+   ],
+   "q": [
+    0.9396926760673523,
+    0.0,
+    0.0,
+    0.3420201539993286
+   ],
+   "s": [
+    0.9999999403953552,
+    0.9999999403953552,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Transit",
+   "shade": true
+  },
+  {
+   "key": "Exchange",
+   "label": "Exchange_2",
+   "parent": "HighClamps",
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    2742.0
+   ],
+   "q": [
+    0.4999999701976776,
+    0.0,
+    0.0,
+    0.8660253882408142
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Transit",
+   "shade": true
+  },
+  {
+   "key": "Exchange",
+   "label": "Exchange_3",
+   "parent": "HighClamps",
+   "movable": true,
+   "p": [
+    480.0,
+    173.0,
+    4254.0
+   ],
+   "q": [
+    0.1736481934785843,
+    -0.0,
+    -0.0,
+    -0.9848077297210693
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sample": true,
+   "zone": "Transit",
+   "shade": true
+  }
+ ]
+}

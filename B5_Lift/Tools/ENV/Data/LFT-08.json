@@ -1,0 +1,108 @@
+{
+ "code": "LFT-08",
+ "source": "Blender/Environments/LFT/LFT_08_Fault.blend",
+ "meshes": {
+  "Emergency": {
+   "name": "SM_LFT_08_Emergency",
+   "slots": [
+    "Soot",
+    "Fault",
+    "Titan",
+    "Recess",
+    "Etched"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/LFT/SM_LFT_08_Emergency.fbx"
+  },
+  "Burst": {
+   "name": "SM_LFT_08_Burst",
+   "slots": [
+    "Embers"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/LFT/SM_LFT_08_Burst.fbx"
+  },
+  "SuspendedDust": {
+   "name": "SM_LFT_08_SuspendedDust",
+   "slots": [
+    "DustMotes"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/LFT/SM_LFT_08_SuspendedDust.fbx"
+  }
+ },
+ "instances": [
+  {
+   "key": "Emergency",
+   "label": "Emergency",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "shade": false
+  },
+  {
+   "key": "Burst",
+   "label": "Burst",
+   "parent": null,
+   "movable": true,
+   "p": [
+    1.6089999675750732,
+    -0.3019999861717224,
+    0.4480000138282776
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "shade": false
+  },
+  {
+   "key": "SuspendedDust",
+   "label": "SuspendedDust",
+   "parent": null,
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "shade": false
+  }
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "code": "COR-08",
+ "source": "Blender/Environments/COR/COR_08_Summit.blend",
+ "meshes": {
+  "Boundary": {
+   "name": "SM_COR_08_Boundary",
+   "slots": [
+    "DeckMist"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/COR/SM_COR_08_Boundary.fbx"
+  },
+  "Caldera": {
+   "name": "SM_COR_08_Caldera",
+   "slots": [
+    "Glacial"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/COR/SM_COR_08_Caldera.fbx"
+  },
+  "Walkway": {
+   "name": "SM_COR_08_Walkway",
+   "slots": [
+    "Mill"
+   ],
+   "collision": "box",
+   "sockets": {
+    "Lookout": [
+     0.26,
+     -0.27,
+     1.802
+    ],
+    "TrimPoint": [
+     1.87,
+     0.146,
+     1.15
+    ]
+   },
+   "file": "Exports/Environments/COR/SM_COR_08_Walkway.fbx"
+  },
+  "Kerb": {
+   "name": "SM_COR_08_Kerb",
+   "slots": [
+    "Steel",
+    "BakedRail",
+    "IceLine",
+    "Mill",
+    "IcePaint"
+   ],
+   "collision": "complex",
+   "sockets": {},
+   "file": "Exports/Environments/COR/SM_COR_08_Kerb.fbx"
+  },
+  "Footings": {
+   "name": "SM_COR_08_Footings",
+   "slots": [
+    "Steel",
+    "Seal",
+    "Oxide",
+    "Nickel",
+    "Lead",
+    "Graphite",
+    "RimeMetal",
+    "Mill",
+    "Stencil",
+    "Warm",
+    "IcePaint",
+    "Jet",
+    "Alloy",
+    "Marker",
+    "Rubber",
+    "Sinter"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/COR/SM_COR_08_Footings.fbx"
+  },
+  "Jet": {
+   "name": "SM_COR_08_Jet",
+   "slots": [
+    "ReturnJet"
+   ],
+   "collision": "none",
+   "sockets": {
+    "Nozzle": [
+     0,
+     0,
+     0
+    ],
+    "BeamEnd": [
+     0,
+     0,
+     11360.0
+    ]
+   },
+   "file": "Exports/Environments/COR/SM_COR_08_Jet.fbx"
+  },
+  "Glow": {
+   "name": "SM_COR_08_Glow",
+   "slots": [
+    "ReturnCorona"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/COR/SM_COR_08_Glow.fbx"
+  },
+  "UpperSky": {
+   "name": "SM_COR_08_UpperSky",
+   "slots": [
+    "SnowDawn"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Environments/COR/SM_COR_08_UpperSky.fbx"
+  }
+ },
+ "instances": [
+  {
+   "key": "Boundary",
+   "label": "Boundary",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    39.0,
+    39.0,
+    39.0
+   ],
+   "shade": false
+  },
+  {
+   "key": "Caldera",
+   "label": "Caldera",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "shade": false
+  },
+  {
+   "key": "Walkway",
+   "label": "Walkway",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -436.0,
+    -22.0,
+    33.25
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Kerb",
+   "label": "Kerb",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -436.0,
+    -22.0,
+    33.25
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Footings",
+   "label": "Footings",
+   "parent": null,
+   "movable": false,
+   "p": [
+    -436.0,
+    -22.0,
+    33.25
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "key": "Jet",
+   "label": "Jet",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    160.39999389648438
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "shade": false
+  },
+  {
+   "key": "Glow",
+   "label": "Glow",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    160.39999389648438
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "shade": false
+  },
+  {
+   "key": "UpperSky",
+   "label": "UpperSky",
+   "parent": null,
+   "movable": false,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    343.0,
+    343.0,
+    343.0
+   ],
+   "shade": false
+  }
+ ]
+}

@@ -1,0 +1,1121 @@
+{
+ "code": "ICE-01",
+ "source": "Blender/Vehicles/ICE/ICE_01_Hauler.blend",
+ "meshes": {
+  "Tire": {
+   "name": "SM_ICE_01_Tire",
+   "slots": [
+    "StudRubber",
+    "Lead",
+    "Rubber",
+    "IcePaint",
+    "Ochre",
+    "DirtyPowder",
+    "Salt",
+    "PackedSlush",
+    "Steel",
+    "Nickel",
+    "Rescue",
+    "Tar",
+    "Graphite",
+    "Alloy",
+    "Jet",
+    "Cherry"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Vehicles/ICE/SM_ICE_01_Tire.fbx"
+  },
+  "Knuckle": {
+   "name": "SM_ICE_01_Knuckle",
+   "slots": [
+    "Graphite",
+    "Steel",
+    "Rescue",
+    "Jet",
+    "Nickel"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Vehicles/ICE/SM_ICE_01_Knuckle.fbx"
+  },
+  "ServiceDeck": {
+   "name": "SM_ICE_01_ServiceDeck",
+   "slots": [
+    "Jet",
+    "Grease",
+    "Steel",
+    "Graphite",
+    "Rubber",
+    "Lead",
+    "Nickel",
+    "RedScale",
+    "Baked",
+    "Honey",
+    "Oxide",
+    "IcePaint",
+    "DirtyPowder",
+    "Salt",
+    "OldYellow",
+    "Mill",
+    "Seal",
+    "Dredge",
+    "Stencil",
+    "Burnish",
+    "Tin",
+    "Tar",
+    "Ochre",
+    "Marker",
+    "Paint"
+   ],
+   "collision": "box",
+   "sockets": {
+    "Pivot_Bed": [
+     -14.45,
+     0.0,
+     3.803
+    ],
+    "RamSeat_L": [
+     4.108,
+     3.616,
+     3.081
+    ],
+    "RamSeat_R": [
+     4.108,
+     -3.616,
+     3.081
+    ]
+   },
+   "file": "Exports/Vehicles/ICE/SM_ICE_01_ServiceDeck.fbx"
+  },
+  "TipperCab": {
+   "name": "SM_ICE_01_TipperCab",
+   "slots": [
+    "Mill",
+    "Lead",
+    "IcePaint",
+    "RimeMetal",
+    "Steel",
+    "Grease",
+    "Nickel",
+    "Ochre",
+    "Graphite",
+    "Jet",
+    "Seal",
+    "Baked",
+    "Windscreen",
+    "RedScale",
+    "OldYellow",
+    "Stencil",
+    "Warm",
+    "DirtyPowder",
+    "Salt",
+    "Honey",
+    "Halogen",
+    "Paint",
+    "Rubber"
+   ],
+   "collision": "box",
+   "sockets": {},
+   "file": "Exports/Vehicles/ICE/SM_ICE_01_TipperCab.fbx"
+  },
+  "Hopper": {
+   "name": "SM_ICE_01_Hopper",
+   "slots": [
+    "Graphite",
+    "Mill",
+    "Steel",
+    "Grease",
+    "Baked",
+    "Dredge",
+    "OldYellow",
+    "RedScale",
+    "Lead",
+    "Nickel",
+    "Burnish",
+    "Jet",
+    "DirtyPowder",
+    "Salt",
+    "Ochre",
+    "Stencil"
+   ],
+   "collision": "box",
+   "sockets": {
+    "Pivot_L": [
+     12.891,
+     3.616,
+     1.953
+    ],
+    "Pivot_R": [
+     12.891,
+     -3.616,
+     1.953
+    ]
+   },
+   "file": "Exports/Vehicles/ICE/SM_ICE_01_Hopper.fbx"
+  },
+  "Sleeve": {
+   "name": "SM_ICE_01_Sleeve",
+   "slots": [
+    "Baked",
+    "Nickel",
+    "Grease",
+    "Steel",
+    "Lead"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Vehicles/ICE/SM_ICE_01_Sleeve.fbx"
+  },
+  "Piston": {
+   "name": "SM_ICE_01_Piston",
+   "slots": [
+    "Steel",
+    "Nickel",
+    "Grease",
+    "Tin"
+   ],
+   "collision": "none",
+   "sockets": {},
+   "file": "Exports/Vehicles/ICE/SM_ICE_01_Piston.fbx"
+  }
+ },
+ "instances": [
+  {
+   "key": "ServiceDeck",
+   "label": "ServiceDeck",
+   "parent": null,
+   "movable": true,
+   "p": [
+    0.0,
+    -13.699999809265137,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "TipperCab",
+   "label": "TipperCab",
+   "parent": "ServiceDeck",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Hopper",
+   "label": "Hopper",
+   "parent": "ServiceDeck",
+   "movable": true,
+   "p": [
+    -14.449999809265137,
+    0.0,
+    3.802999973297119
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Sleeve",
+   "label": "Sleeve_R",
+   "parent": "ServiceDeck",
+   "movable": true,
+   "p": [
+    4.107999801635742,
+    -3.615999937057495,
+    3.0810000896453857
+   ],
+   "q": [
+    0.21872888505458832,
+    -0.0,
+    -0.9757856726646423,
+    -0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Piston",
+   "label": "Piston_R",
+   "parent": "ServiceDeck",
+   "movable": true,
+   "p": [
+    -1.559000015258789,
+    -3.615999937057495,
+    5.75600004196167
+   ],
+   "q": [
+    0.9757856726646423,
+    0.0,
+    0.21872884035110474,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Knuckle",
+   "label": "FleetSteer_01_R",
+   "parent": "ServiceDeck",
+   "movable": true,
+   "p": [
+    13.359999656677246,
+    -2.4600000381469727,
+    1.340000033378601
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Tire",
+   "label": "FleetRoll_01_R",
+   "parent": "FleetSteer_01_R",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8184444308280945,
+    0.0,
+    0.5745856761932373,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Knuckle",
+   "label": "FleetSteer_02_R",
+   "parent": "ServiceDeck",
+   "movable": true,
+   "p": [
+    9.3100004196167,
+    -2.4600000381469727,
+    1.340000033378601
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Tire",
+   "label": "FleetRoll_02_R",
+   "parent": "FleetSteer_02_R",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9831914305686951,
+    0.0,
+    0.18257780373096466,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Knuckle",
+   "label": "FleetSteer_03_R",
+   "parent": "ServiceDeck",
+   "movable": true,
+   "p": [
+    6.090000152587891,
+    -2.4600000381469727,
+    1.340000033378601
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Tire",
+   "label": "FleetRoll_03_R",
+   "parent": "FleetSteer_03_R",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7876702547073364,
+    0.0,
+    -0.616097092628479,
+    0.0
+   ],
+   "s": [
+    0.9999999403953552,
+    1.0,
+    0.9999999403953552
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Knuckle",
+   "label": "FleetSteer_04_R",
+   "parent": "ServiceDeck",
+   "movable": true,
+   "p": [
+    1.9199999570846558,
+    -2.4600000381469727,
+    1.340000033378601
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Tire",
+   "label": "FleetRoll_04_R",
+   "parent": "FleetSteer_04_R",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9999948143959045,
+    0.0,
+    0.0032257980201393366,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Knuckle",
+   "label": "FleetSteer_05_R",
+   "parent": "ServiceDeck",
+   "movable": true,
+   "p": [
+    -1.309999942779541,
+    -2.4600000381469727,
+    1.340000033378601
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Tire",
+   "label": "FleetRoll_05_R",
+   "parent": "FleetSteer_05_R",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.7882293462753296,
+    0.0,
+    0.6153815984725952,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Knuckle",
+   "label": "FleetSteer_06_R",
+   "parent": "ServiceDeck",
+   "movable": true,
+   "p": [
+    -7.710000038146973,
+    -2.4600000381469727,
+    1.340000033378601
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Tire",
+   "label": "FleetRoll_06_R",
+   "parent": "FleetSteer_06_R",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9820412993431091,
+    0.0,
+    -0.18866613507270813,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Knuckle",
+   "label": "FleetSteer_07_R",
+   "parent": "ServiceDeck",
+   "movable": true,
+   "p": [
+    -10.890000343322754,
+    -2.4600000381469727,
+    1.340000033378601
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Tire",
+   "label": "FleetRoll_07_R",
+   "parent": "FleetSteer_07_R",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8199652433395386,
+    0.0,
+    -0.5724132657051086,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Knuckle",
+   "label": "FleetSteer_08_R",
+   "parent": "ServiceDeck",
+   "movable": true,
+   "p": [
+    -14.069999694824219,
+    -2.4600000381469727,
+    1.340000033378601
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Tire",
+   "label": "FleetRoll_08_R",
+   "parent": "FleetSteer_08_R",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9354223608970642,
+    0.0,
+    0.35353216528892517,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Sleeve",
+   "label": "Sleeve_L",
+   "parent": "ServiceDeck",
+   "movable": true,
+   "p": [
+    4.107999801635742,
+    3.615999937057495,
+    3.0810000896453857
+   ],
+   "q": [
+    0.21872888505458832,
+    -0.0,
+    -0.9757856726646423,
+    -0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Piston",
+   "label": "Piston_L",
+   "parent": "ServiceDeck",
+   "movable": true,
+   "p": [
+    -1.559000015258789,
+    3.615999937057495,
+    5.75600004196167
+   ],
+   "q": [
+    0.9757856726646423,
+    0.0,
+    0.21872884035110474,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Knuckle",
+   "label": "FleetSteer_01_L",
+   "parent": "ServiceDeck",
+   "movable": true,
+   "p": [
+    13.359999656677246,
+    2.4600000381469727,
+    1.340000033378601
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Tire",
+   "label": "FleetRoll_01_L",
+   "parent": "FleetSteer_01_L",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9821891784667969,
+    0.0,
+    0.1878948211669922,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Knuckle",
+   "label": "FleetSteer_02_L",
+   "parent": "ServiceDeck",
+   "movable": true,
+   "p": [
+    9.3100004196167,
+    2.4600000381469727,
+    1.340000033378601
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Tire",
+   "label": "FleetRoll_02_L",
+   "parent": "FleetSteer_02_L",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8197707533836365,
+    0.0,
+    0.572691798210144,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Knuckle",
+   "label": "FleetSteer_03_L",
+   "parent": "ServiceDeck",
+   "movable": true,
+   "p": [
+    6.090000152587891,
+    2.4600000381469727,
+    1.340000033378601
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Tire",
+   "label": "FleetRoll_03_L",
+   "parent": "FleetSteer_03_L",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.935666024684906,
+    0.0,
+    -0.3528868854045868,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Knuckle",
+   "label": "FleetSteer_04_L",
+   "parent": "ServiceDeck",
+   "movable": true,
+   "p": [
+    1.9199999570846558,
+    2.4600000381469727,
+    1.340000033378601
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Tire",
+   "label": "FleetRoll_04_L",
+   "parent": "FleetSteer_04_L",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.8735865950584412,
+    0.0,
+    -0.4866687059402466,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Knuckle",
+   "label": "FleetSteer_05_L",
+   "parent": "ServiceDeck",
+   "movable": true,
+   "p": [
+    -1.309999942779541,
+    2.4600000381469727,
+    1.340000033378601
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Tire",
+   "label": "FleetRoll_05_L",
+   "parent": "FleetSteer_05_L",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.875793993473053,
+    0.0,
+    0.4826851189136505,
+    0.0
+   ],
+   "s": [
+    0.9999999403953552,
+    1.0,
+    0.9999999403953552
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Knuckle",
+   "label": "FleetSteer_06_L",
+   "parent": "ServiceDeck",
+   "movable": true,
+   "p": [
+    -7.710000038146973,
+    2.4600000381469727,
+    1.340000033378601
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Tire",
+   "label": "FleetRoll_06_L",
+   "parent": "FleetSteer_06_L",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9335905313491821,
+    0.0,
+    0.35834163427352905,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Knuckle",
+   "label": "FleetSteer_07_L",
+   "parent": "ServiceDeck",
+   "movable": true,
+   "p": [
+    -10.890000343322754,
+    2.4600000381469727,
+    1.340000033378601
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Tire",
+   "label": "FleetRoll_07_L",
+   "parent": "FleetSteer_07_L",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.821434736251831,
+    0.0,
+    -0.5703025460243225,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Knuckle",
+   "label": "FleetSteer_08_L",
+   "parent": "ServiceDeck",
+   "movable": true,
+   "p": [
+    -14.069999694824219,
+    2.4600000381469727,
+    1.340000033378601
+   ],
+   "q": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "s": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "zone": "Fleet",
+   "sample": true
+  },
+  {
+   "key": "Tire",
+   "label": "FleetRoll_08_L",
+   "parent": "FleetSteer_08_L",
+   "movable": true,
+   "p": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "q": [
+    0.9809167981147766,
+    0.0,
+    -0.19442793726921082,
+    0.0
+   ],
+   "s": [
+    0.9999999403953552,
+    1.0,
+    0.9999999403953552
+   ],
+   "zone": "Fleet",
+   "sample": true
+  }
+ ]
+}
