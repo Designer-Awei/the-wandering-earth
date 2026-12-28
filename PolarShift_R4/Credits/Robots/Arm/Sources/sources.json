@@ -1,0 +1,84 @@
+{
+  "repo": "ros-industrial/abb",
+  "commit": "45f4769d826cf3ac62a65495f2db67b78b0c81df",
+  "files": [
+    {
+      "file": "abb_irb6700_support/package.xml",
+      "url": "https://raw.githubusercontent.com/ros-industrial/abb/45f4769d826cf3ac62a65495f2db67b78b0c81df/abb_irb6700_support/package.xml",
+      "bytes": 2125,
+      "sha256": "d9c037953105121e80fc897dede8da82e408b116dd71c307f67e4128020f5dc9"
+    },
+    {
+      "file": "abb_irb6700_support/LICENSE",
+      "url": "https://raw.githubusercontent.com/ros-industrial/abb/45f4769d826cf3ac62a65495f2db67b78b0c81df/abb_irb6700_support/LICENSE",
+      "bytes": 10280,
+      "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff"
+    },
+    {
+      "file": "abb_irb6700_support/CHANGELOG.rst",
+      "url": "https://raw.githubusercontent.com/ros-industrial/abb/45f4769d826cf3ac62a65495f2db67b78b0c81df/abb_irb6700_support/CHANGELOG.rst",
+      "bytes": 910,
+      "sha256": "f9734a7dc237aea0ec5d7b2849498e073bdb1ca615517b53ed61f9a763fd0b58"
+    },
+    {
+      "file": "abb_irb6700_support/urdf/irb6700_200_260_macro.xacro",
+      "url": "https://raw.githubusercontent.com/ros-industrial/abb/45f4769d826cf3ac62a65495f2db67b78b0c81df/abb_irb6700_support/urdf/irb6700_200_260_macro.xacro",
+      "bytes": 8760,
+      "sha256": "61e708eec376f30dd86ff8e11884487e68b093c4cfc94ec8e510cd9857fcddb0"
+    },
+    {
+      "file": "abb_irb6700_support/meshes/irb6700/visual/base_link.stl",
+      "url": "https://raw.githubusercontent.com/ros-industrial/abb/45f4769d826cf3ac62a65495f2db67b78b0c81df/abb_irb6700_support/meshes/irb6700/visual/base_link.stl",
+      "bytes": 514684,
+      "sha256": "d63e1e4e0c086d4aa15e29efe8c2ebf510577eeb63370715051ebed8e7bdd5a6"
+    },
+    {
+      "file": "abb_irb6700_support/meshes/irb6700/visual/cylinder.stl",
+      "url": "https://raw.githubusercontent.com/ros-industrial/abb/45f4769d826cf3ac62a65495f2db67b78b0c81df/abb_irb6700_support/meshes/irb6700/visual/cylinder.stl",
+      "bytes": 113384,
+      "sha256": "ab59e02de09beae97313e40550631fee978119a88ef5f3cec3b8c6f27ab95dba"
+    },
+    {
+      "file": "abb_irb6700_support/meshes/irb6700/visual/link_1.stl",
+      "url": "https://raw.githubusercontent.com/ros-industrial/abb/45f4769d826cf3ac62a65495f2db67b78b0c81df/abb_irb6700_support/meshes/irb6700/visual/link_1.stl",
+      "bytes": 746534,
+      "sha256": "77c48b23dfeb93d1cca574dd9b3c30f2195c134b2684175cfc4e16e211e25766"
+    },
+    {
+      "file": "abb_irb6700_support/meshes/irb6700/visual/link_5.stl",
+      "url": "https://raw.githubusercontent.com/ros-industrial/abb/45f4769d826cf3ac62a65495f2db67b78b0c81df/abb_irb6700_support/meshes/irb6700/visual/link_5.stl",
+      "bytes": 150484,
+      "sha256": "e84754f411bfb2219a2df94b392c59bd4bbc671ed90a524cbc89cde85fc12360"
+    },
+    {
+      "file": "abb_irb6700_support/meshes/irb6700/visual/link_6.stl",
+      "url": "https://raw.githubusercontent.com/ros-industrial/abb/45f4769d826cf3ac62a65495f2db67b78b0c81df/abb_irb6700_support/meshes/irb6700/visual/link_6.stl",
+      "bytes": 116784,
+      "sha256": "6a81e3aedc13d4efd63e5d6a9607039518a234750e155aaff4e6afb594eb7cef"
+    },
+    {
+      "file": "abb_irb6700_support/meshes/irb6700/visual/piston.stl",
+      "url": "https://raw.githubusercontent.com/ros-industrial/abb/45f4769d826cf3ac62a65495f2db67b78b0c81df/abb_irb6700_support/meshes/irb6700/visual/piston.stl",
+      "bytes": 62284,
+      "sha256": "8be60c11d2f2f9160c5fec9c6c475e5a84b5f37d9ebd3c292a418b39ae6aad3b"
+    },
+    {
+      "file": "abb_irb6700_support/meshes/irb6700_200_260/visual/link_2.stl",
+      "url": "https://raw.githubusercontent.com/ros-industrial/abb/45f4769d826cf3ac62a65495f2db67b78b0c81df/abb_irb6700_support/meshes/irb6700_200_260/visual/link_2.stl",
+      "bytes": 658584,
+      "sha256": "8fa044929a731e39b1f30619c4cdbfc6a01120ea5615a577651036566928768f"
+    },
+    {
+      "file": "abb_irb6700_support/meshes/irb6700_200_260/visual/link_3.stl",
+      "url": "https://raw.githubusercontent.com/ros-industrial/abb/45f4769d826cf3ac62a65495f2db67b78b0c81df/abb_irb6700_support/meshes/irb6700_200_260/visual/link_3.stl",
+      "bytes": 458734,
+      "sha256": "f8b1ebe931f95bc7e69b3072914064428a3c6ff97ae2482d6ec7e1624a79731b"
+    },
+    {
+      "file": "abb_irb6700_support/meshes/irb6700_200_260/visual/link_4.stl",
+      "url": "https://raw.githubusercontent.com/ros-industrial/abb/45f4769d826cf3ac62a65495f2db67b78b0c81df/abb_irb6700_support/meshes/irb6700_200_260/visual/link_4.stl",
+      "bytes": 505784,
+      "sha256": "d0fd26f063371dc7d4ee9485ce534b5b1524a2c66bb3cbbc11e453b4a4452bbc"
+    }
+  ]
+}
