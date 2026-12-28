@@ -1,0 +1,5 @@
+# 机械臂和巡检设备的许可与修改说明
+
+- 六轴机械臂使用 [ROS-Industrial 的 IRB 6700 公开支持包](https://github.com/ros-industrial/abb/tree/45f4769d826cf3ac62a65495f2db67b78b0c81df/abb_irb6700_support)，作者 Michael Ripperger 与 Levi Armstrong (SwRI)。移除厂牌浮雕，改制支座、滑轨夹具、光学模组、软管、骨架和烘焙动画。保留 [Apache 2.0 原文](Robots/Arm/Sources/abb_irb6700_support/LICENSE) 与[改动说明](Robots/Arm/THIRD_PARTY.md)。
+
+- 自由飞行巡检机的部分外形与夹臂取材于 [NASA Astrobee Free-Flyer](https://github.com/nasa/astrobee_media/tree/1cb0620121099cc848f5a3db480464188dc91ea3/astrobee_freeflyer/meshes)，重做手指夹垫、风机盖、镜组、线束、材料与动作。Mechanical geometry adapted from NASA Astrobee Free-Flyer. FD-12 is an independent, modified game asset. No endorsement is implied. Copyright (c) 2017, United States Government, as represented by the Administrator of the National Aeronautics and Space Administration. 保留 [来源表](Robots/Drone/Source/sources.json)、[包说明](Robots/Drone/Source/astrobee_media/astrobee_freeflyer/package.xml)、[许可](Robots/Drone/Source/astrobee/LICENSE)和[上游声明](Robots/Drone/Source/astrobee/NOTICE)。未打包飞行软件。另见 [NASA 媒体使用指南](https://www.nasa.gov/nasa-brand-center/images-and-media/)。

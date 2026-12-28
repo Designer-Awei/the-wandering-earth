@@ -13,3 +13,5 @@ PolarShift_R4/Content/Polar/B4/Characters/SH07A/SK_PS_Arctic07A_Lens.uasset filt
 PolarShift_R4/Content/Polar/Character/SK_PS_Arctic.uasset filter=lfs diff=lfs merge=lfs -text
 PolarShift_R4/Content/Polar/Character/SK_PS_Interdictor.uasset filter=lfs diff=lfs merge=lfs -text
 TWE_Scenes/Resources/Textures/ENV/T_PH_Dusk.hdr filter=lfs diff=lfs merge=lfs -text
+PolarShift_R4/Content/TWE/Environment/Materials/Textures/T_ORB_Jupiter.uasset filter=lfs diff=lfs merge=lfs -text
+TWE_Scenes/Resources/Textures/ENV/T_ORB_Jupiter.png filter=lfs diff=lfs merge=lfs -text

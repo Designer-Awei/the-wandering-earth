@@ -1,0 +1,44 @@
+[
+  {
+    "name": "T_LFT_RegionalRock.jpg",
+    "role": "Surface reflectance for high-altitude land only",
+    "provider": "NASA EOSDIS GIBS / MODIS Terra Corrected Reflectance (True Color)",
+    "date": "2024-10-12",
+    "bbox": [
+      73.8,
+      31.9,
+      81.6,
+      39.7
+    ],
+    "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=MODIS_Terra_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG:4326&BBOX=73.8,31.9,81.6,39.7&WIDTH=4096&HEIGHT=4096&FORMAT=image/jpeg&TIME=2024-10-12",
+    "sha256": "b08131f8a1bef3ee0ae7a335d4e5e761d7178a3d933c72b388dd09b68de8e14e"
+  },
+  {
+    "name": "T_LFT_WeatherCells.jpg",
+    "role": "Mesoscale cloud fraction for volume structure",
+    "provider": "NASA EOSDIS GIBS / MODIS Terra Corrected Reflectance (True Color)",
+    "date": "2024-06-26",
+    "bbox": [
+      -147,
+      -54,
+      -133,
+      -40
+    ],
+    "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=MODIS_Terra_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG:4326&BBOX=-147,-54,-133,-40&WIDTH=4096&HEIGHT=4096&FORMAT=image/jpeg&TIME=2024-06-26",
+    "sha256": "aa039559825c2af06e2348c6ea11eb08770d8208996b501f36818f5639bb6730"
+  },
+  {
+    "name": "T_LFT_WeatherFront.jpg",
+    "role": "Large scale weather modulation for spherical layer",
+    "provider": "NASA EOSDIS GIBS / MODIS Terra Corrected Reflectance (True Color)",
+    "date": "2024-03-09",
+    "bbox": [
+      -138,
+      24,
+      -124,
+      38
+    ],
+    "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&LAYERS=MODIS_Terra_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG:4326&BBOX=-138,24,-124,38&WIDTH=4096&HEIGHT=4096&FORMAT=image/jpeg&TIME=2024-03-09",
+    "sha256": "6bd5c448548ebfb81c31ef774093d6568c7ae86134630898de2f8ebf012b01a8"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "path": "astrobee_media/astrobee_freeflyer/meshes/arm_distal_link.dae",
+    "url": "https://raw.githubusercontent.com/nasa/astrobee_media/1cb0620121099cc848f5a3db480464188dc91ea3/astrobee_freeflyer/meshes/arm_distal_link.dae",
+    "commit": "1cb0620121099cc848f5a3db480464188dc91ea3",
+    "sha256": "e492129cdf9d5242942cd302f5af11a9d8800c20125f732f8b0f942f3c000309"
+  },
+  {
+    "path": "astrobee_media/astrobee_freeflyer/meshes/arm_proximal_link.dae",
+    "url": "https://raw.githubusercontent.com/nasa/astrobee_media/1cb0620121099cc848f5a3db480464188dc91ea3/astrobee_freeflyer/meshes/arm_proximal_link.dae",
+    "commit": "1cb0620121099cc848f5a3db480464188dc91ea3",
+    "sha256": "f05c0c7dd57938498d6f2a12e85dafc6878a6fea785be7ba80060c25bcd64a43"
+  },
+  {
+    "path": "astrobee_media/astrobee_freeflyer/meshes/base_link.dae",
+    "url": "https://raw.githubusercontent.com/nasa/astrobee_media/1cb0620121099cc848f5a3db480464188dc91ea3/astrobee_freeflyer/meshes/base_link.dae",
+    "commit": "1cb0620121099cc848f5a3db480464188dc91ea3",
+    "sha256": "51d4c920aa75b6a8a68000facd7b16b805c2be0b06ea57a8ffa505403fd18c0e"
+  },
+  {
+    "path": "astrobee_media/astrobee_freeflyer/meshes/body.dae",
+    "url": "https://raw.githubusercontent.com/nasa/astrobee_media/1cb0620121099cc848f5a3db480464188dc91ea3/astrobee_freeflyer/meshes/body.dae",
+    "commit": "1cb0620121099cc848f5a3db480464188dc91ea3",
+    "sha256": "8e51f7fefc807c3c5c272108f3b0d688860113339083121a9624496fcad6529d"
+  },
+  {
+    "path": "astrobee_media/astrobee_freeflyer/meshes/carriage.dae",
+    "url": "https://raw.githubusercontent.com/nasa/astrobee_media/1cb0620121099cc848f5a3db480464188dc91ea3/astrobee_freeflyer/meshes/carriage.dae",
+    "commit": "1cb0620121099cc848f5a3db480464188dc91ea3",
+    "sha256": "d1a2c135b6222c909c565fc090baac4bc8e181260f1f162e8f70efb56a33602f"
+  },
+  {
+    "path": "astrobee_media/astrobee_freeflyer/meshes/gripper_left_distal_link.dae",
+    "url": "https://raw.githubusercontent.com/nasa/astrobee_media/1cb0620121099cc848f5a3db480464188dc91ea3/astrobee_freeflyer/meshes/gripper_left_distal_link.dae",
+    "commit": "1cb0620121099cc848f5a3db480464188dc91ea3",
+    "sha256": "f10d09b7e5e1a90fd1294338ba0b75c8147ff19ca682242cc57fa299ac631875"
+  },
+  {
+    "path": "astrobee_media/astrobee_freeflyer/meshes/gripper_left_proximal_link.dae",
+    "url": "https://raw.githubusercontent.com/nasa/astrobee_media/1cb0620121099cc848f5a3db480464188dc91ea3/astrobee_freeflyer/meshes/gripper_left_proximal_link.dae",
+    "commit": "1cb0620121099cc848f5a3db480464188dc91ea3",
+    "sha256": "ffcf271bd1d4074023c7d1b626edbc8a0f46c9a5052b0c5c23769541c2a9b899"
+  },
+  {
+    "path": "astrobee_media/astrobee_freeflyer/meshes/gripper_right_distal_link.dae",
+    "url": "https://raw.githubusercontent.com/nasa/astrobee_media/1cb0620121099cc848f5a3db480464188dc91ea3/astrobee_freeflyer/meshes/gripper_right_distal_link.dae",
+    "commit": "1cb0620121099cc848f5a3db480464188dc91ea3",
+    "sha256": "cb279c660c922f9d77fa58e52add0a419874495d68af050f3c9a7fa63c92c6d0"
+  },
+  {
+    "path": "astrobee_media/astrobee_freeflyer/meshes/gripper_right_proximal_link.dae",
+    "url": "https://raw.githubusercontent.com/nasa/astrobee_media/1cb0620121099cc848f5a3db480464188dc91ea3/astrobee_freeflyer/meshes/gripper_right_proximal_link.dae",
+    "commit": "1cb0620121099cc848f5a3db480464188dc91ea3",
+    "sha256": "c19c88cd848f1d098759a1dc0212b7ca713a9414abde936ae0f02482c5f5b33c"
+  },
+  {
+    "path": "astrobee_media/astrobee_freeflyer/meshes/pmc.dae",
+    "url": "https://raw.githubusercontent.com/nasa/astrobee_media/1cb0620121099cc848f5a3db480464188dc91ea3/astrobee_freeflyer/meshes/pmc.dae",
+    "commit": "1cb0620121099cc848f5a3db480464188dc91ea3",
+    "sha256": "bbff275a01915424962696f3b57b05f88ab4b215b05825fd1079aaa1d7b19c62"
+  },
+  {
+    "path": "astrobee_media/astrobee_freeflyer/meshes/pmc_bumper.dae",
+    "url": "https://raw.githubusercontent.com/nasa/astrobee_media/1cb0620121099cc848f5a3db480464188dc91ea3/astrobee_freeflyer/meshes/pmc_bumper.dae",
+    "commit": "1cb0620121099cc848f5a3db480464188dc91ea3",
+    "sha256": "798ce4e431f80e07dc816fdc0057c9327a48f4db5372573ce4dbce9f630c36ea"
+  },
+  {
+    "path": "astrobee_media/astrobee_freeflyer/model.config",
+    "url": "https://raw.githubusercontent.com/nasa/astrobee_media/1cb0620121099cc848f5a3db480464188dc91ea3/astrobee_freeflyer/model.config",
+    "commit": "1cb0620121099cc848f5a3db480464188dc91ea3",
+    "sha256": "650ba5d0b34324c7fe71cdd9e4092bdd309bfdaf325d3cb5506034e2ee111a6e"
+  },
+  {
+    "path": "astrobee_media/astrobee_freeflyer/package.xml",
+    "url": "https://raw.githubusercontent.com/nasa/astrobee_media/1cb0620121099cc848f5a3db480464188dc91ea3/astrobee_freeflyer/package.xml",
+    "commit": "1cb0620121099cc848f5a3db480464188dc91ea3",
+    "sha256": "bb2595dc86725a318787634cd18d4c0ee46657c081bc78dd9ad9bffa3cba38f6"
+  },
+  {
+    "path": "astrobee_media/readme.md",
+    "url": "https://raw.githubusercontent.com/nasa/astrobee_media/1cb0620121099cc848f5a3db480464188dc91ea3/readme.md",
+    "commit": "1cb0620121099cc848f5a3db480464188dc91ea3",
+    "sha256": "acb432f61f4b8dbc02d5f2edfe125fe19b68e0cd0a29eeb967b87ed4dded7345"
+  },
+  {
+    "path": "astrobee/LICENSE",
+    "url": "https://raw.githubusercontent.com/nasa/astrobee/bf43a42d5f89bf0679e51ab25e7a9b7800313e9c/LICENSE",
+    "commit": "bf43a42d5f89bf0679e51ab25e7a9b7800313e9c",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "path": "astrobee/NOTICE",
+    "url": "https://raw.githubusercontent.com/nasa/astrobee/bf43a42d5f89bf0679e51ab25e7a9b7800313e9c/NOTICE",
+    "commit": "bf43a42d5f89bf0679e51ab25e7a9b7800313e9c",
+    "sha256": "3f11414c6703263a15df32a4df4406b12eb35ea9e04cfcfe5b451f082b29c6ca"
+  },
+  {
+    "path": "astrobee/description/description/urdf/macro_perching_arm.urdf.xacro",
+    "url": "https://raw.githubusercontent.com/nasa/astrobee/bf43a42d5f89bf0679e51ab25e7a9b7800313e9c/description/description/urdf/macro_perching_arm.urdf.xacro",
+    "commit": "bf43a42d5f89bf0679e51ab25e7a9b7800313e9c",
+    "sha256": "b1a3d7d189cd7a84837ae9c6006f79c414a6d8bb6e748899be5021349515ce6f"
+  },
+  {
+    "path": "astrobee/description/description/urdf/model.urdf.xacro",
+    "url": "https://raw.githubusercontent.com/nasa/astrobee/bf43a42d5f89bf0679e51ab25e7a9b7800313e9c/description/description/urdf/model.urdf.xacro",
+    "commit": "bf43a42d5f89bf0679e51ab25e7a9b7800313e9c",
+    "sha256": "b8d9bda9d2620bf5fadc740f7b4958b8cc5380535a647a2912b7e36849a98913"
+  },
+  {
+    "path": "astrobee/description/description/urdf/model_carriage.urdf.xacro",
+    "url": "https://raw.githubusercontent.com/nasa/astrobee/bf43a42d5f89bf0679e51ab25e7a9b7800313e9c/description/description/urdf/model_carriage.urdf.xacro",
+    "commit": "bf43a42d5f89bf0679e51ab25e7a9b7800313e9c",
+    "sha256": "8bb0ab34ccf572a7bbc004fb94d56b27fd517e7556da1c434ae2a44f7640df0f"
+  },
+  {
+    "path": "astrobee/description/description/urdf/model_pmc.urdf.xacro",
+    "url": "https://raw.githubusercontent.com/nasa/astrobee/bf43a42d5f89bf0679e51ab25e7a9b7800313e9c/description/description/urdf/model_pmc.urdf.xacro",
+    "commit": "bf43a42d5f89bf0679e51ab25e7a9b7800313e9c",
+    "sha256": "c502b69cc51907e0f7d2aaebab61c5ad771813381366b0f561aa0ae55e3180ae"
+  }
+]
